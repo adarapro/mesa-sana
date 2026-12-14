@@ -259,7 +259,7 @@ const appTools = await Promise.all([
     coverTitle: 'MI\nLIBRETA',
     coverPill: 'CONTROL DIARIO',
     title: 'Mi Libreta de Control Diario (Personal)',
-    desc: 'Registra tus mediciones por fecha y hora (Baja / Normal / Alta) con tus notas en el celular, y exporta el resumen por WhatsApp en Plan VIP.',
+    desc: 'Registra tus mediciones por fecha y hora (Baja / Normal / Alta) con tus notas en el celular, y exporta el resumen por WhatsApp en Familiar VIP.',
     path: '/images/niche/queque-naranja-entera-vip.webp',
   },
   {
@@ -1605,20 +1605,20 @@ const html = `<!doctype html>
           <span class="brand-sub">SIN GLUTEN / SIN AZÚCAR</span>
         </div>
       </div>
-      <div class="nav-right">ELIGE TU PLAN</div>
+      <div class="nav-right">ELIGE TU RECETARIO</div>
     </div>
 
     <div class="kicker">PAGO ÚNICO DE POR VIDA · SIN MENSUALIDADES</div>
     <h1 class="hero-headline page12-h1">
-      Elige tu plan <span class="italic-accent">y empieza hoy.</span>
+      Elige tu recetario <span class="italic-accent">y empieza hoy.</span>
     </h1>
 
     <div class="plans-list">
       <div class="plan-box">
         <div class="plan-head">
           <div>
-            <span class="plan-pill">PLAN 1 · INICIAL</span>
-            <h2 class="plan-title">Plan Esencial</h2>
+            <span class="plan-pill">VERSIÓN 1 · INICIAL</span>
+            <h2 class="plan-title">Recetario Inicial</h2>
           </div>
           <div class="plan-price-wrap">
             <div class="plan-price">$4.700 <span>CLP</span></div>
@@ -1634,8 +1634,8 @@ const html = `<!doctype html>
       <div class="plan-box featured">
         <div class="plan-head">
           <div>
-            <span class="plan-pill dark">PLAN 2 · MÁS ELEGIDO</span>
-            <h2 class="plan-title">Plan Completo</h2>
+            <span class="plan-pill dark">VERSIÓN 2 · MÁS ELEGIDA</span>
+            <h2 class="plan-title">Recetario Completo</h2>
           </div>
           <div class="plan-price-wrap">
             <div class="plan-price">$7.700 <span>CLP</span></div>
@@ -1652,8 +1652,8 @@ const html = `<!doctype html>
       <div class="plan-box">
         <div class="plan-head">
           <div>
-            <span class="plan-pill">PLAN 3 · TODO INCLUIDO</span>
-            <h2 class="plan-title">Plan Familiar VIP</h2>
+            <span class="plan-pill">VERSIÓN 3 · TODO INCLUIDO</span>
+            <h2 class="plan-title">Recetario Familiar VIP</h2>
           </div>
           <div class="plan-price-wrap">
             <div class="plan-price">$11.700 <span>CLP</span></div>
@@ -1689,7 +1689,7 @@ const html = `<!doctype html>
       <div>
         <div class="kicker" style="margin-bottom: 1.5mm;">PAGO ÚNICO · ACCESO DE POR VIDA</div>
         <div class="pay-price-big">Desde $4.700<span>CLP</span></div>
-        <div class="pay-price-sub">Esencial $4.700 · Completo $7.700 · Familiar VIP $11.700</div>
+        <div class="pay-price-sub">Inicial $4.700 · Completo $7.700 · Familiar VIP $11.700</div>
       </div>
       <div class="pay-badge-card">
         <img src="${logoUri}" alt="App Mesa Sana" />
@@ -1732,10 +1732,10 @@ const html = `<!doctype html>
       </table>
 
       <div class="sage-note-box">
-        Al finalizar, envía tu <strong>comprobante</strong> a nuestro WhatsApp indicando el plan elegido (<strong>$4.700, $7.700 o $11.700</strong>). Activamos tu acceso de forma inmediata.
+        Al finalizar, envía tu <strong>comprobante</strong> a nuestro WhatsApp indicando la versión elegida (<strong>$4.700, $7.700 o $11.700</strong>). Activamos tu acceso de forma inmediata.
       </div>
 
-      <a class="btn-wa" href="https://wa.me/56961354898?text=%C2%A1Hola!%20Ya%20vi%20las%208%20recetas%20de%20Mesa%20Sana%20y%20quiero%20activar%20mi%20plan.">
+      <a class="btn-wa" href="https://wa.me/56961354898?text=%C2%A1Hola!%20Ya%20vi%20las%208%20recetas%20de%20Mesa%20Sana%20y%20quiero%20activar%20mi%20recetario.">
         WhatsApp · +56 9 6135 4898
       </a>
     </div>
@@ -1745,7 +1745,7 @@ const html = `<!doctype html>
       <h2 class="pay-card-title">Pago directo en Mercado Pago</h2>
 
       <div class="sage-note-box">
-        Al pagar, ingresa el monto exacto de tu plan (<strong>$4.700, $7.700 o $11.700</strong>). Luego envía tu comprobante a nuestro WhatsApp para activar tu acceso.
+        Al pagar, ingresa el monto exacto de tu recetario (<strong>$4.700, $7.700 o $11.700</strong>). Luego envía tu comprobante a nuestro WhatsApp para activar tu acceso.
       </div>
 
       <a class="btn-mp" href="https://link.mercadopago.cl/adaradigital">

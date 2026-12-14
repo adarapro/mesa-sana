@@ -15,7 +15,7 @@ export async function GET(
   }
   if (!hasTierAccess(session.tier, "vip")) {
     return NextResponse.json(
-      { ok: false, error: "Los PDFs completos están incluidos en el Plan Familiar VIP." },
+      { ok: false, error: "Los PDFs completos están incluidos en el Recetario Familiar VIP." },
       { status: 403 }
     );
   }

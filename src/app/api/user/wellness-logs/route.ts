@@ -16,7 +16,7 @@ export async function GET() {
   }
   if (!hasTierAccess(session.tier, "completo")) {
     return NextResponse.json(
-      { ok: false, error: "Mi Libreta está disponible desde el Plan Completo" },
+      { ok: false, error: "Mi Libreta está disponible desde el Recetario Completo" },
       { status: 403 }
     );
   }
@@ -31,7 +31,7 @@ export async function POST(request: Request) {
   }
   if (!hasTierAccess(session.tier, "completo")) {
     return NextResponse.json(
-      { ok: false, error: "Mi Libreta está disponible desde el Plan Completo" },
+      { ok: false, error: "Mi Libreta está disponible desde el Recetario Completo" },
       { status: 403 }
     );
   }

@@ -11,7 +11,7 @@ export async function GET() {
   }
   if (!hasTierAccess(session.tier, "completo")) {
     return NextResponse.json(
-      { ok: false, error: "Disponible en Plan Completo y Familiar VIP" },
+      { ok: false, error: "Disponible en Recetario Completo y Familiar VIP" },
       { status: 403 }
     );
   }
@@ -26,7 +26,7 @@ export async function PUT(request: Request) {
   }
   if (!hasTierAccess(session.tier, "completo")) {
     return NextResponse.json(
-      { ok: false, error: "Disponible en Plan Completo y Familiar VIP" },
+      { ok: false, error: "Disponible en Recetario Completo y Familiar VIP" },
       { status: 403 }
     );
   }

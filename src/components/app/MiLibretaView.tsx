@@ -201,7 +201,7 @@ export function MiLibretaView({
         <p className="mt-1.5 text-sm leading-relaxed text-[#52525b]">
           Tablero visual de tus mediciones diarias por fecha y hora, gráfico de tendencia y estado
           digestivo para tu control médico. Disponible desde el{" "}
-          <strong>Plan Completo ($7.700 CLP)</strong>.
+          <strong>Recetario Completo ($7.700 CLP)</strong>.
         </p>
         <a
           href={upgradeCompletoUrl}
@@ -210,7 +210,7 @@ export function MiLibretaView({
           className="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-[#ea580c] px-6 py-3 text-xs font-extrabold text-white shadow-md"
         >
           <MessageCircle className="h-4 w-4" />
-          Activar Plan Completo ($7.700)
+          Activar Recetario Completo ($7.700)
         </a>
       </div>
     );

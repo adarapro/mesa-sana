@@ -120,10 +120,10 @@ export function AdminDashboard() {
     const last4 = c.phone ? c.phone.replace(/\D/g, "").slice(-4) : "";
     const tierName =
       c.access_tier === "vip"
-        ? "Plan Familiar VIP"
+        ? "Recetario Familiar VIP"
         : c.access_tier === "completo"
-          ? "Plan Completo"
-          : "Plan Esencial";
+          ? "Recetario Completo"
+          : "Recetario Inicial";
     const origin = typeof window !== "undefined" ? window.location.origin : "https://mesasana.adaradigital.cl";
     const msg = [
       `¡Hola${c.label ? ` ${c.label}` : ""}! Tu acceso a *Mesa Sana (${tierName})* ya está activo 🌿`,
@@ -220,9 +220,9 @@ export function AdminDashboard() {
           onChange={(e) => setTier(e.target.value as "esencial" | "completo" | "vip")}
           className="rounded-xl border border-[#d4e2d0] bg-white px-3 py-2 text-sm font-semibold"
         >
-          <option value="esencial">Plan Esencial ($4.700)</option>
-          <option value="completo">Plan Completo ($7.700)</option>
-          <option value="vip">Plan Familiar VIP ($11.700)</option>
+          <option value="esencial">Recetario Inicial ($4.700)</option>
+          <option value="completo">Recetario Completo ($7.700)</option>
+          <option value="vip">Recetario Familiar VIP ($11.700)</option>
         </select>
         <button
           type="submit"
@@ -284,8 +284,8 @@ export function AdminDashboard() {
           }}
           className="rounded-xl border border-[#d4e2d0] bg-white px-3 py-2 text-xs font-bold"
         >
-          <option value="">Todos los planes</option>
-          <option value="esencial">Solo Esencial</option>
+          <option value="">Todas las versiones</option>
+          <option value="esencial">Solo Inicial</option>
           <option value="completo">Solo Completo</option>
           <option value="vip">Solo VIP</option>
         </select>

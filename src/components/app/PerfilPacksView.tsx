@@ -54,10 +54,10 @@ export function PerfilPacksView({
     viewerKind === "trial"
       ? "Vista Previa 24 horas"
       : tier === "vip"
-        ? "Plan Familiar VIP"
+        ? "Recetario Familiar VIP"
         : tier === "completo"
-          ? "Plan Completo"
-          : "Plan Esencial";
+          ? "Recetario Completo"
+          : "Recetario Inicial";
 
   async function handleLogout() {
     await fetch("/api/auth/logout", { method: "POST" });

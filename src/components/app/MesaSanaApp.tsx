@@ -463,10 +463,10 @@ export function MesaSanaApp({
                 {viewerKind === "trial"
                   ? "Vista Previa 24h"
                   : tier === "vip"
-                    ? "Plan Familiar VIP · 105 recetas"
+                    ? "Recetario Familiar VIP · 105 recetas"
                     : tier === "completo"
-                      ? "Plan Completo · 75 recetas"
-                      : "Plan Esencial · 40 recetas"}
+                      ? "Recetario Completo · 75 recetas"
+                      : "Recetario Inicial · 40 recetas"}
               </span>
             </div>
           </div>
@@ -1009,7 +1009,7 @@ export function MesaSanaApp({
             <div className="flex items-start justify-between">
               <span className="inline-flex items-center gap-1 rounded-full bg-[#fef3c7] px-3 py-1 text-[11px] font-extrabold text-[#9a3412] uppercase">
                 <Lock className="h-3 w-3" />
-                Plan {lockedPromptRecipe.requiredTier}
+                {lockedPromptRecipe.requiredTier === "vip" ? "Recetario Familiar VIP" : "Recetario Completo"}
               </span>
               <button
                 type="button"
@@ -1027,8 +1027,8 @@ export function MesaSanaApp({
               Incluida en el{" "}
               <strong>
                 {lockedPromptRecipe.requiredTier === "vip"
-                  ? "Plan Familiar VIP ($11.700 CLP)"
-                  : "Plan Completo ($7.700 CLP)"}
+                  ? "Recetario Familiar VIP ($11.700 CLP)"
+                  : "Recetario Completo ($7.700 CLP)"}
               </strong>
               . Pago único de por vida, conservando tus favoritos y registros.
             </p>
