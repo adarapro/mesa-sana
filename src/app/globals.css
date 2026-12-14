@@ -38,6 +38,11 @@ body {
   box-shadow: 0 4px 14px -2px rgba(24, 24, 27, 0.04);
 }
 
+.perf-card-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 98px;
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

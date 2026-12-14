@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { preload } from "react-dom";
 import {
   BookOpen,
   CalendarDays,
@@ -19,10 +20,16 @@ import {
   getAllRecipes,
   getNicheConfig,
 } from "@/lib/content-loader";
-import { resolveAssetUrl } from "@/lib/assets";
+import { resolveAssetUrl, resolveThumbUrl } from "@/lib/assets";
 
 export default function LandingPage() {
   const niche = getNicheConfig();
+  if (niche.landing.heroImage) {
+    preload(resolveAssetUrl(niche.landing.heroImage), {
+      as: "image",
+      fetchPriority: "high",
+    });
+  }
   const recipes = getAllRecipes();
   const diabCount = recipes.filter((r) => r.healthCollections.includes("diabeticos")).length;
   const higadoCount = recipes.filter((r) =>
@@ -74,8 +81,11 @@ export default function LandingPage() {
         <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
           <Link href="/" className="flex items-center gap-2.5">
             <img
-              src={resolveAssetUrl("/images/niche/logo-mesa-sana.webp")}
+              src={resolveThumbUrl("/images/niche/logo-mesa-sana.webp")}
               alt="Mesa Sana"
+              width={36}
+              height={36}
+              decoding="async"
               className="h-9 w-9 rounded-xl object-cover"
             />
             <div className="leading-tight">
@@ -171,7 +181,10 @@ export default function LandingPage() {
               <img
                 src={resolveAssetUrl(niche.landing.heroImage)}
                 alt="Mesa Sana comida chilena sin gluten y sin azúcar"
+                width={1200}
+                height={675}
                 fetchPriority="high"
+                decoding="sync"
                 className="h-64 w-full rounded-2xl object-cover sm:h-80"
               />
               <div className="mt-2 grid grid-cols-3 gap-2 text-center">
@@ -271,7 +284,11 @@ export default function LandingPage() {
               <img
                 src={resolveAssetUrl(dish.image)}
                 alt={dish.title}
+                width={720}
+                height={540}
                 loading="lazy"
+                fetchPriority="low"
+                decoding="async"
                 className="h-32 w-full object-cover sm:h-40"
               />
               <div className="p-3">

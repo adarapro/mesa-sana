@@ -1,5 +1,8 @@
 import { redirect } from "next/navigation";
+import { preload } from "react-dom";
 import { getServerViewer } from "@/lib/server-session";
+import { resolveAssetUrl, resolveThumbUrl } from "@/lib/assets";
+import { filterRecipesByHealthCollection, isRecipeUnlocked } from "@/lib/recipe-math";
 import {
   getDb,
   getUserMealPlan,
@@ -55,6 +58,27 @@ export default async function AppPage() {
     isPaid && (viewer.session.tier === "completo" || viewer.session.tier === "vip")
       ? listWellnessLogs(db, viewer.session.codeId)
       : [];
+
+  const viewerKind = isPaid ? "paid" : "trial";
+  const viewerTier = isPaid ? viewer.session.tier : undefined;
+  const showsCatalogImmediately = viewerKind === "trial" || initialPreferences.onboardingCompleted;
+
+  if (showsCatalogImmediately) {
+    preload(resolveThumbUrl("/images/niche/logo-mesa-sana.webp"), {
+      as: "image",
+      fetchPriority: "low",
+    });
+    const goalList = filterRecipesByHealthCollection(recipes, initialPreferences.goal);
+    const featured = goalList.find(
+      (r) => Boolean(r.image) && isRecipeUnlocked(r, viewerKind, viewerTier)
+    );
+    if (featured?.image) {
+      preload(resolveAssetUrl(featured.image), {
+        as: "image",
+        fetchPriority: "high",
+      });
+    }
+  }
 
   return (
     <MesaSanaApp

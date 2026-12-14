@@ -41,7 +41,7 @@ import {
   formatRecipeYield,
   isRecipeUnlocked,
 } from "@/lib/recipe-math";
-import { resolveAssetUrl } from "@/lib/assets";
+import { resolveThumbUrl } from "@/lib/assets";
 import { RecipeVisual } from "@/components/shared/RecipeVisual";
 import { OnboardingSheet } from "./OnboardingSheet";
 import { RecipeDetailSheet } from "./RecipeDetailSheet";
@@ -363,8 +363,11 @@ export function MesaSanaApp({
         <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-3">
           <div className="flex items-center gap-3">
             <img
-              src={resolveAssetUrl("/images/niche/logo-mesa-sana.webp")}
+              src={resolveThumbUrl("/images/niche/logo-mesa-sana.webp")}
               alt="Mesa Sana"
+              width={36}
+              height={36}
+              decoding="async"
               className="h-9 w-9 rounded-xl object-cover shadow-xs"
             />
             <div>
@@ -502,8 +505,13 @@ export function MesaSanaApp({
                     >
                       <div className="h-12 w-12 overflow-hidden rounded-full bg-[#f4f4f5] shadow-2xs sm:h-14 sm:w-14">
                         <img
-                          src={resolveAssetUrl(tile.image)}
+                          src={resolveThumbUrl(tile.image)}
                           alt={tile.label}
+                          width={56}
+                          height={56}
+                          loading="eager"
+                          fetchPriority="low"
+                          decoding="async"
                           className="h-full w-full object-cover"
                         />
                       </div>
@@ -591,7 +599,7 @@ export function MesaSanaApp({
                           type="button"
                           onClick={() => setCarouselIdx(idx)}
                           aria-label={`Destacado ${idx + 1}`}
-                          className={`h-2 rounded-full transition-all ${
+                          className={`h-2 rounded-full transition-colors ${
                             idx === carouselIdx % featuredSlides.length
                               ? "w-5 bg-[#ea580c]"
                               : "w-2 bg-[#d4d4d8]"
@@ -685,7 +693,7 @@ export function MesaSanaApp({
                       <article
                         key={recipe.id}
                         onClick={() => handleOpenRecipe(recipe)}
-                        className="card-soft flex cursor-pointer items-center gap-3.5 rounded-[22px] p-2.5 transition hover:border-[#18181b]/15 hover:shadow-md"
+                        className="card-soft perf-card-row flex cursor-pointer items-center gap-3.5 rounded-[22px] p-2.5 transition hover:border-[#18181b]/15 hover:shadow-md"
                       >
                         <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl">
                           <RecipeVisual
