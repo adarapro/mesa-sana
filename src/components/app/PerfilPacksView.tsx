@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import {
   CheckCircle2,
   ChevronRight,
@@ -11,7 +12,8 @@ import {
   SlidersHorizontal,
   Smartphone,
 } from "lucide-react";
-import { resolveAssetUrl } from "@/lib/assets";
+import { resolveThumbUrl } from "@/lib/assets";
+import { PwaInstallGuideModal, usePwaInstall } from "@/components/pwa/PwaRegistrar";
 import type { PlanTier, VipPdfPack } from "@/lib/schemas";
 
 interface PerfilPacksViewProps {
@@ -40,6 +42,13 @@ export function PerfilPacksView({
   supportUrl,
 }: PerfilPacksViewProps) {
   const isVip = viewerKind === "paid" && tier === "vip";
+  const { canPrompt, isStandalone, platform, triggerInstall } = usePwaInstall();
+  const [showInstallGuide, setShowInstallGuide] = useState(false);
+
+  async function handleInstallClick() {
+    const res = await triggerInstall();
+    if (res === "manual") setShowInstallGuide(true);
+  }
 
   const tierLabel =
     viewerKind === "trial"
@@ -60,7 +69,7 @@ export function PerfilPacksView({
       <div className="card-elevated rounded-[28px] p-6 text-center">
         <div className="relative mx-auto h-20 w-20">
           <img
-            src={resolveAssetUrl("/images/niche/logo-mesa-sana.webp")}
+            src={resolveThumbUrl("/images/niche/logo-mesa-sana.webp")}
             alt="Mesa Sana"
             className="h-full w-full rounded-full object-cover shadow-md"
           />
@@ -183,15 +192,32 @@ export function PerfilPacksView({
       </div>
 
       <div className="rounded-[22px] border border-[#fde68a] bg-[#fffbeb] p-4">
-        <div className="flex items-center gap-2 text-xs font-extrabold text-[#92400e]">
-          <Smartphone className="h-4 w-4" />
-          Instala Mesa Sana en tu celular
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2 text-xs font-extrabold text-[#92400e]">
+            <Smartphone className="h-4 w-4 shrink-0" />
+            {isStandalone ? "App instalada en este dispositivo" : "Instala Mesa Sana en tu celular o PC"}
+          </div>
+          {!isStandalone && (
+            <button
+              type="button"
+              onClick={() => void handleInstallClick()}
+              className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[#113726] px-3.5 py-1.5 text-xs font-extrabold text-white shadow-xs transition hover:opacity-95"
+            >
+              <Download className="h-3.5 w-3.5" />
+              {canPrompt ? "Instalar ahora" : "Cómo instalar"}
+            </button>
+          )}
         </div>
-        <p className="mt-1 text-xs leading-relaxed text-[#78350f]">
-          <strong>Android:</strong> menú ⋮ → <em>«Agregar a pantalla principal»</em>.{" "}
-          <strong>iPhone:</strong> compartir → <em>«Agregar a inicio»</em>.
+        <p className="mt-1.5 text-xs leading-relaxed text-[#78350f]">
+          <strong>Android / PC Chrome:</strong> ícono Instalar en la barra o menú ⋮ →{" "}
+          <em>«Instalar aplicación»</em>. <strong>iPhone:</strong> compartir →{" "}
+          <em>«Agregar a inicio»</em>.
         </p>
       </div>
+
+      {showInstallGuide && (
+        <PwaInstallGuideModal platform={platform} onClose={() => setShowInstallGuide(false)} />
+      )}
 
       {viewerKind === "paid" && (
         <button

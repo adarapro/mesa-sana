@@ -30,6 +30,7 @@ interface RecipeDetailSheetProps {
   isFavorite: boolean;
   onToggleFavorite: (recipeId: string) => void;
   onAddIngredientsToShopping: (items: ShoppingItem[]) => Promise<boolean | void> | void;
+  onGoToShoppingList?: () => void;
   onClose: () => void;
 }
 
@@ -39,6 +40,7 @@ export function RecipeDetailSheet({
   isFavorite,
   onToggleFavorite,
   onAddIngredientsToShopping,
+  onGoToShoppingList,
   onClose,
 }: RecipeDetailSheetProps) {
   const initialServings =
@@ -113,7 +115,7 @@ export function RecipeDetailSheet({
     const saved = await onAddIngredientsToShopping(items);
     if (saved === false) return;
     setAddedToast(true);
-    setTimeout(() => setAddedToast(false), 2200);
+    setTimeout(() => setAddedToast(false), 7000);
   }
 
   /* ============================================================================
@@ -562,16 +564,39 @@ export function RecipeDetailSheet({
         </div>
       </article>
 
+      {/* Confirmation Banner when added to Shopping List */}
+      {addedToast && (
+        <div className="no-print fixed inset-x-4 bottom-[78px] z-50 mx-auto flex max-w-2xl items-center justify-between gap-3 rounded-2xl bg-[#113726] px-4 py-3 text-white shadow-xl">
+          <div className="min-w-0 text-xs font-bold">
+            ✓ {recipe.ingredients.length} ingredientes guardados en tu{" "}
+            <strong className="text-[#fde68a]">Lista del Súper</strong>
+          </div>
+          {onGoToShoppingList && (
+            <button
+              type="button"
+              onClick={onGoToShoppingList}
+              className="shrink-0 rounded-full bg-[#b7e567] px-3.5 py-1.5 text-xs font-extrabold text-[#113726] transition hover:brightness-95"
+            >
+              Ver Lista →
+            </button>
+          )}
+        </div>
+      )}
+
       {/* Bottom Sticky Action Bar — Option A: Soft Honey `Al Súper` + Terracotta `Cocinar ahora` */}
       <div className="no-print fixed inset-x-0 bottom-0 z-50 border-t border-[#e4e4e7] bg-white/95 px-4 py-3 backdrop-blur-md">
         <div className="mx-auto flex max-w-2xl items-center gap-3">
           <button
             type="button"
-            onClick={handleSendToShopping}
-            className="flex h-12 shrink-0 items-center justify-center gap-2 rounded-full border border-[#fcd34d] bg-[#fef3c7] px-5 text-xs font-extrabold text-[#92400e] transition hover:bg-[#fde68a]"
+            onClick={addedToast && onGoToShoppingList ? onGoToShoppingList : handleSendToShopping}
+            className={`flex h-12 shrink-0 items-center justify-center gap-2 rounded-full border px-5 text-xs font-extrabold transition ${
+              addedToast
+                ? "border-[#15803d] bg-[#dcfce7] text-[#15803d]"
+                : "border-[#fcd34d] bg-[#fef3c7] text-[#92400e] hover:bg-[#fde68a]"
+            }`}
           >
             <ShoppingCart className="h-4 w-4" />
-            {addedToast ? "¡Sumado!" : "Al Súper"}
+            {addedToast ? "¡Sumado! Ver Lista →" : "Al Súper"}
           </button>
           <button
             type="button"

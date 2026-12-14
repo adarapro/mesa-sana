@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -9,6 +9,7 @@ import {
   ChevronRight,
   ClipboardList,
   Clock,
+  Download,
   Heart,
   HeartPulse,
   Leaf,
@@ -42,6 +43,7 @@ import {
   isRecipeUnlocked,
 } from "@/lib/recipe-math";
 import { resolveThumbUrl } from "@/lib/assets";
+import { PwaInstallGuideModal, usePwaInstall } from "@/components/pwa/PwaRegistrar";
 import { RecipeVisual } from "@/components/shared/RecipeVisual";
 import { OnboardingSheet } from "./OnboardingSheet";
 import { RecipeDetailSheet } from "./RecipeDetailSheet";
@@ -114,9 +116,32 @@ export function MesaSanaApp({
   const [selectedRecipe, setSelectedRecipe] = useState<Recipe | null>(null);
   const [lockedPromptRecipe, setLockedPromptRecipe] = useState<Recipe | null>(null);
 
+  const hasWeeklyAccess = viewerKind === "paid" && (tier === "completo" || tier === "vip");
+  const [menuSubTab, setMenuSubTab] = useState<"menu" | "super">(hasWeeklyAccess ? "menu" : "super");
+  const [showInstallModal, setShowInstallModal] = useState(false);
+  const { canPrompt, isStandalone, platform, triggerInstall } = usePwaInstall();
+
   const [mealPlan, setMealPlan] = useState<WeeklyMealPlan | null>(initialMealPlan);
   const [shoppingItems, setShoppingItems] = useState<ShoppingItem[]>(initialShoppingItems);
   const [wellnessLogs, setWellnessLogs] = useState<WellnessLogRow[]>(initialWellnessLogs);
+
+  useEffect(() => {
+    if (viewerKind !== "trial" || typeof window === "undefined") return;
+    try {
+      const saved = window.localStorage.getItem("mesa-sana-trial-shopping-v1");
+      if (saved) {
+        const parsed = JSON.parse(saved) as ShoppingItem[];
+        if (Array.isArray(parsed)) setShoppingItems(parsed);
+      }
+    } catch {
+      // ignore corrupted storage
+    }
+  }, [viewerKind]);
+
+  async function handleInstallApp() {
+    const res = await triggerInstall();
+    if (res === "manual") setShowInstallModal(true);
+  }
 
   const collectionCounts = useMemo(
     () => ({
@@ -248,6 +273,14 @@ export function MesaSanaApp({
 
   async function handleSaveShoppingList(nextItems: ShoppingItem[]): Promise<boolean> {
     setShoppingItems(nextItems);
+    if (viewerKind === "trial" && typeof window !== "undefined") {
+      try {
+        window.localStorage.setItem("mesa-sana-trial-shopping-v1", JSON.stringify(nextItems));
+      } catch {
+        // ignore quota errors
+      }
+      return true;
+    }
     if (viewerKind === "paid") {
       try {
         const res = await fetch("/api/user/shopping-list", {
@@ -270,9 +303,18 @@ export function MesaSanaApp({
   async function handleAddIngredientsToShopping(newItems: ShoppingItem[]): Promise<boolean> {
     const map = new Map(shoppingItems.map((i) => [i.id, i]));
     for (const item of newItems) {
-      if (!map.has(item.id)) map.set(item.id, item);
+      map.set(item.id, { ...item, checked: false });
     }
     return handleSaveShoppingList(Array.from(map.values()));
+  }
+
+  function handleGoToShoppingList() {
+    setSelectedRecipe(null);
+    setMenuSubTab("super");
+    setActiveTab("menu");
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
   }
 
   async function handleRefreshWellnessLogs() {
@@ -395,6 +437,18 @@ export function MesaSanaApp({
           </div>
 
           <div className="flex items-center gap-2">
+            {!isStandalone && (
+              <button
+                type="button"
+                onClick={() => void handleInstallApp()}
+                aria-label="Instalar aplicación PWA"
+                className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-3 text-xs font-extrabold text-[#15803d] transition hover:bg-[#dcfce7]"
+              >
+                <Download className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">{canPrompt ? "Instalar App" : "Descargar App"}</span>
+                <span className="sm:hidden">App</span>
+              </button>
+            )}
             {activeTab === "recetas" && (
               <button
                 type="button"
@@ -794,11 +848,14 @@ export function MesaSanaApp({
             tier={tier}
             activeGoal={activeCollection}
             defaultServings={prefs.householdServings}
+            subTab={menuSubTab}
+            onSubTabChange={setMenuSubTab}
             mealPlan={mealPlan}
             shoppingItems={shoppingItems}
             onSaveMealPlan={handleSaveMealPlan}
             onSaveShoppingList={handleSaveShoppingList}
             onOpenRecipe={handleOpenRecipe}
+            onBrowseRecipes={() => setActiveTab("recetas")}
             upgradeWhatsappUrl={upgradeCompletoUrl}
           />
         )}
@@ -837,11 +894,16 @@ export function MesaSanaApp({
       >
         <div className="mx-auto grid max-w-4xl grid-cols-5 px-2 py-1.5">
           {[
-            { id: "recetas", label: "Recetas", icon: BookOpen },
-            { id: "cocina", label: "Mi Cocina", icon: Search },
-            { id: "menu", label: "Menú", icon: CalendarDays },
-            { id: "libreta", label: "Control", icon: ClipboardList },
-            { id: "perfil", label: "Perfil", icon: User },
+            { id: "recetas", label: "Recetas", icon: BookOpen, badge: 0 },
+            { id: "cocina", label: "Mi Cocina", icon: Search, badge: 0 },
+            {
+              id: "menu",
+              label: "Menú/Súper",
+              icon: CalendarDays,
+              badge: shoppingItems.filter((i) => !i.checked).length,
+            },
+            { id: "libreta", label: "Control", icon: ClipboardList, badge: 0 },
+            { id: "perfil", label: "Perfil", icon: User, badge: 0 },
           ].map((tab) => {
             const active = activeTab === tab.id;
             return (
@@ -852,18 +914,23 @@ export function MesaSanaApp({
                   setActiveTab(tab.id as AppTab);
                   if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "instant" });
                 }}
-                className={`flex flex-col items-center justify-center rounded-2xl py-1 text-[11px] font-bold transition ${
+                className={`flex flex-col items-center justify-center rounded-2xl py-1 text-[10.5px] font-bold transition ${
                   active ? "text-[#18181b]" : "text-[#a1a1aa]"
                 }`}
               >
                 <span
-                  className={`flex h-7 w-11 items-center justify-center rounded-full transition ${
+                  className={`relative flex h-7 w-11 items-center justify-center rounded-full transition ${
                     active ? "bg-[#fef3c7] text-[#ea580c] shadow-2xs" : "bg-transparent"
                   }`}
                 >
                   <tab.icon className="h-4 w-4" />
+                  {tab.badge > 0 && (
+                    <span className="absolute -top-1 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#ea580c] px-1 text-[9px] font-extrabold text-white">
+                      {tab.badge > 99 ? "99+" : tab.badge}
+                    </span>
+                  )}
                 </span>
-                <span className="mt-0.5">{tab.label}</span>
+                <span className="mt-0.5 whitespace-nowrap">{tab.label}</span>
               </button>
             );
           })}
@@ -878,8 +945,13 @@ export function MesaSanaApp({
           isFavorite={prefs.favoriteRecipeIds.includes(selectedRecipe.id)}
           onToggleFavorite={handleToggleFavorite}
           onAddIngredientsToShopping={handleAddIngredientsToShopping}
+          onGoToShoppingList={handleGoToShoppingList}
           onClose={() => setSelectedRecipe(null)}
         />
+      )}
+
+      {showInstallModal && (
+        <PwaInstallGuideModal platform={platform} onClose={() => setShowInstallModal(false)} />
       )}
 
       {/* Upgrade Modal */}
