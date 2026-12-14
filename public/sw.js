@@ -1,4 +1,4 @@
-const CACHE_NAME = "mesa-sana-v2";
+const CACHE_NAME = "mesa-sana-v3";
 const STATIC_ASSETS = [
   "/",
   "/acceso",
@@ -37,7 +37,7 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          if (res.ok && (url.pathname === "/" || url.pathname === "/acceso" || url.pathname === "/app")) {
+          if (res.ok && (url.pathname === "/" || url.pathname === "/acceso")) {
             const clone = res.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
           }

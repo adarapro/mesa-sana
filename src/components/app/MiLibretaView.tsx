@@ -168,8 +168,21 @@ export function MiLibretaView({
   }
 
   async function handleDelete(id: number) {
-    await fetch(`/api/user/wellness-logs?id=${id}`, { method: "DELETE" });
-    await onRefreshLogs();
+    setError(null);
+    try {
+      const res = await fetch(`/api/user/wellness-logs?id=${id}`, { method: "DELETE" });
+      if (res.status === 401 && typeof window !== "undefined") {
+        window.location.assign("/acceso");
+        return;
+      }
+      if (!res.ok) {
+        setError("No se pudo eliminar el registro.");
+        return;
+      }
+      await onRefreshLogs();
+    } catch {
+      setError("Error de conexión al eliminar.");
+    }
   }
 
   const whatsappSummaryHref = `https://wa.me/?text=${encodeURIComponent(

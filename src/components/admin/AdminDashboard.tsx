@@ -1,13 +1,24 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Copy, KeyRound, Plus, RefreshCw, Shield, Smartphone } from "lucide-react";
-import type { AccessCodeSummary } from "@/lib/db";
+import { Check, Copy, KeyRound, Plus, RefreshCw, Search, Shield, Smartphone } from "lucide-react";
+import type { AccessCodeStats, AccessCodeSummary } from "@/lib/db";
 
 export function AdminDashboard() {
   const [secret, setSecret] = useState("");
   const [unlocked, setUnlocked] = useState(false);
   const [codes, setCodes] = useState<AccessCodeSummary[]>([]);
+  const [totalCodes, setTotalCodes] = useState(0);
+  const [stats, setStats] = useState<AccessCodeStats>({
+    total: 0,
+    active: 0,
+    esencial: 0,
+    completo: 0,
+    vip: 0,
+  });
+  const [searchQuery, setSearchQuery] = useState("");
+  const [tierFilter, setTierFilter] = useState<"" | "esencial" | "completo" | "vip">("");
+  const [limit, setLimit] = useState(100);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -16,20 +27,40 @@ export function AdminDashboard() {
   const [tier, setTier] = useState<"esencial" | "completo" | "vip">("completo");
   const [copiedId, setCopiedId] = useState<number | null>(null);
 
-  async function loadCodes(adminKey = secret) {
+  async function loadCodes(
+    adminKey = secret,
+    opts?: { q?: string; filterTier?: "" | "esencial" | "completo" | "vip"; nextLimit?: number }
+  ) {
     setLoading(true);
     setError(null);
+    const q = opts?.q ?? searchQuery;
+    const t = opts?.filterTier ?? tierFilter;
+    const lim = opts?.nextLimit ?? limit;
     try {
-      const res = await fetch("/api/admin/codes", {
+      const qs = new URLSearchParams({
+        q,
+        tier: t,
+        limit: String(lim),
+        offset: "0",
+      });
+      const res = await fetch(`/api/admin/codes?${qs.toString()}`, {
         headers: { "x-admin-secret": adminKey },
       });
-      const data = (await res.json()) as { ok: boolean; codes?: AccessCodeSummary[]; error?: string };
+      const data = (await res.json()) as {
+        ok: boolean;
+        codes?: AccessCodeSummary[];
+        total?: number;
+        stats?: AccessCodeStats;
+        error?: string;
+      };
       if (!res.ok || !data.ok) {
         setError(data.error ?? "Clave incorrecta");
-        setUnlocked(false);
+        if (res.status === 401) setUnlocked(false);
         return;
       }
       setCodes(data.codes ?? []);
+      setTotalCodes(data.total ?? data.codes?.length ?? 0);
+      if (data.stats) setStats(data.stats);
       setUnlocked(true);
     } catch {
       setError("Error de red");
@@ -56,6 +87,8 @@ export function AdminDashboard() {
       setLabel("");
       setPhone("");
       await loadCodes();
+    } catch {
+      setError("Error de red al crear código");
     } finally {
       setLoading(false);
     }
@@ -65,12 +98,22 @@ export function AdminDashboard() {
     id: number,
     payload: { active?: boolean; tier?: string; resetDevices?: boolean; maxDevices?: number }
   ) {
-    await fetch(`/api/admin/codes/${id}`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json", "x-admin-secret": secret },
-      body: JSON.stringify(payload),
-    });
-    await loadCodes();
+    setError(null);
+    try {
+      const res = await fetch(`/api/admin/codes/${id}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json", "x-admin-secret": secret },
+        body: JSON.stringify(payload),
+      });
+      const data = (await res.json()) as { ok: boolean; error?: string };
+      if (!res.ok || !data.ok) {
+        setError(data.error ?? "No se pudo actualizar el código");
+        return;
+      }
+      await loadCodes();
+    } catch {
+      setError("Error de red al actualizar código");
+    }
   }
 
   function copyWhatsappDelivery(c: AccessCodeSummary) {
@@ -190,6 +233,76 @@ export function AdminDashboard() {
           Crear código
         </button>
       </form>
+
+      {/* Stats + Search & Filter */}
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
+        <div className="rounded-xl border border-[#dce8d7] bg-white px-3 py-2">
+          <div className="text-[10px] font-bold text-[#55665b] uppercase">Total</div>
+          <div className="text-lg font-extrabold text-[#113726]">{stats.total}</div>
+        </div>
+        <div className="rounded-xl border border-[#dce8d7] bg-white px-3 py-2">
+          <div className="text-[10px] font-bold text-[#15803d] uppercase">Activos</div>
+          <div className="text-lg font-extrabold text-[#15803d]">{stats.active}</div>
+        </div>
+        <div className="rounded-xl border border-[#dce8d7] bg-white px-3 py-2">
+          <div className="text-[10px] font-bold text-[#55665b] uppercase">Esencial</div>
+          <div className="text-lg font-extrabold text-[#113726]">{stats.esencial}</div>
+        </div>
+        <div className="rounded-xl border border-[#dce8d7] bg-white px-3 py-2">
+          <div className="text-[10px] font-bold text-[#55665b] uppercase">Completo</div>
+          <div className="text-lg font-extrabold text-[#113726]">{stats.completo}</div>
+        </div>
+        <div className="col-span-2 rounded-xl border border-[#dce8d7] bg-white px-3 py-2 sm:col-span-1">
+          <div className="text-[10px] font-bold text-[#9a3412] uppercase">VIP</div>
+          <div className="text-lg font-extrabold text-[#ea580c]">{stats.vip}</div>
+        </div>
+      </div>
+
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          loadCodes(secret, { q: searchQuery, filterTier: tierFilter });
+        }}
+        className="flex flex-wrap items-center gap-2 rounded-2xl border border-[#dce8d7] bg-white p-3"
+      >
+        <div className="relative min-w-[200px] flex-1">
+          <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[#71717a]" />
+          <input
+            type="search"
+            placeholder="Buscar por código (MSA-...), nombre o WhatsApp..."
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            className="w-full rounded-xl border border-[#d4e2d0] bg-[#f9fbf7] py-2 pr-3 pl-9 text-sm"
+          />
+        </div>
+        <select
+          value={tierFilter}
+          onChange={(e) => {
+            const nextTier = e.target.value as "" | "esencial" | "completo" | "vip";
+            setTierFilter(nextTier);
+            loadCodes(secret, { q: searchQuery, filterTier: nextTier });
+          }}
+          className="rounded-xl border border-[#d4e2d0] bg-white px-3 py-2 text-xs font-bold"
+        >
+          <option value="">Todos los planes</option>
+          <option value="esencial">Solo Esencial</option>
+          <option value="completo">Solo Completo</option>
+          <option value="vip">Solo VIP</option>
+        </select>
+        <button
+          type="submit"
+          disabled={loading}
+          className="rounded-xl bg-[#113726] px-4 py-2 text-xs font-extrabold text-white"
+        >
+          Buscar
+        </button>
+      </form>
+
+      {error && (
+        <div className="rounded-xl border border-[#f5c2be] bg-[#fef2f2] px-4 py-2.5 text-xs font-bold text-[#991b1b]">
+          {error}
+        </div>
+      )}
 
       {/* Mobile Cards (390px friendly, zero horizontal overflow) */}
       <div className="space-y-3 md:hidden">
@@ -357,6 +470,23 @@ export function AdminDashboard() {
           </tbody>
         </table>
       </div>
+
+      {codes.length < totalCodes && (
+        <div className="flex justify-center">
+          <button
+            type="button"
+            disabled={loading}
+            onClick={() => {
+              const nextLimit = limit + 100;
+              setLimit(nextLimit);
+              loadCodes(secret, { nextLimit });
+            }}
+            className="rounded-xl border border-[#d4e2d0] bg-white px-5 py-2.5 text-xs font-extrabold text-[#113726]"
+          >
+            Mostrar más ({codes.length} de {totalCodes})
+          </button>
+        </div>
+      )}
     </div>
   );
 }

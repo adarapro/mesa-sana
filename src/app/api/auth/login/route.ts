@@ -8,10 +8,32 @@ import {
   SESSION_COOKIE_NAME,
   signSessionToken,
 } from "@/lib/auth";
+import {
+  checkRateLimit,
+  clearRateLimit,
+  getClientIp,
+  recordRateLimitFailure,
+} from "@/lib/rate-limit";
 import { loginBodySchema } from "@/lib/schemas";
+
+const LOGIN_WINDOW_MS = 10 * 60 * 1000;
+const LOGIN_MAX_FAILURES = 15;
 
 export async function POST(request: Request) {
   try {
+    const ip = getClientIp(request.headers);
+    const rateKey = `login:${ip}`;
+    const limitCheck = checkRateLimit(rateKey, LOGIN_MAX_FAILURES, LOGIN_WINDOW_MS);
+    if (!limitCheck.allowed) {
+      return NextResponse.json(
+        {
+          ok: false,
+          error: `Demasiados intentos seguidos. Espera ${limitCheck.retryAfterSec} segundos e intenta de nuevo.`,
+        },
+        { status: 429 }
+      );
+    }
+
     const raw = await request.json().catch(() => null);
     const parsed = loginBodySchema.safeParse(raw);
     if (!parsed.success) {
@@ -37,6 +59,7 @@ export async function POST(request: Request) {
     );
 
     if (!outcome.ok) {
+      recordRateLimitFailure(rateKey, LOGIN_WINDOW_MS);
       const status =
         outcome.reason === "device_limit_reached"
           ? 403
@@ -48,6 +71,8 @@ export async function POST(request: Request) {
         { status }
       );
     }
+
+    clearRateLimit(rateKey);
 
     const token = signSessionToken(outcome.session);
     const res = NextResponse.json({

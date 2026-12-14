@@ -124,19 +124,48 @@ export function MesaSanaApp({
   const [mealPlan, setMealPlan] = useState<WeeklyMealPlan | null>(initialMealPlan);
   const [shoppingItems, setShoppingItems] = useState<ShoppingItem[]>(initialShoppingItems);
   const [wellnessLogs, setWellnessLogs] = useState<WellnessLogRow[]>(initialWellnessLogs);
+  const [syncError, setSyncError] = useState<string | null>(null);
+
+  function notifySyncError(msg = "Sin conexión: no pudimos guardar este cambio. Reintenta en unos segundos.") {
+    setSyncError(msg);
+    setTimeout(() => setSyncError(null), 4000);
+  }
 
   useEffect(() => {
-    if (viewerKind !== "trial" || typeof window === "undefined") return;
+    if (typeof window === "undefined") return;
     try {
       const saved = window.localStorage.getItem("mesa-sana-trial-shopping-v1");
-      if (saved) {
-        const parsed = JSON.parse(saved) as ShoppingItem[];
-        if (Array.isArray(parsed)) setShoppingItems(parsed);
+      if (!saved) return;
+      const parsed = JSON.parse(saved) as ShoppingItem[];
+      if (!Array.isArray(parsed) || parsed.length === 0) return;
+
+      if (viewerKind === "trial") {
+        setShoppingItems(parsed);
+      } else if (viewerKind === "paid") {
+        // Migrate items added during 24h trial into the user's paid SQLite shopping list
+        const mergedMap = new Map(initialShoppingItems.map((i) => [i.id, i]));
+        let addedAny = false;
+        for (const item of parsed) {
+          if (!mergedMap.has(item.id)) {
+            mergedMap.set(item.id, item);
+            addedAny = true;
+          }
+        }
+        window.localStorage.removeItem("mesa-sana-trial-shopping-v1");
+        if (addedAny) {
+          const next = Array.from(mergedMap.values());
+          setShoppingItems(next);
+          void fetch("/api/user/shopping-list", {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ items: next }),
+          }).catch(() => undefined);
+        }
       }
     } catch {
       // ignore corrupted storage
     }
-  }, [viewerKind]);
+  }, [viewerKind, initialShoppingItems]);
 
   async function handleInstallApp() {
     const res = await triggerInstall();
@@ -224,8 +253,10 @@ export function MesaSanaApp({
           window.location.assign("/acceso");
           return false;
         }
+        if (!res.ok) notifySyncError();
         return res.ok;
       } catch {
+        notifySyncError();
         return false;
       }
     }
@@ -263,8 +294,10 @@ export function MesaSanaApp({
           window.location.assign("/acceso");
           return false;
         }
+        if (!res.ok) notifySyncError();
         return res.ok;
       } catch {
+        notifySyncError();
         return false;
       }
     }
@@ -292,8 +325,10 @@ export function MesaSanaApp({
           window.location.assign("/acceso");
           return false;
         }
+        if (!res.ok) notifySyncError();
         return res.ok;
       } catch {
+        notifySyncError();
         return false;
       }
     }
@@ -479,6 +514,14 @@ export function MesaSanaApp({
 
       {/* Main Content */}
       <main className={`mx-auto max-w-4xl px-4 pt-4 ${shellPrintHiddenClass}`}>
+        {syncError && (
+          <div
+            role="alert"
+            className="no-print mb-3 rounded-2xl border border-[#f5c2be] bg-[#fef2f2] px-4 py-2.5 text-xs font-bold text-[#991b1b]"
+          >
+            {syncError}
+          </div>
+        )}
         {activeTab === "recetas" && (
           <div className="space-y-5">
             {/* Search Pill */}

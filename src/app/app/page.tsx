@@ -22,7 +22,10 @@ import { MesaSanaApp } from "@/components/app/MesaSanaApp";
 
 export default async function AppPage() {
   const viewer = await getServerViewer();
-  if (viewer.kind === "anonymous" || viewer.kind === "trial_expired") {
+  if (viewer.kind === "trial_expired") {
+    redirect("/prueba");
+  }
+  if (viewer.kind === "anonymous") {
     redirect("/acceso");
   }
 

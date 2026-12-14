@@ -6,12 +6,15 @@ import {
   getUserPreferences,
   listWellnessLogs,
   saveUserPreferences,
+  searchAccessCodes,
 } from "@/lib/db";
 import {
   activateCodeForDevice,
   provisionAccessForCrm,
+  releaseDeviceActivation,
   startOrGetTrialForDevice,
 } from "@/lib/auth";
+import { checkRateLimit, clearRateLimit, recordRateLimitFailure } from "@/lib/rate-limit";
 
 describe("Mesa Sana SQLite auth, CRM provisioning & wellness isolation", () => {
   it("provisions idempotently, upgrades tier keeping same code, and enforces device limits", () => {
@@ -112,5 +115,71 @@ describe("Mesa Sana SQLite auth, CRM provisioning & wellness isolation", () => {
     expect(started.expired).toBe(false);
     const later = startOrGetTrialForDevice(db, "trial-dev-1", 24, t0 + 25 * 3600 * 1000);
     expect(later.expired).toBe(true);
+  });
+
+  it("isolates phone-less buyers, matches 8-digit variants, releases slots on logout, and paginates search", () => {
+    const db = createDatabase(":memory:");
+
+    // Synthetic placeholder phones stay strictly isolated
+    const buyerA = provisionAccessForCrm(db, {
+      phone: "00000000",
+      label: "Buyer A",
+      tier: "esencial",
+    });
+    const buyerB = provisionAccessForCrm(db, {
+      phone: "00000000",
+      label: "Buyer B",
+      tier: "esencial",
+    });
+    expect(buyerA.record.code).not.toBe(buyerB.record.code);
+    expect(buyerA.record.phone).toBeNull();
+
+    // Normalized phone matching across 569... vs 9...
+    const initial = provisionAccessForCrm(db, {
+      phone: "+56 9 8765 4321",
+      label: "Lucia",
+      tier: "esencial",
+    });
+    const upgradeVariant = provisionAccessForCrm(db, {
+      phone: "987654321",
+      tier: "completo",
+    });
+    expect(upgradeVariant.upgraded).toBe(true);
+    expect(upgradeVariant.record.code).toBe(initial.record.code);
+    expect(upgradeVariant.record.access_tier).toBe("completo");
+
+    // Releasing device on logout frees its slot
+    expect(activateCodeForDevice(db, initial.record.code, "d1", "4321").ok).toBe(true);
+    expect(activateCodeForDevice(db, initial.record.code, "d2", "4321").ok).toBe(true);
+    expect(activateCodeForDevice(db, initial.record.code, "d3", "4321").ok).toBe(false);
+    expect(releaseDeviceActivation(db, initial.record.id, "d1")).toBe(true);
+    expect(activateCodeForDevice(db, initial.record.code, "d3", "4321").ok).toBe(true);
+
+    // Search + stats + pagination
+    const found = searchAccessCodes(db, { query: "Lucia", tier: "completo", limit: 10, offset: 0 });
+    expect(found.total).toBe(1);
+    expect(found.codes[0]?.code).toBe(initial.record.code);
+    expect(found.stats.total).toBe(3);
+
+    // Corrupted preferences JSON falls back cleanly instead of throwing
+    saveUserPreferences(db, initial.record.id, {
+      goal: "todo",
+      householdServings: 2,
+      pantryKeys: ["huevo"],
+      favoriteRecipeIds: [],
+      onboardingCompleted: true,
+    });
+    db.prepare("UPDATE user_preferences SET pantry_keys_json = '{bad' WHERE access_code_id = ?").run(
+      initial.record.id
+    );
+    expect(getUserPreferences(db, initial.record.id).pantryKeys).toEqual([]);
+
+    // Rate limiting locks after max failures and clears cleanly
+    const rk = "test-login-ip";
+    clearRateLimit(rk);
+    for (let i = 0; i < 3; i += 1) recordRateLimitFailure(rk, 60_000, 1000);
+    expect(checkRateLimit(rk, 3, 60_000, 2000).allowed).toBe(false);
+    clearRateLimit(rk);
+    expect(checkRateLimit(rk, 3, 60_000, 2000).allowed).toBe(true);
   });
 });

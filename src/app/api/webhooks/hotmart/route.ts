@@ -52,7 +52,7 @@ export async function POST(request: Request) {
           ? "completo"
           : normalizeIncomingTier("esencial");
 
-      const phone = body.data?.buyer?.checkout_phone ?? "00000000";
+      const phone = body.data?.buyer?.checkout_phone ?? null;
       const label = body.data?.buyer?.name ?? body.data?.buyer?.email ?? "Hotmart Buyer";
       const result = provisionAccessForCrm(db, {
         prefix: getNicheConfig().codePrefix,

@@ -21,11 +21,33 @@ export interface AccessCodeSummary extends AccessCodeRow {
   used_devices: number;
 }
 
+export interface AccessCodeStats {
+  total: number;
+  active: number;
+  esencial: number;
+  completo: number;
+  vip: number;
+}
+
 let dbInstance: DatabaseSync | null = null;
+
+function safeParseStringArray(raw: string | null | undefined): string[] {
+  if (!raw) return [];
+  try {
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed)
+      ? parsed.filter((item): item is string => typeof item === "string")
+      : [];
+  } catch {
+    return [];
+  }
+}
 
 function initSchema(db: DatabaseSync): void {
   db.exec(`
     PRAGMA journal_mode = WAL;
+    PRAGMA synchronous = NORMAL;
+    PRAGMA busy_timeout = 5000;
     PRAGMA foreign_keys = ON;
 
     CREATE TABLE IF NOT EXISTS access_codes (
@@ -99,6 +121,9 @@ function initSchema(db: DatabaseSync): void {
 
     CREATE INDEX IF NOT EXISTS idx_wellness_code_date
       ON wellness_logs(access_code_id, measured_at DESC);
+
+    CREATE INDEX IF NOT EXISTS idx_access_codes_phone
+      ON access_codes(phone);
   `);
 }
 
@@ -140,6 +165,68 @@ export function listAccessCodes(db: DatabaseSync): AccessCodeSummary[] {
   return rows.map((r) => toPlainRow<AccessCodeSummary>(r));
 }
 
+export function searchAccessCodes(
+  db: DatabaseSync,
+  options: { query?: string; tier?: string; limit?: number; offset?: number } = {}
+): { codes: AccessCodeSummary[]; total: number; stats: AccessCodeStats } {
+  const q = (options.query ?? "").trim();
+  const tier = (options.tier ?? "").trim().toLowerCase();
+  const limit = Math.min(200, Math.max(1, options.limit ?? 100));
+  const offset = Math.max(0, options.offset ?? 0);
+
+  const conditions: string[] = [];
+  const params: Array<string | number> = [];
+
+  if (q) {
+    const pattern = `%${q.toUpperCase()}%`;
+    conditions.push(
+      "(UPPER(ac.code) LIKE ? OR UPPER(COALESCE(ac.label, '')) LIKE ? OR COALESCE(ac.phone, '') LIKE ?)"
+    );
+    params.push(pattern, pattern, `%${q}%`);
+  }
+
+  if (tier === "esencial" || tier === "completo" || tier === "vip") {
+    conditions.push("ac.access_tier = ?");
+    params.push(tier);
+  }
+
+  const whereSql = conditions.length > 0 ? `WHERE ${conditions.join(" AND ")}` : "";
+
+  const totalRow = db
+    .prepare(`SELECT COUNT(*) AS total FROM access_codes ac ${whereSql}`)
+    .get(...params) as unknown as { total: number };
+
+  const rows = db
+    .prepare(`
+      SELECT ac.*, COUNT(ca.id) AS used_devices
+      FROM access_codes ac
+      LEFT JOIN code_activations ca ON ca.code_id = ac.id
+      ${whereSql}
+      GROUP BY ac.id
+      ORDER BY ac.id DESC
+      LIMIT ? OFFSET ?
+    `)
+    .all(...params, limit, offset);
+
+  const statsRow = db
+    .prepare(`
+      SELECT
+        COUNT(*) AS total,
+        COALESCE(SUM(CASE WHEN active = 1 THEN 1 ELSE 0 END), 0) AS active,
+        COALESCE(SUM(CASE WHEN access_tier = 'esencial' THEN 1 ELSE 0 END), 0) AS esencial,
+        COALESCE(SUM(CASE WHEN access_tier = 'completo' THEN 1 ELSE 0 END), 0) AS completo,
+        COALESCE(SUM(CASE WHEN access_tier = 'vip' THEN 1 ELSE 0 END), 0) AS vip
+      FROM access_codes
+    `)
+    .get() as unknown as AccessCodeStats;
+
+  return {
+    codes: rows.map((r) => toPlainRow<AccessCodeSummary>(r)),
+    total: totalRow.total,
+    stats: toPlainRow<AccessCodeStats>(statsRow),
+  };
+}
+
 export function findAccessCodeByCode(db: DatabaseSync, code: string): AccessCodeRow | undefined {
   const row = db
     .prepare("SELECT * FROM access_codes WHERE code = ?")
@@ -178,8 +265,8 @@ export function getUserPreferences(db: DatabaseSync, codeId: number): UserPrefer
   return {
     goal: row.goal,
     householdServings: row.household_servings,
-    pantryKeys: JSON.parse(row.pantry_keys_json || "[]") as string[],
-    favoriteRecipeIds: JSON.parse(row.favorite_recipe_ids_json || "[]") as string[],
+    pantryKeys: safeParseStringArray(row.pantry_keys_json),
+    favoriteRecipeIds: safeParseStringArray(row.favorite_recipe_ids_json),
     onboardingCompleted: row.onboarding_completed === 1,
   };
 }
@@ -265,7 +352,7 @@ export function saveUserShoppingList(
   return items;
 }
 
-export function listWellnessLogs(db: DatabaseSync, codeId: number, limit = 120): WellnessLogRow[] {
+export function listWellnessLogs(db: DatabaseSync, codeId: number, limit = 500): WellnessLogRow[] {
   const rows = db
     .prepare(`
       SELECT * FROM wellness_logs

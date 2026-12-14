@@ -73,6 +73,7 @@ export function MenuSuperView({
   const hasWeeklyAccess = viewerKind === "paid" && (tier === "completo" || tier === "vip");
   const [selectedDay, setSelectedDay] = useState<DayKey>("lunes");
   const [editingSlot, setEditingSlot] = useState<MealSlotId | null>(null);
+  const [slotSearch, setSlotSearch] = useState("");
   const [seed, setSeed] = useState(0);
   const [syncMessage, setSyncMessage] = useState<string | null>(null);
   const [manualName, setManualName] = useState("");
@@ -359,7 +360,10 @@ export function MenuSuperView({
 
                       <button
                         type="button"
-                        onClick={() => setEditingSlot(editingSlot === slot ? null : slot)}
+                        onClick={() => {
+                          setEditingSlot(editingSlot === slot ? null : slot);
+                          setSlotSearch("");
+                        }}
                         aria-label="Cambiar plato"
                         className="no-print flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#f4f4f5] text-[#18181b]"
                       >
@@ -372,20 +376,33 @@ export function MenuSuperView({
                     </div>
 
                     {editingSlot === slot && (
-                      <div className="mt-3 max-h-44 space-y-1 overflow-y-auto rounded-2xl bg-[#f9fafb] p-2">
-                        {unlockedRecipes
-                          .filter((r) => r.mealSlots.includes(slot))
-                          .slice(0, 24)
-                          .map((option) => (
-                            <button
-                              key={option.id}
-                              type="button"
-                              onClick={() => handleChangeSlotRecipe(slot, option.id)}
-                              className="block w-full rounded-xl px-3 py-2 text-left text-xs font-bold text-[#18181b] hover:bg-[#fef3c7]"
-                            >
-                              {option.title}
-                            </button>
-                          ))}
+                      <div className="mt-3 space-y-1.5 rounded-2xl bg-[#f9fafb] p-2">
+                        <input
+                          type="search"
+                          placeholder="Filtrar plato..."
+                          value={slotSearch}
+                          onChange={(e) => setSlotSearch(e.target.value)}
+                          className="w-full rounded-xl border border-[#e4e4e7] bg-white px-3 py-1.5 text-xs font-semibold text-[#18181b] placeholder:text-[#a1a1aa] focus:outline-none"
+                        />
+                        <div className="max-h-48 space-y-1 overflow-y-auto">
+                          {unlockedRecipes
+                            .filter(
+                              (r) =>
+                                r.mealSlots.includes(slot) &&
+                                (!slotSearch.trim() ||
+                                  r.title.toLowerCase().includes(slotSearch.trim().toLowerCase()))
+                            )
+                            .map((option) => (
+                              <button
+                                key={option.id}
+                                type="button"
+                                onClick={() => handleChangeSlotRecipe(slot, option.id)}
+                                className="block w-full rounded-xl px-3 py-2 text-left text-xs font-bold text-[#18181b] hover:bg-[#fef3c7]"
+                              >
+                                {option.title}
+                              </button>
+                            ))}
+                        </div>
                       </div>
                     )}
                   </div>

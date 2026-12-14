@@ -55,7 +55,10 @@ export function hasTierAccess(userTier: PlanTier, requiredTier: PlanTier): boole
 export function normalizePhoneDigits(raw: string | null | undefined): string | null {
   if (!raw) return null;
   const digits = raw.replace(/\D/g, "");
-  return digits.length >= 4 ? digits : null;
+  if (digits.length < 4) return null;
+  // Reject synthetic placeholder phones like "00000000" or "99999999" so buyers without phones stay isolated
+  if (digits.length >= 6 && /^(\d)\1+$/.test(digits)) return null;
+  return digits;
 }
 
 export function getPhoneLast4(raw: string | null | undefined): string | null {
@@ -103,12 +106,12 @@ export function verifyWebhookOrAdminSecret(headers: Headers): boolean {
   return verifyAdminSecret(candidate);
 }
 
-export function generateReadableCode(prefix = "MSA"): string {
+export function generateReadableCode(prefix = "MSA", suffixLength = 4): string {
   const cleanPrefix = prefix.replace(/[^A-Za-z0-9]/g, "").toUpperCase().slice(0, 6) || "MSA";
   const alphabet = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
-  const bytes = crypto.randomBytes(4);
+  const bytes = crypto.randomBytes(suffixLength);
   let suffix = "";
-  for (let i = 0; i < 4; i += 1) {
+  for (let i = 0; i < suffixLength; i += 1) {
     suffix += alphabet[(bytes[i] ?? 0) % alphabet.length];
   }
   return `${cleanPrefix}-${suffix}`;
@@ -178,10 +181,10 @@ export function createAccessCodeRecord(
 
   const tier: PlanTier = params.tier ?? "esencial";
   const normalizedPhone = normalizePhoneDigits(params.phone);
-  let code = generateReadableCode(params.prefix ?? "MSA");
-  for (let attempt = 0; attempt < 10; attempt += 1) {
+  let code = generateReadableCode(params.prefix ?? "MSA", 4);
+  for (let attempt = 0; attempt < 20; attempt += 1) {
     if (!findAccessCodeByCode(db, code)) break;
-    code = generateReadableCode(params.prefix ?? "MSA");
+    code = generateReadableCode(params.prefix ?? "MSA", attempt >= 10 ? 6 : 4);
   }
 
   const info = db
@@ -205,7 +208,7 @@ export function provisionAccessForCrm(
   db: SqliteDb,
   params: {
     prefix?: string;
-    phone: string;
+    phone?: string | null;
     label?: string;
     tier: PlanTier;
     maxDevices?: number;
@@ -224,9 +227,20 @@ export function provisionAccessForCrm(
   }
 
   if (normalizedPhone) {
-    const existingByPhone = db
-      .prepare("SELECT * FROM access_codes WHERE phone = ? AND active = 1 ORDER BY id DESC LIMIT 1")
-      .get(normalizedPhone) as unknown as AccessCodeRow | undefined;
+    const tail8 = normalizedPhone.length >= 8 ? normalizedPhone.slice(-8) : null;
+    const existingByPhone = (
+      tail8
+        ? db
+            .prepare(
+              `SELECT * FROM access_codes
+               WHERE active = 1 AND (phone = ? OR (length(phone) >= 8 AND substr(phone, -8) = ?))
+               ORDER BY id DESC LIMIT 1`
+            )
+            .get(normalizedPhone, tail8)
+        : db
+            .prepare("SELECT * FROM access_codes WHERE phone = ? AND active = 1 ORDER BY id DESC LIMIT 1")
+            .get(normalizedPhone)
+    ) as unknown as AccessCodeRow | undefined;
 
     if (existingByPhone) {
       const currentTier = normalizeIncomingTier(existingByPhone.access_tier);
@@ -353,6 +367,18 @@ export function activateCodeForDevice(
     db.exec("ROLLBACK");
     throw err;
   }
+}
+
+export function releaseDeviceActivation(
+  db: SqliteDb,
+  codeId: number,
+  rawDeviceId: string
+): boolean {
+  const deviceHash = hashDeviceId(rawDeviceId);
+  const res = db
+    .prepare("DELETE FROM code_activations WHERE code_id = ? AND device_fingerprint_hash = ?")
+    .run(codeId, deviceHash);
+  return Number(res.changes) > 0;
 }
 
 export function resolveLiveSession(db: SqliteDb, token: string | undefined): SessionPayload | null {
