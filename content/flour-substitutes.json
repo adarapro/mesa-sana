@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mix-marraqueta",
+    "title": "Fórmula base para Marraqueta y Panes Crujientes",
+    "ratio": "45% harina de arroz + 35% maicena + 20% fécula de mandioca o chuño + 15 g psyllium por cada 450 g de secos",
+    "planBChile": "Si no encuentras fécula de mandioca, usa chuño (fécula de papa) que venden en cualquier súper o almacén chileno; aporta humedad y evita que la miga se desarme.",
+    "antiFailRule": "Hornea los primeros 3 minutos con una bandeja con agua caliente abajo para generar vapor y deja enfriar 100% en rejilla antes de cortar."
+  },
+  {
+    "id": "ligante-pan",
+    "title": "Reemplazo casero de Psyllium o Goma Xantana",
+    "ratio": "1 cda de chía o linaza molida + 3 cdas de agua tibia (reposar 10 min hasta formar gel) = reemplazo básico para 250–300 g de harina",
+    "planBChile": "La chía o linaza molida se encuentra en cualquier feria o supermercado a bajo costo. En masas de sartén o sopaipillas, 1 clara de huevo también cumple función ligante.",
+    "antiFailRule": "La masa sin gluten NO debe quedar seca como masa de trigo; debe verse espesa y húmeda tras 10 minutos de reposo."
+  },
+  {
+    "id": "mix-queques",
+    "title": "Fórmula base para Queques Húmedos Sin Gluten",
+    "ratio": "50% harina de avena certificada sin gluten + 50% harina de almendras (o arroz + yogur extra)",
+    "planBChile": "Puedes moler avena sin gluten en licuadora seca hasta hacerla polvo fino. Si no tienes harina de almendras, usa 70% harina de avena + 30% maicena y agrega 2 cdas extra de yogur o puré de manzana.",
+    "antiFailRule": "Deja reposar el batido 10 minutos antes de meter al horno para que la avena y el arroz absorban líquido y no quede textura arenosa."
+  },
+  {
+    "id": "endulzante-horno",
+    "title": "Cómo usar Alulosa o Tagatosa sin que se seque el Queque",
+    "ratio": "Alulosa 1:1 respecto al azúcar normal (80–100 g por molde) · Tagatosa: usar solo 50–60% (50 g por cada 100 g de azúcar)",
+    "planBChile": "Ambas se consiguen en supermercados de Chile (ej. marcas locales en pasillo saludable). Si prefieres sin endulzante de sobre, usa 2 plátanos maduros molidos o 120 g de puré de manzana cocida.",
+    "antiFailRule": "La alulosa y tagatosa doran mucho más rápido: baja el horno a 165 °C–175 °C y cubre con papel aluminio los últimos 10 minutos si ves que dora rápido arriba."
+  },
+  {
+    "id": "conservar-pan",
+    "title": "Regla de Oro para que el pan NO quede duro al día siguiente",
+    "ratio": "Enfriado completo (45 min) → rebanar o partir → congelar en bolsa hermética → directo al tostador o horno",
+    "planBChile": "No guardes pan sin gluten en el refrigerador porque el almidón cristaliza y lo vuelve piedra; congélalo en porciones y tuéstalo directo del freezer.",
+    "antiFailRule": "Recién sacado del horno nunca se corta con cuchillo porque la miga húmeda se prensa y parece cruda."
+  }
+]

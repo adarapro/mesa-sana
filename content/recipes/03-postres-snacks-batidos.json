@@ -1,0 +1,2800 @@
+[
+  {
+    "id": "rec-pos-01",
+    "slug": "queque-sano-vainilla-limon-alulosa",
+    "title": "Queque Sano Húmedo de Vainilla y Limón (Sin Azúcar ni Gluten)",
+    "category": "postres-queques",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": true,
+    "image": "/images/niche/queque-sano-vainilla-limon-alulosa.webp",
+    "iconVariant": "queque",
+    "prepMinutes": 45,
+    "difficulty": "Fácil",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Con alulosa, hornea a 170 °C (no 180 °C) para evitar que dore muy rápido por fuera; el yogur natural mantiene la miga húmeda.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena certificada sin gluten",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "70 g harina de avena + 30 g maicena + 2 cdas extra de yogur",
+          "whereToFind": "Pasillo saludable o tostadurías en Chile"
+        }
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa en polvo o granulada",
+        "amount": 85,
+        "unit": "g",
+        "aisle": "despensa",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "45 g de tagatosa (endulza el doble)",
+          "whereToFind": "Supermercados Jumbo, Lider o Unimarc"
+        }
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos talla L",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite suave de maravilla o coco derretido",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche vegetal o sin lactosa",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear sin gluten + ralladura de limón y vainilla",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Batir huevos con alulosa",
+        "instruction": "Bate los 3 huevos con la alulosa y pizca de sal durante 3 minutos hasta blanquear y espumar.",
+        "timerSeconds": 180
+      },
+      {
+        "order": 2,
+        "title": "Integrar húmedos y secos",
+        "instruction": "Suma yogur, aceite, leche, vainilla y ralladura de limón. Luego incorpora harinas y polvos con movimientos envolventes; reposa 10 min.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 3,
+        "title": "Hornear a 170 °C",
+        "instruction": "Hornea en molde de 22 cm con papel mantequilla a 170 °C por 35–40 min hasta que el palillo salga limpio. Enfría antes de cortar.",
+        "timerSeconds": 2220
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-02",
+    "slug": "mousse-palta-cacao-sin-azucar",
+    "title": "Mousse Cremoso de Cacao y Palta en 5 Minutos",
+    "category": "postres-queques",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "postre",
+    "prepMinutes": 8,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa palta Hass bien madura (cero verde) para que el cacao cubra por completo el sabor vegetal y quede textura tipo ganache.",
+    "ingredients": [
+      {
+        "canonicalKey": "palta",
+        "name": "Palta madura sin hebras",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "cacao_amargo",
+        "name": "Cacao amargo 100% en polvo",
+        "amount": 25,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa en polvo",
+        "amount": 35,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche de almendras o coco",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "vainilla",
+        "name": "Esencia de vainilla y pizca de sal",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Procesar hasta sedoso",
+        "instruction": "Procesa o licúa todos los ingredientes raspando bordes hasta obtener crema brillante sin grumos."
+      },
+      {
+        "order": 2,
+        "title": "Enfriar 20 minutos",
+        "instruction": "Sirve en pocillos y refrigera 20 minutos para que tome cuerpo firme.",
+        "timerSeconds": 1200
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-03",
+    "slug": "galletas-avena-coco-alulosa",
+    "title": "Galletas Crocantes de Avena, Coco y Canela Sin Azúcar",
+    "category": "postres-queques",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "postre",
+    "prepMinutes": 20,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Aplástalas bien antes de hornear porque las galletas sin gluten no se expanden solas en la lata.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena en hojuelas finas sin gluten",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "coco_rallado",
+        "name": "Coco rallado sin azúcar",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 45,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevo",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de coco o maravilla",
+        "amount": 40,
+        "unit": "ml",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Formar galletas planas",
+        "instruction": "Mezcla todos los ingredientes, reposa 5 min y forma discos de 0,6 cm en papel mantequilla.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Hornear doradas",
+        "instruction": "Hornea a 165 °C por 12–14 minutos y enfría 10 minutos sobre la lata para que queden crocantes.",
+        "timerSeconds": 780
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-04",
+    "slug": "pie-limon-sin-azucar-sin-gluten",
+    "title": "Pie de Limón Chileno Sin Azúcar ni Gluten",
+    "category": "postres-queques",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/pie-limon-sin-azucar-sin-gluten.webp",
+    "iconVariant": "postre",
+    "prepMinutes": 45,
+    "difficulty": "Media",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Disuelve la alulosa con las claras a baño maría suave antes de batir el merengue para que quede firme, brillante y no llore.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina (base)",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena sin gluten (base)",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Mantequilla sin lactosa fría o aceite de coco (base)",
+        "amount": 55,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa en polvo (60 g masa + 120 g relleno/merengue)",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos (1 entero + 3 yemas relleno + 4 claras merengue)",
+        "amount": 5,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche evaporada/descremada sin lactosa (o condensada sin azúcar)",
+        "amount": 350,
+        "unit": "ml",
+        "aisle": "lacteos-huevos",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "1 tarro leche condensada sin azúcar del súper o 350 ml leche crema + 50 g alulosa + 1 cda maicena",
+          "whereToFind": "Pasillo repostería / saludable supermercados Chile"
+        }
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de 4 limones (130 ml) + ralladura",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Base crocante pre-horneada",
+        "instruction": "Une harinas, 60 g alulosa, grasa fría y 1 huevo sin amasar; refrigera 20 min, forra molde de 22 cm, pincha y hornea 14 min a 180 °C.",
+        "timerSeconds": 840
+      },
+      {
+        "order": 2,
+        "title": "Crema de limón",
+        "instruction": "Mezcla 3 yemas, leche/base cremosa, alulosa y jugo de limón; vierte sobre masa y hornea 12 min a 175 °C. Enfría completo.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 3,
+        "title": "Merengue estable",
+        "instruction": "Calienta claras con 120 g alulosa a baño maría removiendo hasta disolver cristales; bate a nieve firme y dora suavemente arriba."
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-05",
+    "slug": "flan-leche-asada-sin-azucar",
+    "title": "Leche Asada Tradicional Chilena Sin Azúcar",
+    "category": "postres-queques",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/flan-leche-asada-sin-azucar.webp",
+    "iconVariant": "postre",
+    "prepMinutes": 45,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "La alulosa dora sola en la parte superior formando la clásica costra tostada de la leche asada sin necesitar azúcar quemada.",
+    "ingredients": [
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche sin lactosa o vegetal cremosa",
+        "amount": 500,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 65,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "vainilla",
+        "name": "Vainilla natural y cáscara de limón",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Batir suave sin espumar",
+        "instruction": "Mezcla huevos, leche tibia infusionada con limón, alulosa y vainilla sin generar espuma excesiva."
+      },
+      {
+        "order": 2,
+        "title": "Hornear parejo",
+        "instruction": "Vierte en fuente o pocillos y hornea a 170 °C por 35–40 minutos hasta dorar arriba y cuajar firme.",
+        "timerSeconds": 2220
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-06",
+    "slug": "brownie-cacao-porotos-negros-sin-harina",
+    "title": "Brownie Húmedo de Cacao Sin Harina (Con Porotos Negros)",
+    "category": "postres-queques",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "postre",
+    "prepMinutes": 30,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Escurre y enjuaga muy bien los porotos negros cocidos; nadie nota que lleva legumbres porque queda denso tipo fudge.",
+    "ingredients": [
+      {
+        "canonicalKey": "legumbres",
+        "name": "Porotos negros cocidos bien escurridos (sin sal)",
+        "amount": 240,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "cacao_amargo",
+        "name": "Cacao amargo 100%",
+        "amount": 45,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de coco o maravilla + 1 cdta polvos",
+        "amount": 45,
+        "unit": "ml",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Procesar todo junto",
+        "instruction": "Licúa o procesa porotos, huevos, cacao, alulosa, aceite, vainilla y polvos hasta dejar crema espesa."
+      },
+      {
+        "order": 2,
+        "title": "Hornear sin pasarse",
+        "instruction": "Hornea en molde cuadrado de 20 cm a 170 °C por 20–22 min; enfría completo antes de cortar en cuadros.",
+        "timerSeconds": 1260
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-07",
+    "slug": "semola-sin-gluten-leche-coco-berries",
+    "title": "Postre Tibio de Maicena y Leche de Coco con Frambuesas",
+    "category": "postres-queques",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "postre",
+    "prepMinutes": 12,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Disuelve la maicena siempre en leche fría antes de llevar al fuego para evitar grumos.",
+    "ingredients": [
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche vegetal o sin lactosa",
+        "amount": 500,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 45,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa y canela",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Salsa rápida de frambuesas cocidas sin azúcar",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocer crema blanca",
+        "instruction": "Disuelve maicena y alulosa en leche fría; cocina a fuego medio revolviendo 5 minutos hasta espesar.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Servir con frutos rojos",
+        "instruction": "Pasa a pocillos, refrigera y cubre con frambuesas machacadas tibias."
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-08",
+    "slug": "tartaleta-frutilla-yogur-sin-azucar",
+    "title": "Tartaleta Fresca de Frutillas con Base de Almendras",
+    "category": "postres-queques",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "postre",
+    "prepMinutes": 25,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Endulza yogur griego espeso con alulosa y vainilla para reemplazar la crema pastelera pesada con harina.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras + 40 g harina de avena",
+        "amount": 140,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de coco o mantequilla derretida",
+        "amount": 45,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur griego firme sin azúcar",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Frutillas frescas laminadas",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa (25 g base + 25 g crema)",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Hornear base dorada",
+        "instruction": "Une harinas, 25 g alulosa y aceite; presiona en molde de tarta y hornea 12 min a 170 °C.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 2,
+        "title": "Rellenar en frío",
+        "instruction": "Con la base fría, cubre con yogur griego endulzado y decora con frutillas."
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-09",
+    "slug": "trufas-cacao-datil-coco",
+    "title": "Trufas Suaves de Cacao, Avena y Dátil (Sin Azúcar Añadida)",
+    "category": "postres-queques",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "postre",
+    "prepMinutes": 15,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Remoja los dátiles 10 minutos en agua caliente antes de procesarlos para obtener una pasta uniforme sin forzar la licuadora.",
+    "ingredients": [
+      {
+        "canonicalKey": "datiles_pasas",
+        "name": "Dátiles sin carozo remojados (o ciruelas pasas)",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena molida sin gluten",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "cacao_amargo",
+        "name": "Cacao amargo 100%",
+        "amount": 25,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "coco_rallado",
+        "name": "Coco rallado para rebozar",
+        "amount": 25,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Procesar pasta dulce",
+        "instruction": "Procesa dátiles escurridos con avena, cacao y 2 cdas de agua tibia hasta unir."
+      },
+      {
+        "order": 2,
+        "title": "Formar bolitas",
+        "instruction": "Forma 12 trufas, pásalas por coco rallado y refrigera."
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-10",
+    "slug": "brazo-reina-manjar-sin-azucar-sg",
+    "title": "Brazo de Reina Esponjoso Sin Gluten con Manjar Sin Azúcar",
+    "category": "postres-queques",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/brazo-reina-manjar-sin-azucar-sg.webp",
+    "iconVariant": "queque",
+    "prepMinutes": 35,
+    "difficulty": "Media",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Enrolla el bizcocho EN CALIENTE con un paño limpio apenas salga del horno para que tome memoria y no se quiebre al rellenar.",
+    "ingredients": [
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos grandes a temperatura ambiente",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa en polvo (75 g masa + extra para espolvorear)",
+        "amount": 85,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena (almidón de maíz)",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear sin gluten + pizca de sal",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "manjar_sin_azucar",
+        "name": "Manjar sin azúcar añadido (apto celíaco)",
+        "amount": 320,
+        "unit": "g",
+        "aisle": "despensa",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "Mermelada casera de frambuesa sin azúcar con chía o crema de yogur griego",
+          "whereToFind": "Pasillo saludable o mermeladas de supermercados en Chile"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Merengue + yemas aireadas",
+        "instruction": "Bate claras a nieve con la mitad de la alulosa; aparte bate yemas con el resto hasta blanquear y une con movimientos envolventes."
+      },
+      {
+        "order": 2,
+        "title": "Cernir secos y hornear 11 min",
+        "instruction": "Tamiza maicena, harina de arroz y polvos; mezcla suave, extiende en lata con papel mantequilla y hornea 10–12 min a 180 °C sin dorar en exceso.",
+        "timerSeconds": 660
+      },
+      {
+        "order": 3,
+        "title": "Enrollar en caliente y rellenar",
+        "instruction": "Desmolda sobre otro papel/paño con alulosa, enrolla caliente y deja enfriar; desenrolla, rellena con manjar sin azúcar y vuelve a enrollar."
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-11",
+    "slug": "queque-zanahoria-nuez-vip",
+    "title": "Queque Sano de Zanahoria, Nueces y Especias (Colección VIP)",
+    "category": "postres-queques",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/queque-zanahoria-nuez-vip.webp",
+    "iconVariant": "queque",
+    "prepMinutes": 48,
+    "difficulty": "Fácil",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Ralla la zanahoria con el lado fino del rallador y baja el horno a 165 °C para que el centro quede húmedo y nunca crudo.",
+    "ingredients": [
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria rallada fina",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena certificada sin gluten",
+        "amount": 130,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 85,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "nueces_almendras",
+        "name": "Nueces picadas",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite suave, canela, nuez moscada y polvos",
+        "amount": 70,
+        "unit": "ml",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Emulsionar base húmeda",
+        "instruction": "Bate huevos y alulosa 3 min; agrega aceite, especias y zanahoria rallada fina.",
+        "timerSeconds": 180
+      },
+      {
+        "order": 2,
+        "title": "Integrar harinas y nueces",
+        "instruction": "Incorpora harinas, polvos de hornear (10 g) y nueces; reposa 10 min.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 3,
+        "title": "Horneado suave",
+        "instruction": "Hornea a 165 °C por 38–42 minutos y deja enfriar completo antes de desmoldar.",
+        "timerSeconds": 2400
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-12",
+    "slug": "queque-naranja-entera-vip",
+    "title": "Queque Esponjoso de Naranja Entera y Almendras (Colección VIP)",
+    "category": "postres-queques",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/queque-naranja-entera-vip.webp",
+    "iconVariant": "queque",
+    "prepMinutes": 45,
+    "difficulty": "Fácil",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Usa la naranja completa sin pepas ni parte blanca gruesa: aporta humedad natural espectacular sin necesidad de mantequilla.",
+    "ingredients": [
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Naranjas dulces sin pepas (pulpa y ralladura)",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras",
+        "amount": 130,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina o maicena",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 90,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear sin gluten",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar naranja con huevos",
+        "instruction": "Licúa la pulpa de naranja sin parte blanca ni pepas junto con huevos, alulosa y 2 cdas de aceite."
+      },
+      {
+        "order": 2,
+        "title": "Hornear a 165 °C",
+        "instruction": "Mezcla con harinas y polvos; hornea 38 minutos a 165 °C cubriendo con aluminio los últimos 10 min si dora mucho.",
+        "timerSeconds": 2280
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-13",
+    "slug": "queque-marmol-cacao-vainilla-vip",
+    "title": "Queque Mármol Clásico de Vainilla y Cacao (Colección VIP)",
+    "category": "postres-queques",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/queque-marmol-cacao-vainilla-vip.webp",
+    "iconVariant": "queque",
+    "prepMinutes": 45,
+    "difficulty": "Fácil",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Al mezclar cacao amargo en la mitad de la masa, añade siempre 2 cdas extras de leche para que esa parte no quede más seca.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena sin gluten",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "cacao_amargo",
+        "name": "Cacao amargo 100%",
+        "amount": 25,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa + 50 ml aceite + 60 ml leche",
+        "amount": 90,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Dividir masa base",
+        "instruction": "Prepara la mezcla de vainilla (huevos, alulosa, yogur, aceite, 30 ml leche, harinas y polvos) y separa 1/3 aparte."
+      },
+      {
+        "order": 2,
+        "title": "Marmolear y hornear",
+        "instruction": "Mezcla el tercio con cacao y 30 ml leche extra; alterna en el molde, dibuja espiral con cuchillo y hornea 38 min a 170 °C.",
+        "timerSeconds": 2280
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-14",
+    "slug": "queque-limon-amapola-vip",
+    "title": "Queque Aromático de Limón y Semillas de Amapola (Colección VIP)",
+    "category": "postres-queques",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "queque",
+    "prepMinutes": 45,
+    "difficulty": "Fácil",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "El jugo de limón reacciona con una pizca extra de bicarbonato dándole mayor altura y miga aireada.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Ralladura de 2 limones + 40 ml jugo",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Semillas de amapola o chía",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural + 3 huevos + 85 g alulosa",
+        "amount": 130,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Aromatizar alulosa",
+        "instruction": "Frota la ralladura de limón con la alulosa antes de batir los huevos para liberar todo el aceite esencial."
+      },
+      {
+        "order": 2,
+        "title": "Mezclar y hornear",
+        "instruction": "Integra húmedos, harinas, polvos y amapola; hornea 36 minutos a 170 °C.",
+        "timerSeconds": 2160
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-15",
+    "slug": "queque-platano-maduro-nuez-vip",
+    "title": "Queque Húmedo de Plátano Maduro Sin Endulzantes (Colección VIP)",
+    "category": "postres-queques",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "queque",
+    "prepMinutes": 45,
+    "difficulty": "Fácil",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Usa plátanos con pintitas negras para lograr dulzor real sin necesidad de azúcar ni edulcorantes.",
+    "ingredients": [
+      {
+        "canonicalKey": "platano",
+        "name": "Plátanos muy maduros molidos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena certificada sin gluten",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "nueces_almendras",
+        "name": "Nueces troceadas",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de coco o maravilla + canela + polvos",
+        "amount": 50,
+        "unit": "ml",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Puré y batido",
+        "instruction": "Muele los plátanos y bate con huevos, aceite y canela."
+      },
+      {
+        "order": 2,
+        "title": "Hornear parejo",
+        "instruction": "Agrega avena, polvos (10 g) y nueces; reposa 10 min y hornea 38 min a 175 °C.",
+        "timerSeconds": 2280
+      }
+    ]
+  },
+  {
+    "id": "rec-pos-16",
+    "slug": "queque-manzana-canela-vip",
+    "title": "Queque Casero de Manzana Picada y Canela (Colección VIP)",
+    "category": "postres-queques",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "queque",
+    "prepMinutes": 48,
+    "difficulty": "Fácil",
+    "baseServings": 8,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Pasa los cubitos de manzana por 1 cucharada de maicena antes de sumarlos a la mezcla para que no se hundan al fondo.",
+    "ingredients": [
+      {
+        "canonicalKey": "manzana",
+        "name": "Manzanas picadas en cubitos chicos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena sin gluten",
+        "amount": 130,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural + 3 huevos + 75 g alulosa",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela molida y aceite suave (50 ml)",
+        "amount": 1.5,
+        "unit": "cdtas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Mezclar masa aromática",
+        "instruction": "Bate huevos, alulosa, yogur y aceite; suma harinas, canela y polvos (10 g)."
+      },
+      {
+        "order": 2,
+        "title": "Agregar manzanas y hornear",
+        "instruction": "Incorpora manzanas en cubitos y hornea 40 min a 170 °C.",
+        "timerSeconds": 2400
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-01",
+    "slug": "crackers-crocantes-semillas-chia",
+    "title": "Crackers Crocantes de Semillas (Chía, Linaza y Sésamo)",
+    "category": "snacks",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 35,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Estíralas bien finitas entre dos papeles mantequilla y márcalas con cuchillo antes de hornear para partirlas limpias al enfriar.",
+    "ingredients": [
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Mix de semillas (chía, linaza, sésamo y maravilla)",
+        "amount": 160,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia",
+        "amount": 180,
+        "unit": "ml",
+        "aisle": "otros"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, sal de mar y orégano",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Gelificar 15 minutos",
+        "instruction": "Mezcla todas las semillas con agua tibia, oliva, sal y orégano; reposa 15 min hasta espesar como pasta.",
+        "timerSeconds": 900
+      },
+      {
+        "order": 2,
+        "title": "Estirar y hornear seco",
+        "instruction": "Extiende capa fina de 3 mm sobre papel mantequilla, marca cuadros y hornea 25 min a 160 °C hasta dorar crujiente.",
+        "timerSeconds": 1500
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-02",
+    "slug": "garbanzos-crocantes-pimenton-horno",
+    "title": "Garbanzos Crocantes al Horno con Merkén y Cúrcuma",
+    "category": "snacks",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 30,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Seca muy bien los garbanzos con toalla de papel antes de hornear para que queden tostados y no blandos.",
+    "ingredients": [
+      {
+        "canonicalKey": "legumbres",
+        "name": "Garbanzos cocidos bien escurridos y secos",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma, merkén suave y comino",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Secar y condimentar",
+        "instruction": "Seca los garbanzos con paño y mézclalos con oliva, sal y especias."
+      },
+      {
+        "order": 2,
+        "title": "Tostar",
+        "instruction": "Hornea o usa airfryer a 190 °C por 20–24 minutos sacudiendo cada 8 min.",
+        "timerSeconds": 1320
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-03",
+    "slug": "barritas-avena-mantequilla-mani-sin-azucar",
+    "title": "Barritas Energéticas de Avena, Maní y Semillas Sin Horno",
+    "category": "snacks",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 15,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Usa mantequilla de maní 100% maní (sin azúcar ni aceite de palma) para mantener el control glucémico.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena instantánea sin gluten",
+        "amount": 140,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "mantequilla_mani",
+        "name": "Mantequilla de maní 100% natural",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa (o 2 dátiles procesados)",
+        "amount": 35,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Chía y maní picado",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Prensar mezcla",
+        "instruction": "Mezcla mantequilla de maní tibia con avena, chía, alulosa y 2 cdas de agua; presiona firme en molde rectangular."
+      },
+      {
+        "order": 2,
+        "title": "Refrigerar y cortar",
+        "instruction": "Refrigera 1 hora antes de cortar 6 barritas.",
+        "timerSeconds": 3600
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-04",
+    "slug": "alfajores-maicena-sin-gluten-sin-azucar",
+    "title": "Alfajores Chilenos de Maicena Sin Gluten ni Azúcar",
+    "category": "snacks",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": true,
+    "image": "/images/niche/alfajores-maicena-sin-gluten-sin-azucar.webp",
+    "iconVariant": "snack",
+    "prepMinutes": 30,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "No amases en exceso: une la masa con los dedos fríos y refrigera 15 minutos antes de cortar las tapitas para que se deshagan en la boca.",
+    "ingredients": [
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena (almidón de maíz)",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina o harina de almendras",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa en polvo",
+        "amount": 55,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Mantequilla sin lactosa fría o aceite de coco sólido",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Yemas de huevo + 1 cdta polvos de hornear + ralladura limón",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "manjar_sin_azucar",
+        "name": "Manjar sin azúcar + coco rallado para bordes",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Unir masa arenosa",
+        "instruction": "Mezcla maicena, harina, alulosa y polvos; frota con mantequilla fría, suma yemas y vainilla sin amasar de más y refrigera 15 min.",
+        "timerSeconds": 900
+      },
+      {
+        "order": 2,
+        "title": "Hornear tapitas blancas",
+        "instruction": "Estira de 0,5 cm, corta círculos de 4–5 cm y hornea 9–10 min a 165 °C sin dejar que doren; enfría y rellena con manjar sin azúcar y coco.",
+        "timerSeconds": 570
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-05",
+    "slug": "dip-palta-yogur-bastones-apio",
+    "title": "Dip Fresco de Palta y Yogur con Bastones de Apio y Zanahoria",
+    "category": "snacks",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 8,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack",
+      "once"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Agregar 2 cucharadas de yogur natural evita que la palta se oxide rápido y aligera el dip.",
+    "ingredients": [
+      {
+        "canonicalKey": "palta",
+        "name": "Palta madura",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria y apio en bastones",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de limón y cilantro",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Batir dip cremoso",
+        "instruction": "Muele la palta con yogur natural, limón, sal y cilantro picado."
+      },
+      {
+        "order": 2,
+        "title": "Servir con bastones",
+        "instruction": "Acompaña con bastones frescos de apio y zanahoria."
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-06",
+    "slug": "palitos-queso-yuca-chipa-chileno",
+    "title": "Pancitos Tibios de Queso y Mandioca (Estilo Chipá Sin Gluten)",
+    "category": "snacks",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 24,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Se pueden congelar crudos ya formados en bolitas y hornear directo desde el congelador sumando 4 minutos.",
+    "ingredients": [
+      {
+        "canonicalKey": "almidon_mandioca",
+        "name": "Fécula de mandioca (o chuño)",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Queso rallado sin lactosa",
+        "amount": 140,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevo",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche sin lactosa + 30 g mantequilla/aceite",
+        "amount": 70,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Amasar bolitas",
+        "instruction": "Integra fécula de mandioca, queso, huevo, grasa y leche de a poco hasta lograr masa firme manejable; arma 12 bolitas."
+      },
+      {
+        "order": 2,
+        "title": "Hornear dorados",
+        "instruction": "Hornea a 200 °C por 16 minutos hasta dorar suave y disfruta tibios.",
+        "timerSeconds": 960
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-07",
+    "slug": "hummus-betarraga-limon",
+    "title": "Hummus Colorido de Garbanzos y Betarraga",
+    "category": "snacks",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 10,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Añade 2 cucharadas de agua bien fría mientras procesas para que quede aireado y suave sin usar tahini caro.",
+    "ingredients": [
+      {
+        "canonicalKey": "legumbres",
+        "name": "Garbanzos cocidos",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "betarraga",
+        "name": "Betarraga cocida",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, ajo y comino",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de 1 limón",
+        "amount": 30,
+        "unit": "ml",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Procesar suave",
+        "instruction": "Procesa todos los ingredientes sumando 2 cdas de agua fría hasta lograr crema untable."
+      },
+      {
+        "order": 2,
+        "title": "Servir con crackers",
+        "instruction": "Termina con un chorrito de aceite de oliva y acompaña con crackers de semillas."
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-08",
+    "slug": "almendras-tostadas-romero-merken",
+    "title": "Almendras Tostadas al Romero y Merkén",
+    "category": "snacks",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 12,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Tuesta a fuego bajo o 150 °C vigilando al minuto 8 para no quemar los aceites naturales de la almendra.",
+    "ingredients": [
+      {
+        "canonicalKey": "nueces_almendras",
+        "name": "Almendras crudas enteras",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, romero picado, sal y merkén",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Tostar en sartén u horno",
+        "instruction": "Mezcla almendras con oliva y especias; tuesta en sartén suave 8 min moviendo siempre y enfría.",
+        "timerSeconds": 480
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-09",
+    "slug": "bolitas-limon-coco-semillas",
+    "title": "Bocaditos Refrescantes de Limón, Coco y Chía",
+    "category": "snacks",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 12,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Si la mezcla queda muy suelta, añade 1 cucharada extra de harina de avena o coco antes de refrigerar.",
+    "ingredients": [
+      {
+        "canonicalKey": "coco_rallado",
+        "name": "Coco rallado sin azúcar",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena o almendras",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo y ralladura de 1 limón",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa + 1 cda chía + 2 cdas aceite coco",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Armar y enfriar",
+        "instruction": "Procesa todo, forma bolitas compactas y refrigera 30 min para servir firmes.",
+        "timerSeconds": 1800
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-10",
+    "slug": "chips-manzana-horneados-canela",
+    "title": "Láminas Crocantes de Manzana a la Canela",
+    "category": "snacks",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 40,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Deja que se enfríen dentro del horno apagado y entreabierto para lograr máxima crocancia sin azúcar.",
+    "ingredients": [
+      {
+        "canonicalKey": "manzana",
+        "name": "Manzanas en láminas muy delgadas (2 mm)",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela molida",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Secar lento",
+        "instruction": "Coloca láminas en una sola capa con canela y hornea a 120 °C por 35 minutos volteando una vez.",
+        "timerSeconds": 2100
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-11",
+    "slug": "rollitos-pechuga-pavo-palta",
+    "title": "Rollitos Salados de Lechuga, Pavo Asado y Palta",
+    "category": "snacks",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "snack",
+    "prepMinutes": 8,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack",
+      "once"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa hojas firmes de lechuga costina o escarola bien secas para enrollar sin tortillas.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Pechuga de pavo o pollo asado en tiras",
+        "amount": 140,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta en bastones",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "lechuga",
+        "name": "Hojas grandes de lechuga costina",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Enrollar firme",
+        "instruction": "Pon pavo, palta, sal y limón dentro de cada hoja y enrolla como taquito fresco."
+      }
+    ]
+  },
+  {
+    "id": "rec-snk-12",
+    "slug": "muffins-avena-arandanos-vianda",
+    "title": "Quequitos Mini de Avena y Arándanos para Llevar",
+    "category": "snacks",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "queque",
+    "prepMinutes": 26,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Congela los muffins envueltos de a uno: en la mañana sacas uno para la colación y al mediodía ya está suave.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena sin gluten",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 140,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa + polvos hornear (8 g) + aceite (30 ml)",
+        "amount": 55,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Arándanos",
+        "amount": 90,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Mezclar y repartir",
+        "instruction": "Bate huevos, alulosa, yogur y aceite; integra avena, polvos y arándanos."
+      },
+      {
+        "order": 2,
+        "title": "Hornear en cápsulas",
+        "instruction": "Hornea en moldes de muffin a 170 °C por 18–20 min.",
+        "timerSeconds": 1140
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-01",
+    "slug": "batido-dorado-curcuma-jengibre",
+    "title": "Batido Dorado Antiinflamatorio de Cúrcuma, Jengibre y Coco",
+    "category": "batidos",
+    "requiredTier": "esencial",
+    "isTrialOpen": true,
+    "isGiftRecipe": true,
+    "image": "/images/niche/batido-dorado-curcuma-jengibre.webp",
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "La pizca de pimienta negra y la grasa saludable de la leche de coco o chía multiplican la absorción natural de la cúrcuma.",
+    "ingredients": [
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche de coco o almendras sin azúcar",
+        "amount": 350,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma en polvo + jengibre fresco rallado",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "mango_durazno",
+        "name": "Mango o zapallo cocido frío (da cremosidad)",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Semillas de chía",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela y pizca mínima de pimienta negra",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar 45 segundos",
+        "instruction": "Licúa la leche vegetal con cúrcuma, jengibre, canela, pimienta, fruta y chía hasta espumar.",
+        "timerSeconds": 45
+      },
+      {
+        "order": 2,
+        "title": "Servir al instante",
+        "instruction": "Sirve en vaso frío (o tibio en invierno sin llevar a hervor)."
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-02",
+    "slug": "batido-verde-digestivo-espinaca-pepino",
+    "title": "Batido Verde Ligero de Espinaca, Pepino, Limón y Menta",
+    "category": "batidos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/batido-verde-digestivo-espinaca-pepino.webp",
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Licúa primero la espinaca con el agua o infusión fría para que no queden trocitos verdes molestos antes de sumar la fruta.",
+    "ingredients": [
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca fresca lavada",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "pepino",
+        "name": "Pepino en trozos (con o sin cáscara)",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "manzana",
+        "name": "Manzana verde en trozos",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de 1 limón + hojas de menta fresca",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua fría o con hielo",
+        "amount": 300,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar verde suave",
+        "instruction": "Licúa espinaca y menta con agua 20 segundos; suma pepino, manzana verde y limón por 40 segundos.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-03",
+    "slug": "batido-cacao-mani-sin-azucar",
+    "title": "Batido Saciedad de Cacao Amargo, Maní y Avena",
+    "category": "batidos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Ideal para matar el antojo dulce de la tarde sin subir el azúcar: la grasa del maní y la fibra de la avena sacian por horas.",
+    "ingredients": [
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Bebida vegetal o leche sin lactosa fría",
+        "amount": 350,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "cacao_amargo",
+        "name": "Cacao amargo 100%",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "mantequilla_mani",
+        "name": "Mantequilla de maní sin azúcar",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena fina sin gluten",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa o medio plátano congelado",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar bien frío",
+        "instruction": "Procesa todos los ingredientes con 4 cubos de hielo durante 45 segundos.",
+        "timerSeconds": 45
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-04",
+    "slug": "batido-frutos-rojos-yogur-chia",
+    "title": "Batido Proteico de Arándanos, Yogur Natural y Chía",
+    "category": "batidos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Los frutos rojos tienen bajo impacto glucémico y aportan antioxidantes naturales sin necesitar azúcar añadida.",
+    "ingredients": [
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Arándanos y frutillas congeladas o frescas",
+        "amount": 160,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Agua o bebida de almendras",
+        "amount": 200,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Semillas de chía y toque de vainilla",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar cremoso",
+        "instruction": "Licúa frutos rojos, yogur, bebida vegetal, chía y vainilla por 40 segundos.",
+        "timerSeconds": 40
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-05",
+    "slug": "batido-palta-limon-espinaca",
+    "title": "Batido Cremoso de Palta, Espinaca y Limón",
+    "category": "batidos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "La palta da la textura espesa de un milkshake sin necesidad de plátano ni helado.",
+    "ingredients": [
+      {
+        "canonicalKey": "palta",
+        "name": "Media palta madura",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Puñado de espinaca fresca",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de 1 limón + alulosa a gusto",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Bebida de coco o agua fría",
+        "amount": 300,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar suave",
+        "instruction": "Licúa todos los ingredientes con hielo hasta quedar cremoso.",
+        "timerSeconds": 40
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-06",
+    "slug": "batido-manzana-canela-linaza",
+    "title": "Batido Tibio o Frío de Manzana, Canela y Linaza",
+    "category": "batidos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 6,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "La linaza molida aporta mucílagos muy suaves para el tránsito digestivo.",
+    "ingredients": [
+      {
+        "canonicalKey": "manzana",
+        "name": "Manzana roja picada",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Bebida de avena sin gluten o almendras",
+        "amount": 320,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Linaza molida",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela molida y nuez moscada",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar manzana",
+        "instruction": "Licúa la manzana con la leche vegetal, linaza y canela por 45 segundos.",
+        "timerSeconds": 45
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-07",
+    "slug": "limonada-jengibre-pepino-menta",
+    "title": "Limonada Digestiva de Jengibre, Pepino y Menta (Sin Azúcar)",
+    "category": "batidos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "postre-snack",
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa un trocito pequeño de jengibre fresco (1 cm) para dar frescor sin que pique demasiado.",
+    "ingredients": [
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de 2 limones frescos",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "pepino",
+        "name": "Pepino pelado en trozos",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Jengibre fresco (1 cm) y hojas de menta",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa o stevia (opcional) + 450 ml agua fría",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar y servir frío",
+        "instruction": "Licúa todo 35 segundos, cuela si prefieres más ligero y sirve con hielo.",
+        "timerSeconds": 35
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-08",
+    "slug": "batido-zapallo-especias-chai",
+    "title": "Batido Otoñal de Zapallo Cocido, Canela y Vainilla",
+    "category": "batidos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa zapallo camote cocido bien frío de la cocina del día anterior: da cuerpo dulce sin casi carbohidratos simples.",
+    "ingredients": [
+      {
+        "canonicalKey": "zapallo",
+        "name": "Puré de zapallo camote cocido frío",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche de almendras o sin lactosa",
+        "amount": 320,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela, clavo de olor, jengibre y vainilla",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa a gusto",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar especiado",
+        "instruction": "Licúa todos los ingredientes hasta obtener batido denso y aromático."
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-09",
+    "slug": "batido-pina-apio-jengibre",
+    "title": "Batido Ligero de Piña Natural, Apio y Jengibre",
+    "category": "batidos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa piña fresca (no en tarro con almíbar) y 1 rama de apio para equilibrar dulzor y frescura.",
+    "ingredients": [
+      {
+        "canonicalKey": "pina",
+        "name": "Cubos de piña fresca (sin corazón duro)",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "apio",
+        "name": "Rama de apio picada",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Jengibre fresco (1 cm)",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua fría o agua de coco natural",
+        "amount": 320,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar 45 seg",
+        "instruction": "Licúa hasta triturar por completo la fibra del apio.",
+        "timerSeconds": 45
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-10",
+    "slug": "batido-cafe-almendras-cardamomo",
+    "title": "Batido Helado de Café, Almendras y Canela Sin Azúcar",
+    "category": "batidos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Congela café pasado en cubeteras de hielo para darle textura frappé sin diluir el sabor.",
+    "ingredients": [
+      {
+        "canonicalKey": "cafe",
+        "name": "Café expreso o pasado frío (o descafeinado)",
+        "amount": 100,
+        "unit": "ml",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche de almendras o sin lactosa",
+        "amount": 250,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa + canela + 1 cda harina de almendras o coco",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar tipo frappé",
+        "instruction": "Licúa con 5 cubos de hielo 35 segundos hasta lograr espuma cremosa.",
+        "timerSeconds": 35
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-11",
+    "slug": "batido-pera-espinaca-jengibre",
+    "title": "Batido Suave de Pera, Espinaca y Semillas de Chía",
+    "category": "batidos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "La pera madura tiene fibra suave y sabor neutro que combina perfecto con hojas verdes.",
+    "ingredients": [
+      {
+        "canonicalKey": "pera",
+        "name": "Pera madura sin pepas",
+        "amount": 1.5,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca fresca",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Chía",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua fría o leche vegetal",
+        "amount": 300,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar homogéneo",
+        "instruction": "Licúa 45 segundos hasta integrar chía y espinaca sin trozos.",
+        "timerSeconds": 45
+      }
+    ]
+  },
+  {
+    "id": "rec-bat-12",
+    "slug": "batido-naranja-zanahoria-curcuma",
+    "title": "Batido Vital de Zanahoria, Naranja Natural y Cúrcuma",
+    "category": "batidos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "batido",
+    "prepMinutes": 6,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa la naranja pelada entera con su pulpa (no solo jugo exprimido) para conservar toda la fibra y evitar picos glucémicos.",
+    "ingredients": [
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria cruda troceada fina o cocida fría",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Naranja pelada entera en gajos (sin pepas)",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma y jengibre rallado",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua fría",
+        "amount": 220,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar completo",
+        "instruction": "Licúa por 50 segundos con hielo para aprovechar toda la fibra de la fruta y zanahoria.",
+        "timerSeconds": 50
+      }
+    ]
+  }
+]

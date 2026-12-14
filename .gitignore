@@ -1,0 +1,44 @@
+# --- Secretos y bases locales (NUNCA al control de versiones) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/*.db
+data/*.db-*
+data/*.sqlite*
+
+# --- MCP local con tokens (Claude Code) ---
+# .mcp.json se commitea SOLO si usa ${VAR} (sin tokens en claro). Si metes
+# secretos directos, ignóralo y deja únicamente .mcp.json.example.
+# En DSH el MCP se configura en el perfil (~/.dsh/profiles/...), no aquí.
+# .mcp.json
+
+# --- Dependencias / build (cuando el starter ya tenga app encima) ---
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# --- Logs y temporales ---
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.cache/
+tmp/
+.tmp/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- Estado local del agente (no compartir) ---
+# La memoria de proyecto (.dsh/agent-memory/, memory/) SÍ se versiona: es
+# conocimiento compartido del equipo. Lo efímero de la máquina, no.
+.dsh/local/
+.dsh/tmp/

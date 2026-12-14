@@ -1,0 +1,2640 @@
+[
+  {
+    "id": "rec-des-01",
+    "slug": "panqueques-avena-platanos-sin-azucar",
+    "title": "Panqueques de Avena y Plátano Sin Azúcar",
+    "category": "desayunos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": true,
+    "image": "/images/niche/panqueques-avena-platanos-sin-azucar.webp",
+    "iconVariant": "desayuno",
+    "prepMinutes": 12,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Deja reposar la mezcla 5 minutos antes de verter en la sartén para que la avena espese y no se rompan al darlos vuelta.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena certificada sin gluten (molida o en hojuelas)",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "80 g de harina de arroz + 1 cda de maicena",
+          "whereToFind": "Pasillo harinas de cualquier supermercado"
+        }
+      },
+      {
+        "canonicalKey": "platano",
+        "name": "Plátano maduro",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos enteros",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche vegetal o sin lactosa",
+        "amount": 80,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear sin gluten",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela molida",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuar y reposar",
+        "instruction": "Licúa el plátano, huevos, leche, avena, polvos de hornear y canela hasta obtener una mezcla lisa. Reposa 5 minutos.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Cocinar por lado",
+        "instruction": "Engrasa una sartén antiadherente a fuego medio-bajo. Vierte porciones pequeñas y cocina 2 minutos hasta ver burbujas antes de voltear.",
+        "timerSeconds": 120
+      },
+      {
+        "order": 3,
+        "title": "Servir tibios",
+        "instruction": "Dora 1 minuto por el otro lado y sirve con frutos rojos o yogur natural sin azúcar."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-02",
+    "slug": "huevos-revueltos-espinaca-curcuma",
+    "title": "Huevos Revueltos con Espinaca y Cúrcuma",
+    "category": "desayunos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/huevos-revueltos-espinaca-curcuma.webp",
+    "iconVariant": "desayuno",
+    "prepMinutes": 8,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Agrega la pizca de pimienta negra junto a la cúrcuma y cocina a fuego suave para que el huevo quede cremoso y no seco.",
+    "ingredients": [
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos frescos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca fresca picada",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma en polvo",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva extra virgen",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta en láminas para acompañar",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "pimienta_sal",
+        "name": "Sal de mar y pimienta negra",
+        "amount": null,
+        "unit": "a gusto",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Saltear la espinaca",
+        "instruction": "Calienta el aceite en sartén a fuego medio y saltea la espinaca 1 minuto hasta que reduzca su volumen.",
+        "timerSeconds": 60
+      },
+      {
+        "order": 2,
+        "title": "Cuajar los huevos suave",
+        "instruction": "Bate los huevos con cúrcuma, sal y pimienta. Vierte a fuego bajo moviendo con espátula suavemente por 2 minutos.",
+        "timerSeconds": 120
+      },
+      {
+        "order": 3,
+        "title": "Montar con palta",
+        "instruction": "Retira apenas estén cremosos y sirve junto a láminas de palta."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-03",
+    "slug": "porridge-avena-manzana-canela",
+    "title": "Porridge Tibio de Avena, Manzana y Canela",
+    "category": "desayunos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 10,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa avena certificada libre de gluten y cocina con una pizca de sal para resaltar el dulzor natural de la manzana.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena tradicional certificada sin gluten",
+        "amount": 90,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "90 g de quínoa cocida o en hojuelas",
+          "whereToFind": "Pasillo saludable supermercados Chile"
+        }
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Bebida vegetal o leche sin lactosa",
+        "amount": 350,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "manzana",
+        "name": "Manzana roja picada en cubitos",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Semillas de chía",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa (opcional si la manzana no es dulce)",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela en rama o molida",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Hervir leche y manzana",
+        "instruction": "Pon la bebida vegetal, la manzana picada y la canela en una olla pequeña a fuego medio por 3 minutos.",
+        "timerSeconds": 180
+      },
+      {
+        "order": 2,
+        "title": "Cocinar avena y chía",
+        "instruction": "Agrega la avena sin gluten y la chía. Revuelve constantemente a fuego bajo por 4 minutos hasta espesar.",
+        "timerSeconds": 240
+      },
+      {
+        "order": 3,
+        "title": "Reposar y servir",
+        "instruction": "Apaga, tapa 1 minuto y sirve en bowl."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-04",
+    "slug": "tostadas-pan-semillas-palta-huevo",
+    "title": "Tostadas de Pan de Semillas con Palta y Huevo Pochado",
+    "category": "desayunos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 10,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Tuesta el pan sin gluten directo del congelador: recupera crocancia por fuera sin quedar gomoso.",
+    "ingredients": [
+      {
+        "canonicalKey": "pan_sg_rebanada",
+        "name": "Rebanadas de pan molde sin gluten",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta madura molida",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos frescos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de limón",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Semillas de sésamo y aceite de oliva",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Tostar el pan",
+        "instruction": "Lleva las rebanadas al tostador hasta dorar por ambos lados."
+      },
+      {
+        "order": 2,
+        "title": "Pochar o pasar huevos",
+        "instruction": "Hierve agua suave con 1 cdta de vinagre y cocina los huevos 3 minutos (o hazlos a la plancha).",
+        "timerSeconds": 180
+      },
+      {
+        "order": 3,
+        "title": "Armar tostadas",
+        "instruction": "Muele la palta con limón y sal, unta sobre las tostadas y corona con el huevo y sésamo."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-05",
+    "slug": "tortilla-claras-champinones-perejil",
+    "title": "Omelette Liviano de Champiñones y Perejil",
+    "category": "desayunos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 10,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Saltea primero los champiñones para evaporar su agua antes de agregar el huevo batido.",
+    "ingredients": [
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "champinones",
+        "name": "Champiñones laminados",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Quesillo o queso fresco picado",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "perejil",
+        "name": "Perejil fresco picado",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Dorar champiñones",
+        "instruction": "Saltea los champiñones en aceite de oliva a fuego medio-alto por 3 minutos con pizca de sal.",
+        "timerSeconds": 180
+      },
+      {
+        "order": 2,
+        "title": "Cuajar el omelette",
+        "instruction": "Vierte los huevos batidos con perejil encima y cocina tapado 3 minutos a fuego mínimo.",
+        "timerSeconds": 180
+      },
+      {
+        "order": 3,
+        "title": "Rellenar y doblar",
+        "instruction": "Agrega el quesillo en una mitad, dobla con espátula y sirve."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-06",
+    "slug": "pudding-chia-frutillas-leche-coco",
+    "title": "Pudding Nocturno de Chía y Frutillas",
+    "category": "desayunos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 5,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Revuelve dos veces durante los primeros 10 minutos para que la chía no quede apelmazada en el fondo del frasco.",
+    "ingredients": [
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Semillas de chía",
+        "amount": 4,
+        "unit": "cdas",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche de coco o almendras sin azúcar",
+        "amount": 300,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Frutillas frescas picadas",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa o gotas de stevia",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "vainilla",
+        "name": "Esencia de vainilla",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Mezclar líquido y chía",
+        "instruction": "Mezcla en un frasco la leche vegetal, alulosa, vainilla y chía. Deja reposar 10 minutos y vuelve a revolver.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 2,
+        "title": "Refrigerar",
+        "instruction": "Tapa y refrigera al menos 2 horas o toda la noche."
+      },
+      {
+        "order": 3,
+        "title": "Servir con fruta",
+        "instruction": "Corona con las frutillas picadas justo antes de comer."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-07",
+    "slug": "muffins-salados-huevo-zapallo-italiano",
+    "title": "Muffins Salados de Huevo y Zapallo Italiano",
+    "category": "desayunos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Escurre bien el zapallo italiano rallado apretándolo con un paño limpio para que los muffins no suelten agua en el molde.",
+    "ingredients": [
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "zapallo_italiano",
+        "name": "Zapallo italiano rallado y escurrido",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria rallada fina",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Queso fresco o sin lactosa rallado",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena sin gluten",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva para el molde",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Preparar mezcla",
+        "instruction": "Bate los huevos con sal, pimienta y harina de avena. Incorpora el zapallo escurrido, zanahoria y queso."
+      },
+      {
+        "order": 2,
+        "title": "Hornear en moldes",
+        "instruction": "Reparte en moldes de silicona o aceitados y hornea a 180 °C por 18 minutos hasta cuajar.",
+        "timerSeconds": 1080
+      }
+    ]
+  },
+  {
+    "id": "rec-des-08",
+    "slug": "waffles-harina-almendras-arandanos",
+    "title": "Waffles Crocantes de Almendra y Arándanos",
+    "category": "desayunos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 14,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Espera a que la waflera deje de sacar vapor antes de abrirla para que el waffle sin gluten no se parta por la mitad.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "100 g de harina de avena sin gluten",
+          "whereToFind": "Pasillo saludable de supermercados"
+        }
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear sin gluten",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Arándanos frescos",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Mezclar ingredientes",
+        "instruction": "Bate huevos, yogur y alulosa. Añade la harina de almendras y polvos de hornear hasta integrar."
+      },
+      {
+        "order": 2,
+        "title": "Cocinar en waflera",
+        "instruction": "Agrega los arándanos suavemente, vierte en la waflera precalentada y cocina 4 minutos.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "rec-des-09",
+    "slug": "shakshuka-casera-tomate-albahaca",
+    "title": "Huevos en Salsa de Tomate Natural y Albahaca",
+    "category": "desayunos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 16,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa tomate maduro rallado o passata 100% tomate sin azúcar añadida ni almidones ocultos.",
+    "ingredients": [
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomates maduros picados o triturados",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "pimenton",
+        "name": "Pimentón rojo en tiras finas",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y ajo picado",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "albahaca",
+        "name": "Albahaca fresca o orégano",
+        "amount": null,
+        "unit": "a gusto",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Sofreír base de tomate",
+        "instruction": "Sofríe ajo y pimentón 3 minutos en aceite de oliva; agrega tomate y cocina 6 minutos a fuego medio.",
+        "timerSeconds": 360
+      },
+      {
+        "order": 2,
+        "title": "Cuajar huevos en la salsa",
+        "instruction": "Haz 4 huecos en la salsa, rompe los huevos dentro, tapa la sartén y cocina 4 minutos a fuego bajo.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "rec-des-10",
+    "slug": "arepas-maiz-quesillo-ciboulette",
+    "title": "Arepitas de Maíz con Quesillo y Ciboulette",
+    "category": "desayunos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 15,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Usa harina de maíz precocida certificada sin gluten (no polenta gruesa) y amasa con agua tibia reposando 5 minutos.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_maiz_precocida",
+        "name": "Harina de maíz blanco precocida sin gluten",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "120 g de harina de arroz + 1 cda de maicena (con 150 ml agua)",
+          "whereToFind": "Pasillo internacional de supermercados en Chile"
+        }
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia",
+        "amount": 180,
+        "unit": "ml",
+        "aisle": "otros"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Quesillo fresco desmenuzado",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "ciboulette",
+        "name": "Ciboulette picado fino",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva para dorar",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Hidratar la masa",
+        "instruction": "Mezcla harina de maíz, sal y agua tibia. Reposa 5 minutos, amasa y forma 4 discos planos.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Dorar en sartén",
+        "instruction": "Cocina en sartén aceitada 4 minutos por lado hasta que suenen huecas; abre y rellena con quesillo y ciboulette.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "rec-des-11",
+    "slug": "granola-crocante-horno-sin-azucar",
+    "title": "Granola Casera Crocante con Alulosa y Canela",
+    "category": "desayunos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 25,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Con alulosa, hornea a máximo 155 °C y no la toques hasta enfriar completamente: al enfriarse queda crocante.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena en hojuelas gruesas certificada sin gluten",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "nueces_almendras",
+        "name": "Almendras y nueces troceadas",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Semillas de maravilla o chía",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de coco o maravilla suave",
+        "amount": 40,
+        "unit": "ml",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela y vainilla",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Mezclar ingredientes",
+        "instruction": "Integra avena, frutos secos, semillas, canela, alulosa y aceite hasta humedecer parejo."
+      },
+      {
+        "order": 2,
+        "title": "Hornear a temperatura baja",
+        "instruction": "Extiende en bandeja con papel mantequilla y hornea a 155 °C por 20 minutos removiendo a la mitad.",
+        "timerSeconds": 1200
+      },
+      {
+        "order": 3,
+        "title": "Enfriar sin tocar",
+        "instruction": "Deja enfriar por completo sobre la lata para que endurezca crocante y guarda en frasco hermético."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-12",
+    "slug": "crepes-harina-arroz-ricota-frambuesa",
+    "title": "Crepes Finos de Arroz con Ricota y Frambuesas",
+    "category": "desayunos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 15,
+    "difficulty": "Media",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Revuelve la mezcla entre cada crepe porque la harina de arroz tiende a asentarse en el fondo.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 20,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche sin lactosa o vegetal",
+        "amount": 200,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Ricota fresca o yogur griego",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Frambuesas frescas o descongeladas",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Batir mezcla líquida",
+        "instruction": "Bate huevos, leche, harina de arroz y maicena sin grumos. Reposa 10 minutos.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 2,
+        "title": "Hacer láminas finas",
+        "instruction": "Cocina porciones finas en sartén antiadherente 1 minuto por lado y rellena con ricota y frambuesas.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "rec-des-13",
+    "slug": "tostada-camote-hummus-palta",
+    "title": "Tostadas de Camote Horneado con Palta y Huevo",
+    "category": "desayunos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 18,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Corta el camote a lo largo de 0,7 cm para que funcione firme como base de tostada sin harinas.",
+    "ingredients": [
+      {
+        "canonicalKey": "camote",
+        "name": "Camote pelado en láminas largas de 0,7 cm",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta madura",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos a la plancha",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y merkén suave",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Hornear láminas de camote",
+        "instruction": "Pincela las láminas de camote con oliva y sal. Lleva a horno o airfryer a 190 °C por 12 minutos.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 2,
+        "title": "Servir con palta y huevo",
+        "instruction": "Cubre con palta molida, huevo a la plancha y una pizca de merkén."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-14",
+    "slug": "quinoa-dulce-tibio-pera-nuez",
+    "title": "Bowl Tibio de Quínoa con Pera, Canela y Nueces",
+    "category": "desayunos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 15,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Lava muy bien la quínoa bajo agua fría antes de cocerla para quitar la saponina amarga.",
+    "ingredients": [
+      {
+        "canonicalKey": "arroz_quinoa",
+        "name": "Quínoa lavada (o ya cocida)",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Bebida de almendras sin azúcar",
+        "amount": 250,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "pera",
+        "name": "Pera picada en cubos",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "nueces_almendras",
+        "name": "Nueces picadas",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "canela",
+        "name": "Canela molida",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocinar quínoa en leche",
+        "instruction": "Cocina la quínoa lavada con la bebida vegetal y canela a fuego suave 12 minutos hasta suavizar.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 2,
+        "title": "Añadir pera y nueces",
+        "instruction": "Sirve tibia con la pera picada y nueces encima."
+      }
+    ]
+  },
+  {
+    "id": "rec-des-15",
+    "slug": "revoltijo-tomate-cebollin-merken",
+    "title": "Revoltijo Chileno Liviano de Tomate, Cebollín y Huevo",
+    "category": "desayunos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "desayuno",
+    "prepMinutes": 10,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa la parte verde del cebollín en lugar de cebolla cruda si buscas digestión más suave en la mañana.",
+    "ingredients": [
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomates maduros pelados y picados",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "cebollin",
+        "name": "Cebollín picado fino",
+        "amount": 1,
+        "unit": "tallo",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "cilantro",
+        "name": "Cilantro fresco picado",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Saltear cebollín y tomate",
+        "instruction": "Saltea el cebollín 1 minuto en aceite de oliva y suma el tomate picado por 3 minutos.",
+        "timerSeconds": 180
+      },
+      {
+        "order": 2,
+        "title": "Integrar huevos",
+        "instruction": "Agrega los huevos batidos, cocina moviendo suavemente 2 minutos y termina con cilantro."
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-01",
+    "slug": "marraqueta-chilena-sin-gluten",
+    "title": "Marraqueta Chilena Crujiente Sin Gluten",
+    "category": "once-panaderia",
+    "requiredTier": "esencial",
+    "isTrialOpen": true,
+    "isGiftRecipe": true,
+    "image": "/images/niche/marraqueta-chilena-sin-gluten.webp",
+    "iconVariant": "marraqueta",
+    "prepMinutes": 45,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "No omitas el psyllium ni el vapor al inicio del horneado: el vapor da corteza crocante y dejar enfriar 45 min evita que la miga quede pastosa.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina",
+        "amount": 210,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena (almidón de maíz)",
+        "amount": 170,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "almidon_mandioca",
+        "name": "Fécula de mandioca o chuño",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "80 g de chuño (fécula de papa) de supermercado",
+          "whereToFind": "Pasillo repostería/harinas de cualquier súper en Chile"
+        }
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Psyllium husk molido",
+        "amount": 15,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "10 g goma xantana o 2 cdas chía molida hidratada en 60 ml agua",
+          "whereToFind": "Tostadurías o pasillo saludable de supermercados"
+        }
+      },
+      {
+        "canonicalKey": "levadura_seca",
+        "name": "Levadura seca instantánea",
+        "amount": 12,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "sal",
+        "name": "Sal fina",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia",
+        "amount": 420,
+        "unit": "ml",
+        "aisle": "otros"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de maravilla o oliva suave",
+        "amount": 25,
+        "unit": "ml",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Mezclar secos e hidratar",
+        "instruction": "Mezcla harina de arroz, maicena, fécula de mandioca/chuño, psyllium, levadura y sal. Agrega aceite y agua tibia.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Reposar 12 minutos",
+        "instruction": "Amasa 5 minutos; se verá blanda y pegajosa. Déjala reposar 12 minutos para que el psyllium absorba agua.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 3,
+        "title": "Formar marraquetas",
+        "instruction": "Con manos aceitadas divide en bollitos de 100 g, únelos de a pares y hunde el centro con cuchara de palo aceitada. Leuda tapado 45 minutos.",
+        "timerSeconds": 2700
+      },
+      {
+        "order": 4,
+        "title": "Hornear con vapor",
+        "instruction": "Horno precalentado a 220 °C con un pocillo de agua hirviendo abajo los primeros 5 minutos. Hornea 22–25 minutos hasta dorar y enfría en rejilla antes de cortar.",
+        "timerSeconds": 1500
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-02",
+    "slug": "pan-amasado-chileno-sin-gluten",
+    "title": "Pan Amasado Chileno Suave Sin Gluten",
+    "category": "once-panaderia",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": true,
+    "image": "/images/niche/pan-amasado-chileno-sin-gluten.webp",
+    "iconVariant": "pan",
+    "prepMinutes": 40,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "La masa debe quedar más blanda que el pan amasado de trigo; pincha con tenedor antes de leudar y congela los panes sobrantes apenas enfríen.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 160,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena (almidón de maíz)",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "almidon_mandioca",
+        "name": "Chuño o fécula de tapioca",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana (o psyllium molido)",
+        "amount": 8,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "1 cda de linaza molida hidratada en 3 cdas de agua tibia",
+          "whereToFind": "Supermercados o ferias en Chile"
+        }
+      },
+      {
+        "canonicalKey": "levadura_seca",
+        "name": "Levadura seca",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "sal",
+        "name": "Sal fina",
+        "amount": 8,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva suave o maravilla",
+        "amount": 20,
+        "unit": "ml",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia",
+        "amount": 330,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Integrar y amasar",
+        "instruction": "Mezcla todos los secos parejo, agrega aceite y agua tibia. Amasa 5 minutos hasta lograr masa blanda sin grumos.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Armar y pinchar",
+        "instruction": "Aceita tus manos, arma 6 a 8 bollos aplastados en bandeja con papel mantequilla, pincha con tenedor y leuda tapado 45–60 min.",
+        "timerSeconds": 2700
+      },
+      {
+        "order": 3,
+        "title": "Hornear dorado",
+        "instruction": "Hornea a 190 °C por 25–28 minutos hasta dorar arriba. Deja enfriar en rejilla.",
+        "timerSeconds": 1620
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-03",
+    "slug": "hallulla-rapida-sin-gluten-sarten",
+    "title": "Hallulla Rápida Sin Gluten en Sartén (Sin Levadura)",
+    "category": "once-panaderia",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 18,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Cocina a fuego medio-bajo tapado para que se cocine parejo por dentro sin arrebatarse por fuera.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 110,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear sin gluten",
+        "amount": 6,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 110,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva o maravilla",
+        "amount": 15,
+        "unit": "ml",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "sal",
+        "name": "Sal fina",
+        "amount": 3,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Formar masa de yogur",
+        "instruction": "Mezcla harinas, polvos y sal; suma yogur y aceite hasta unir una masa suave (agrega 1–2 cdas de agua si pide)."
+      },
+      {
+        "order": 2,
+        "title": "Estirar y pinchar",
+        "instruction": "Forma 4 discos finos de 0,8 cm, pincha con tenedor y cocina en sartén tapada 4 minutos por lado a fuego suave.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-04",
+    "slug": "sopaipillas-zapallo-horno-sin-gluten",
+    "title": "Sopaipillas de Zapallo al Horno (Sin Gluten)",
+    "category": "once-panaderia",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/sopaipillas-zapallo-horno-sin-gluten.webp",
+    "iconVariant": "pan",
+    "prepMinutes": 28,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Cuece el zapallo al vapor o al horno para que no quede aguado; así pide menos harina y queda más sabroso.",
+    "ingredients": [
+      {
+        "canonicalKey": "zapallo",
+        "name": "Puré de zapallo camote seco y molido",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "almidon_mandioca",
+        "name": "Chuño o fécula de papa",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Claras de huevo (ligante natural)",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de maravilla o manteca tibia",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear y sal",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Unir masa con zapallo",
+        "instruction": "Mezcla harinas, polvos y sal. Integra el puré de zapallo, claras y aceite hasta lograr una masa lisa."
+      },
+      {
+        "order": 2,
+        "title": "Cortar y pinchar",
+        "instruction": "Estira de 0,5 cm sobre papel mantequilla, corta círculos de 7 cm y pincha con tenedor varias veces."
+      },
+      {
+        "order": 3,
+        "title": "Hornear o usar airfryer",
+        "instruction": "Pincela con un poco de aceite y hornea a 190 °C por 12–14 minutos volteando a la mitad.",
+        "timerSeconds": 780
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-05",
+    "slug": "pizza-casera-crocante-sin-gluten",
+    "title": "Pizza Casera Crocante Sin Gluten (Masa de Arroz y Maicena)",
+    "category": "once-panaderia",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": true,
+    "image": "/images/niche/pizza-casera-crocante-sin-gluten.webp",
+    "iconVariant": "pan",
+    "prepMinutes": 35,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "once",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Pre-hornea la base sola con la salsa 10 minutos a 210 °C antes de agregar el queso y toppings para que quede firme y crocante al doblar.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina",
+        "amount": 130,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena (almidón de maíz)",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana (o 1 cda linaza hidratada)",
+        "amount": 4,
+        "unit": "g",
+        "aisle": "panaderia-harinas",
+        "isSpecial": true,
+        "substitute": {
+          "replacement": "1 cda linaza o chía molida hidratada en 3 cdas de agua tibia",
+          "whereToFind": "Supermercados o ferias en Chile"
+        }
+      },
+      {
+        "canonicalKey": "levadura_seca",
+        "name": "Levadura seca de panadería + 1 cdta sal",
+        "amount": 4,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia + 1,5 cdas aceite de oliva",
+        "amount": 195,
+        "unit": "ml",
+        "aisle": "otros"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Salsa natural de tomate, queso sin lactosa y orégano",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Preparar masa y reposar",
+        "instruction": "Mezcla harinas, xantana, levadura y sal. Suma oliva y agua tibia; amasa 4 minutos y reposa tapada 30 min.",
+        "timerSeconds": 1800
+      },
+      {
+        "order": 2,
+        "title": "Estirar y pre-hornear",
+        "instruction": "Estira fina sobre papel mantequilla aceitado, pincha con tenedor, pon salsa y hornea 11 min a 210 °C.",
+        "timerSeconds": 660
+      },
+      {
+        "order": 3,
+        "title": "Gratinar con toppings",
+        "instruction": "Agrega queso y tus vegetales favoritos; hornea 6 minutos más hasta derretir y dorar bordes.",
+        "timerSeconds": 360
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-06",
+    "slug": "pan-rustico-avena-yogur-molde",
+    "title": "Pan de Molde Suave de Avena y Yogur",
+    "category": "once-panaderia",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 40,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "No lo desmoldes ni cortes en caliente; déjalo reposar 40 minutos en rejilla antes de rebanar.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena certificada sin gluten",
+        "amount": 220,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva suave y sal",
+        "amount": 30,
+        "unit": "ml",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Batir húmedos y secos",
+        "instruction": "Bate huevos, yogur y aceite. Incorpora harina de avena, maicena, polvos y 1 cdta de sal. Reposa 10 min.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 2,
+        "title": "Hornear en molde",
+        "instruction": "Vierte en molde de budín con papel mantequilla y hornea a 180 °C por 32 minutos.",
+        "timerSeconds": 1920
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-07",
+    "slug": "hallulla-tradicional-horno-sin-gluten",
+    "title": "Hallulla Chilena al Horno Sin Gluten",
+    "category": "once-panaderia",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/hallulla-tradicional-horno-sin-gluten.webp",
+    "iconVariant": "pan",
+    "prepMinutes": 35,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Pincela la superficie con leche vegetal antes de hornear para lograr el clásico dorado parejo de la hallulla.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "almidon_mandioca",
+        "name": "Chuño o tapioca",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana",
+        "amount": 7,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "levadura_seca",
+        "name": "Levadura seca",
+        "amount": 6,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite o mantequilla derretida tibia",
+        "amount": 35,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia y 1 cdta de sal",
+        "amount": 250,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Preparar masa lisa",
+        "instruction": "Integra los secos, añade grasa tibia y agua de a poco amasando 5 minutos; reposa 15 minutos tapada.",
+        "timerSeconds": 900
+      },
+      {
+        "order": 2,
+        "title": "Cortar discos y hornear",
+        "instruction": "Estira de 1 cm, corta discos de 10 cm, pincha con tenedor, pincela con leche y hornea 18–20 min a 200 °C.",
+        "timerSeconds": 1140
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-08",
+    "slug": "empanadas-pino-horno-sin-gluten",
+    "title": "Empanadas Chilenas de Pino al Horno Sin Gluten",
+    "category": "once-panaderia",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/empanadas-pino-horno-sin-gluten.webp",
+    "iconVariant": "pan",
+    "prepMinutes": 50,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "El pino debe estar completamente frío (ideal de un día para otro) para no romper ni humedecer la masa sin gluten al repulgar.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz fina",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "almidon_mandioca",
+        "name": "Fécula de mandioca o chuño",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana",
+        "amount": 7,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevo para masa + 1 huevo duro + 1 yema",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "carne_vacuno",
+        "name": "Posta picada fina o molida magra",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "cebolla_comino",
+        "name": "Cebolla en cubos, comino y ají color",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia + 15 g aceite",
+        "amount": 120,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Preparar y enfriar pino",
+        "instruction": "Sofríe cebolla hasta transparentar, agrega carne, comino y ají de color. Cocina 12 minutos y enfría completamente.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 2,
+        "title": "Amasar y reposar",
+        "instruction": "Une harinas, xantana, sal, 1 huevo, aceite y agua tibia; amasa 5 min y reposa 20 min envuelta en film.",
+        "timerSeconds": 1200
+      },
+      {
+        "order": 3,
+        "title": "Armar y hornear",
+        "instruction": "Uslerea entre papel mantequilla, rellena con pino frío, huevo duro y aceituna, sella con agua, pincela y hornea 20 min a 200 °C.",
+        "timerSeconds": 1200
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-09",
+    "slug": "empanadas-queso-ciboulette-airfryer",
+    "title": "Empanaditas de Queso Sin Lactosa en Airfryer",
+    "category": "once-panaderia",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 25,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Sella los bordes presionando bien con tenedor húmedo para que el queso no se escape al derretirse.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Queso laminado o rallado sin lactosa",
+        "amount": 140,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevo",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia + 1 cda aceite",
+        "amount": 90,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Preparar masa y discos",
+        "instruction": "Une secos, huevo, aceite y agua; reposa 15 min y estira círculos sobre papel mantequilla.",
+        "timerSeconds": 900
+      },
+      {
+        "order": 2,
+        "title": "Dorar en airfryer o horno",
+        "instruction": "Rellena con queso, sella con tenedor, rocía gotas de aceite y cocina a 185 °C por 12 minutos.",
+        "timerSeconds": 720
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-10",
+    "slug": "kuchen-frambuesa-sin-azucar-chile",
+    "title": "Kuchen Sureño de Frambuesa Sin Azúcar ni Gluten",
+    "category": "once-panaderia",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/kuchen-frambuesa-sin-azucar-chile.webp",
+    "iconVariant": "queque",
+    "prepMinutes": 40,
+    "difficulty": "Media",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Pre-hornea la base de masa 8 minutos antes de poner la fruta y crema para que quede firme y crocante.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena sin gluten",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur griego o natural espeso",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos (1 base + 2 relleno)",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "frutos_rojos",
+        "name": "Frambuesas frescas o congeladas",
+        "amount": 220,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de coco o mantequilla derretida",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Base crocante prehorneada",
+        "instruction": "Une harinas, 30 g alulosa, aceite y 1 huevo; presiona en molde de 22 cm y hornea 8 min a 170 °C.",
+        "timerSeconds": 480
+      },
+      {
+        "order": 2,
+        "title": "Relleno de yogur y frambuesas",
+        "instruction": "Bate yogur con 2 huevos y 40 g alulosa; distribuye frambuesas en la base, vierte mezcla y hornea 25 min a 165 °C.",
+        "timerSeconds": 1500
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-11",
+    "slug": "dobladitas-livianas-sin-gluten",
+    "title": "Dobladitas Caseras Sin Gluten",
+    "category": "once-panaderia",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 30,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Pincelar con aceite/mantequilla entre cada doblez crea hojaldre suave sin usar trigo.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana",
+        "amount": 6,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Mantequilla sin lactosa o aceite para masa y doblez",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia y sal",
+        "amount": 160,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Formar y estirar discos",
+        "instruction": "Une secos, 20 g grasa y agua tibia; reposa 10 min. Estira discos finos sobre papel mantequilla.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 2,
+        "title": "Doblar en triángulo y hornear",
+        "instruction": "Pincela superficie, dobla en 4 formando triángulo, pincha con tenedor y hornea 18 min a 190 °C.",
+        "timerSeconds": 1080
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-12",
+    "slug": "pan-molde-semillas-psyllium",
+    "title": "Pan de Molde Multisenillas Alto en Fibra",
+    "category": "once-panaderia",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 50,
+    "difficulty": "Media",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "desayuno",
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Las semillas hidratadas en la masa retienen agua y mantienen las rebanadas tiernas varios días.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena certificada sin gluten",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz integral o blanca",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Psyllium molido",
+        "amount": 15,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Mix chía, linaza y sésamo",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "levadura_seca",
+        "name": "Levadura seca y 1 cdta de sal",
+        "amount": 8,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia + 2 cdas aceite de oliva",
+        "amount": 380,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Hidratar masa y leudar",
+        "instruction": "Mezcla secos y semillas, agrega agua tibia y oliva; pon en molde aceitado y leuda 45 min.",
+        "timerSeconds": 2700
+      },
+      {
+        "order": 2,
+        "title": "Hornear parejo",
+        "instruction": "Hornea a 190 °C por 40 minutos hasta sonar hueco al golpear la base; enfría en rejilla antes de rebanar.",
+        "timerSeconds": 2400
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-13",
+    "slug": "churrascas-sarten-sin-gluten",
+    "title": "Churrascas Chilenas a la Sartén o Parrilla",
+    "category": "once-panaderia",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 20,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "once"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Dales vuelta con espátula amplia a fuego medio para dorar sin quemar los polvos de hornear.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 140,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "polvos_hornear",
+        "name": "Polvos de hornear y pizca de sal",
+        "amount": 6,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva o maravilla",
+        "amount": 25,
+        "unit": "ml",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia",
+        "amount": 170,
+        "unit": "ml",
+        "aisle": "otros"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Amasar y formar discos",
+        "instruction": "Une harinas, polvos, sal, aceite y agua tibia hasta formar 5 discos planos pinchados con tenedor."
+      },
+      {
+        "order": 2,
+        "title": "Dorar en sartén seca",
+        "instruction": "Cocina en sartén o plancha caliente 4 minutos por lado y sirve tibias con palta o pebre.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-14",
+    "slug": "calzones-rotos-horno-sin-azucar",
+    "title": "Calzones Rotos al Horno con Alulosa y Limón",
+    "category": "once-panaderia",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 25,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Espolvorea alulosa pulverizada apenas salgan tibios del horno para imitar el clásico azúcar flor.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana",
+        "amount": 5,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa (40 g masa + 20 g espolvorear)",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Ralladura de 1 limón + 1 cdta polvos",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite suave y 30 ml leche vegetal",
+        "amount": 25,
+        "unit": "g",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cortar y girar el centro",
+        "instruction": "Une masa, estira de 0,4 cm entre papel mantequilla, corta rectángulos con tajo al centro y pasa una punta."
+      },
+      {
+        "order": 2,
+        "title": "Hornear sin freír",
+        "instruction": "Pincela suave con aceite y hornea a 180 °C por 12–14 minutos; espolvorea alulosa fina.",
+        "timerSeconds": 780
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-15",
+    "slug": "kuchen-manzana-migas-avena",
+    "title": "Kuchen de Manzana y Migas Crocantes de Avena",
+    "category": "once-panaderia",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "queque",
+    "prepMinutes": 40,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "once",
+      "postre-snack"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Usa manzana verde o fuji en láminas finas con canela y limón para que suelte aroma sin aguarse.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena + hojuelas sin gluten",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "harina_almendras",
+        "name": "Harina de almendras",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "manzana",
+        "name": "Manzanas laminadas finas",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "alulosa",
+        "name": "Alulosa y canela",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de coco o oliva suave",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de medio limón",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Armar base y manzana",
+        "instruction": "Mezcla harinas, alulosa y aceite formando migas; presiona 2/3 en el molde y cubre con manzanas con limón y canela."
+      },
+      {
+        "order": 2,
+        "title": "Cubrir con migas y hornear",
+        "instruction": "Esparce el resto de las migas arriba y hornea 30 minutos a 170 °C.",
+        "timerSeconds": 1800
+      }
+    ]
+  },
+  {
+    "id": "rec-pan-16",
+    "slug": "pan-batido-ajo-romero-focaccia",
+    "title": "Focaccia Esponjosa de Romero y Aceitunas (Sin Gluten)",
+    "category": "once-panaderia",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "pan",
+    "prepMinutes": 45,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "once",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Es una masa más hidratada tipo batido espeso; no agregues harina extra al ponerla en la fuente.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "almidon_mandioca",
+        "name": "Fécula de mandioca o chuño",
+        "amount": 90,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Psyllium o goma xantana",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "levadura_seca",
+        "name": "Levadura seca y 1 cdta sal",
+        "amount": 8,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "agua_tibia",
+        "name": "Agua tibia",
+        "amount": 320,
+        "unit": "ml",
+        "aisle": "otros"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva + romero y aceitunas",
+        "amount": 35,
+        "unit": "ml",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Batir y leudar en fuente",
+        "instruction": "Mezcla secos, 15 ml aceite y agua; pasa a fuente aceitada y leuda 40 minutos tapada.",
+        "timerSeconds": 2400
+      },
+      {
+        "order": 2,
+        "title": "Hacer hoyuelos y hornear",
+        "instruction": "Marca hoyuelos con dedos aceitados, suma romero, aceitunas y resto del oliva; hornea 25 min a 200 °C.",
+        "timerSeconds": 1500
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+node_modules
+.next
+data
+.env
+docs/vip-pdfs-html
+docs/regalo-whatsapp
+scripts
+*.log

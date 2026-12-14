@@ -1,0 +1,50 @@
+{
+  "giftPack": {
+    "title": "8 Recetas Reales de Regalo — Mesa Sana",
+    "subtitle": "Selección variada de desayuno, panadería chilena, almuerzo, cena, queque sano, snack y batido sin azúcar",
+    "filename": "Mesa-Sana-8-Recetas-de-Regalo.pdf",
+    "requiredTier": "gift"
+  },
+  "vipPacks": [
+    {
+      "id": "pack-diabeticos-glucosa",
+      "title": "Recetario Control Glucosa / Diabéticos",
+      "description": "Selección curada de recetas 0% azúcar añadida y baja carga glucémica (desayunos, panes con fibra, almuerzos, cenas, postres con alulosa y batidos).",
+      "filename": "Mesa-Sana-Recetario-Diabeticos-Control-Glucosa.pdf",
+      "requiredTier": "vip",
+      "badge": "Control Glucosa"
+    },
+    {
+      "id": "pack-antiinflamatorio-higado",
+      "title": "Recetario Antiinflamatorio & Hígado Graso + Viandas",
+      "description": "Platos livianos al horno, vapor y plancha con cúrcuma, jengibre y vegetales + viandas base listas para congelar.",
+      "filename": "Mesa-Sana-Antiinflamatorio-Higado-Graso.pdf",
+      "requiredTier": "vip",
+      "badge": "Hígado Graso"
+    },
+    {
+      "id": "pack-panaderia-once",
+      "title": "Panadería & Once Chilena Sin Gluten",
+      "description": "Marraqueta, Hallulla, Pan Amasado, Sopaipillas, Pizza, Empanadas de Pino y Kuchen con medidas reales en gramos.",
+      "filename": "Mesa-Sana-Panaderia-Once-Chilena.pdf",
+      "requiredTier": "vip",
+      "badge": "Panadería Chile"
+    },
+    {
+      "id": "pack-queques-sanos",
+      "title": "Colección Queques Sanos Sin Azúcar ni Gluten",
+      "description": "Todos los queques húmedos chilenos (vainilla-limón, zanahoria-nuez, naranja entera, mármol, amapola, plátano y manzana) + secretos de alulosa.",
+      "filename": "Mesa-Sana-Coleccion-Queques-Sanos.pdf",
+      "requiredTier": "vip",
+      "badge": "Queques VIP"
+    },
+    {
+      "id": "pack-lamina-harinas-refri",
+      "title": "Lámina para el Refrigerador: Harinas, Sustitutos y Batidos",
+      "description": "Tabla rápida de equivalencias de harinas y endulzantes en supermercados de Chile + 12 batidos sin azúcar listos para imprimir.",
+      "filename": "Mesa-Sana-Lamina-Harinas-y-Batidos.pdf",
+      "requiredTier": "vip",
+      "badge": "Para el Refri"
+    }
+  ]
+}

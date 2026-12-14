@@ -1,0 +1,2464 @@
+[
+  {
+    "id": "rec-alm-01",
+    "slug": "charquican-casero-antiinflamatorio",
+    "title": "Charquicán Chileno Casero Antiinflamatorio",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": true,
+    "isGiftRecipe": true,
+    "image": "/images/niche/charquican-casero-antiinflamatorio.webp",
+    "iconVariant": "almuerzo",
+    "prepMinutes": 28,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Usa mayor proporción de zapallo camote y acelga respecto a la papa para hacerlo más liviano, digestivo y lleno de fibra.",
+    "ingredients": [
+      {
+        "canonicalKey": "carne_vacuno",
+        "name": "Posta picada en cubitos o molida magra",
+        "amount": 350,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "zapallo",
+        "name": "Zapallo camote en cubos",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "papas",
+        "name": "Papas peladas en cubos",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Acelga o espinaca picada",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "choclo",
+        "name": "Choclo desgranado",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, ajo, orégano y ají de color",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Sellar carne y aliños",
+        "instruction": "Sofríe ajo y carne en aceite de oliva con orégano y ají de color por 5 minutos.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Cocer verduras",
+        "instruction": "Agrega zapallo, papas, choclo y 200 ml de agua caliente. Tapa y cocina 15 minutos hasta ablandar.",
+        "timerSeconds": 900
+      },
+      {
+        "order": 3,
+        "title": "Moler suave con acelga",
+        "instruction": "Suma la acelga, cocina 3 minutos más, machaca ligeramente dejando trocitos y sirve (opcional con huevo a la plancha)."
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-02",
+    "slug": "pollo-limon-curcuma-quinoa",
+    "title": "Pollo Dorado al Limón y Cúrcuma con Quínoa",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Sella la pechuga en tiras sin moverla los primeros 3 minutos para que quede jugosa y dorada sin resecarse.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Pechuga de pollo en tiras o cubos",
+        "amount": 320,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma molida + pizca de pimienta",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo y ralladura de 1 limón",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "arroz_quinoa",
+        "name": "Quínoa lavada (o arroz integral)",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y perejil",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocer quínoa",
+        "instruction": "Cocina la quínoa en 240 ml de agua con sal durante 14 minutos hasta abrir el grano.",
+        "timerSeconds": 840
+      },
+      {
+        "order": 2,
+        "title": "Sellar pollo especiado",
+        "instruction": "Adoba el pollo con oliva, cúrcuma, pimienta, limón y sal. Dora en sartén 4 minutos por lado y sirve sobre la quínoa.",
+        "timerSeconds": 480
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-03",
+    "slug": "reineta-horno-tomate-albahaca-papas",
+    "title": "Reineta al Horno con Tomates Cherry y Papas Rústicas",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 25,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Hornea primero las papas cortadas finas 10 minutos antes de poner la reineta encima para no sobrecocer el pescado.",
+    "ingredients": [
+      {
+        "canonicalKey": "pescado",
+        "name": "Filetes de reineta o merluza",
+        "amount": 320,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "papas",
+        "name": "Papas en rodajas finas",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomatitos cherry o tomate en gajos",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, orégano y limón",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Base de papas",
+        "instruction": "Hornea las papas en rodajas finas con oliva y sal 10 minutos a 200 °C.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 2,
+        "title": "Hornear reineta y tomates",
+        "instruction": "Pon la reineta y tomates encima con limón y orégano; hornea 12 minutos más.",
+        "timerSeconds": 720
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-04",
+    "slug": "lentejas-guisadas-zapallo-curcuma",
+    "title": "Lentejas Guisadas Digestivas con Zapallo y Cúrcuma",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 30,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Remojar las lentejas 8 horas con 1 chorrito de vinagre o limón reduce notablemente la hinchazón.",
+    "ingredients": [
+      {
+        "canonicalKey": "legumbres",
+        "name": "Lentejas remojadas y escurridas",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "zapallo",
+        "name": "Zapallo en cubos chicos",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria en rodajas finas",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma, comino y laurel",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Sofrito especiado",
+        "instruction": "Saltea zanahoria y zapallo 3 minutos con oliva, comino y cúrcuma.",
+        "timerSeconds": 180
+      },
+      {
+        "order": 2,
+        "title": "Cocer lentejas",
+        "instruction": "Agrega las lentejas remojadas, laurel y 750 ml de agua. Cocina 22 minutos a fuego medio hasta espesar.",
+        "timerSeconds": 1320
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-05",
+    "slug": "budin-zapallo-italiano-quesillo",
+    "title": "Budín Liviano de Zapallo Italiano y Quesillo",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 35,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Saltea los zapallos italianos 6 minutos antes de mezclar con huevo para que evaporen el exceso de agua.",
+    "ingredients": [
+      {
+        "canonicalKey": "zapallo_italiano",
+        "name": "Zapallos italianos en cubos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos batidos",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Quesillo desmenuzado",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Harina de avena o maicena (para ligar)",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y orégano",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Evaporar zapallos",
+        "instruction": "Saltea zapallo italiano con sal y orégano 6 minutos sin tapar hasta secar su jugo; entibia.",
+        "timerSeconds": 360
+      },
+      {
+        "order": 2,
+        "title": "Mezclar y hornear",
+        "instruction": "Integra huevos, quesillo y harina de avena; lleva a budinera aceitada y hornea 22 min a 180 °C.",
+        "timerSeconds": 1320
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-06",
+    "slug": "noquis-papa-sin-gluten-maicena",
+    "title": "Ñoquis Caseros de Papa y Maicena Sin Gluten",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/noquis-papa-sin-gluten-maicena.webp",
+    "iconVariant": "almuerzo",
+    "prepMinutes": 35,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Cuece las papas enteras y CON cáscara para que no absorban agua; así piden menos maicena y los ñoquis quedan suaves como nube.",
+    "ingredients": [
+      {
+        "canonicalKey": "papas",
+        "name": "Papas medianas viejas/harinosas cocidas con cáscara",
+        "amount": 800,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena (almidón de maíz)",
+        "amount": 170,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevo",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva o mantequilla (15 g), sal y nuez moscada",
+        "amount": 15,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Salsa natural de tomate y albahaca para servir",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Hacer puré seco y tibio",
+        "instruction": "Pela las papas calientes, muélelas sin grumos y deja entibiar; suma huevo, grasa, sal y nuez moscada."
+      },
+      {
+        "order": 2,
+        "title": "Unir maicena sin amasar",
+        "instruction": "Incorpora la maicena suavemente sin amasar fuerte, arma rollitos de 1,5 cm, corta y marca con tenedor."
+      },
+      {
+        "order": 3,
+        "title": "Hervir 1 minuto",
+        "instruction": "Échalos en agua hirviendo con sal por tandas; retira apenas floten (~60 seg) y sirve con salsa natural.",
+        "timerSeconds": 60
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-07",
+    "slug": "pollo-arvejado-chileno-liviano",
+    "title": "Pollo Arvejado Chileno Liviano (Sin Caldos Envasados)",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 28,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Los caldos en cubo suelen traer gluten y azúcar ocultos; reemplázalos con laurel, zanahoria y un toque de cúrcuma.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Trutros cortos de pollo sin piel o pechuga",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "arvejas",
+        "name": "Arvejas verdes (frescas o congeladas)",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria en rodelas",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, ajo, orégano y laurel",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Dorar pollo y zanahoria",
+        "instruction": "Dora el pollo en aceite de oliva 4 min por lado con ajo, orégano y laurel.",
+        "timerSeconds": 240
+      },
+      {
+        "order": 2,
+        "title": "Guisar con arvejas",
+        "instruction": "Suma zanahoria, 250 ml agua caliente y cocina 15 min tapado; agrega arvejas los últimos 5 min.",
+        "timerSeconds": 900
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-08",
+    "slug": "tortilla-porotos-verdes-huevo",
+    "title": "Tortilla Chilena Jugosa de Porotos Verdes",
+    "category": "almuerzos",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 18,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa un plato plano aceitado para voltear la tortilla de una sola vez sin romperla.",
+    "ingredients": [
+      {
+        "canonicalKey": "porotos_verdes",
+        "name": "Porotos verdes picados cocidos al dente",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria rallada fina",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y pizca de comino",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Mezclar verduras y huevo",
+        "instruction": "Bate los huevos con sal y comino; mezcla con los porotos verdes cocidos bien escurridos y zanahoria."
+      },
+      {
+        "order": 2,
+        "title": "Cuajar en sartén",
+        "instruction": "Cocina a fuego bajo 5 minutos tapada, voltea con plato y dora 3 minutos más.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-09",
+    "slug": "pastel-choclo-casero-sin-azucar",
+    "title": "Pastel de Choclo Casero Tradicional (Sin Azúcar ni Harina)",
+    "category": "almuerzos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/pastel-choclo-casero-sin-azucar.webp",
+    "iconVariant": "almuerzo",
+    "prepMinutes": 45,
+    "difficulty": "Media",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Espolvorea un toque de alulosa granulada arriba antes de gratinar si quieres costra dorada sin azúcar.",
+    "ingredients": [
+      {
+        "canonicalKey": "choclo",
+        "name": "Choclo pastelero molido o desgranado",
+        "amount": 600,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "albahaca",
+        "name": "Hojas frescas de albahaca",
+        "amount": 10,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "carne_vacuno",
+        "name": "Carne picada o molida + 2 presas de pollo cocidas",
+        "amount": 350,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "cebolla_comino",
+        "name": "Cebolla en cubos, comino y ají color",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos duros + aceitunas",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche sin lactosa o vegetal (para la pastelera)",
+        "amount": 80,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Preparar pino de carne",
+        "instruction": "Sofríe cebolla y carne con comino y ají color 12 minutos; dispone en fuente de greda con pollo, huevo duro y aceituna.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 2,
+        "title": "Cocer pastelera sin harina",
+        "instruction": "Licúa choclo, albahaca y leche; cocina en olla 10 minutos revolviendo hasta espesar naturalmente.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 3,
+        "title": "Gratinar al horno",
+        "instruction": "Cubre el pino con la pastelera, espolvorea pizca de alulosa y hornea 20 minutos a 200 °C hasta dorar.",
+        "timerSeconds": 1200
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-10",
+    "slug": "cazuela-vacuno-liviana-sin-fideos",
+    "title": "Cazuela Chilena Liviana con Quínoa (Sin Gluten)",
+    "category": "almuerzos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/cazuela-vacuno-liviana-sin-fideos.webp",
+    "iconVariant": "almuerzo",
+    "prepMinutes": 40,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Reemplaza el arroz tradicional por quínoa o arroz integral lavado y retira la espuma al inicio para un caldo cristalino y digestivo.",
+    "ingredients": [
+      {
+        "canonicalKey": "carne_vacuno",
+        "name": "Tapapecho magro o pollo en presas",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "zapallo",
+        "name": "Trozos de zapallo camote",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "choclo",
+        "name": "Trozos de choclo",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "porotos_verdes",
+        "name": "Porotos verdes y zanahoria",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "arroz_quinoa",
+        "name": "Quínoa o arroz lavado",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "cilantro",
+        "name": "Cilantro fresco picado",
+        "amount": 3,
+        "unit": "cdas",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Hacer caldo limpio",
+        "instruction": "Sella la carne con ajo y pimentón, cubre con 1,5 L de agua y hierve 20 minutos espumando arriba.",
+        "timerSeconds": 1200
+      },
+      {
+        "order": 2,
+        "title": "Cocer verduras y quínoa",
+        "instruction": "Agrega zapallo, choclo, zanahoria, quínoa y porotos verdes; cocina 15 minutos y sirve con cilantro.",
+        "timerSeconds": 900
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-11",
+    "slug": "garbanzos-curry-espinaca-leche-coco",
+    "title": "Garbanzos Especiados con Espinaca y Leche de Coco",
+    "category": "almuerzos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 18,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Enjuaga muy bien los garbanzos cocidos bajo chorro de agua para mejorar su digestibilidad.",
+    "ingredients": [
+      {
+        "canonicalKey": "legumbres",
+        "name": "Garbanzos cocidos y enjuagados",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca fresca",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomate picado en cubitos",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Leche de coco culinaria (o bebida vegetal)",
+        "amount": 150,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma, jengibre rallado y comino",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Activar especias y tomate",
+        "instruction": "Saltea jengibre, cúrcuma y comino 1 minuto en aceite de oliva; agrega tomate y cocina 4 min.",
+        "timerSeconds": 240
+      },
+      {
+        "order": 2,
+        "title": "Guisar garbanzos",
+        "instruction": "Incorpora garbanzos y leche de coco; hierve suave 6 minutos y apaga agregando espinaca.",
+        "timerSeconds": 360
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-12",
+    "slug": "salmon-plancheta-brocoli-limon",
+    "title": "Salmón Sellado con Brócoli Salteado al Ajo y Limón",
+    "category": "almuerzos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 16,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Sella el salmón comenzando siempre por el lado de la piel a fuego medio-alto para que quede crocante.",
+    "ingredients": [
+      {
+        "canonicalKey": "pescado",
+        "name": "Filetes de salmón (o trucha)",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "brocoli",
+        "name": "Arbolitos de brócoli chicos",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y ajo laminado",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de limón",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Saltear brócoli al dente",
+        "instruction": "Saltea brócoli con 2 cdas de agua tapado 3 minutos y luego 2 minutos con oliva y ajo.",
+        "timerSeconds": 300
+      },
+      {
+        "order": 2,
+        "title": "Sellar salmón",
+        "instruction": "Cocina el salmón 4 min lado piel y 2 min por el otro lado; termina con limón.",
+        "timerSeconds": 360
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-13",
+    "slug": "tallarines-zapallo-italiano-bolonesa",
+    "title": "Espaguetis de Zapallo Italiano con Salsa Boloñesa Casera",
+    "category": "almuerzos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Saltea las tiras de zapallo italiano solo 90 segundos al final para que no suelten agua ni queden blandas.",
+    "ingredients": [
+      {
+        "canonicalKey": "zapallo_italiano",
+        "name": "Zapallos italianos en tiras finas o espirales",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "carne_vacuno",
+        "name": "Carne molida magra",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomate triturado natural sin azúcar",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria rallada fina (quita acidez sin azúcar)",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y orégano",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocer boloñesa sin azúcar",
+        "instruction": "Dora la carne con zanahoria rallada y orégano; agrega tomate natural y hierve suave 12 minutos.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 2,
+        "title": "Saltear tiras rápido",
+        "instruction": "Pasa las tiras de zapallo por sartén caliente 90 segundos con oliva y cubre con la salsa.",
+        "timerSeconds": 90
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-14",
+    "slug": "budin-coliflor-pollo-gratinado",
+    "title": "Pastel Crema de Coliflor y Pollo Desmenuzado",
+    "category": "almuerzos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 35,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Escurre la coliflor cocida sobre paño limpio o sartén seca antes de molerla para lograr un puré firme sin papas.",
+    "ingredients": [
+      {
+        "canonicalKey": "coliflor",
+        "name": "Coliflor cocida al vapor",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "pollo",
+        "name": "Pechuga de pollo cocida y desmenuzada",
+        "amount": 350,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Queso rallado sin lactosa o quesillo",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y nuez moscada",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Puré suave de coliflor",
+        "instruction": "Procesa la coliflor bien escurrida con aceite de oliva, sal y nuez moscada hasta dejar cremosa."
+      },
+      {
+        "order": 2,
+        "title": "Armar y gratinar",
+        "instruction": "Pon el pollo en fuente aceitada, cubre con puré y queso; hornea 18 min a 190 °C hasta dorar.",
+        "timerSeconds": 1080
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-15",
+    "slug": "ceviche-reineta-palta-choclo",
+    "title": "Ceviche Fresco de Reineta con Palta y Choclo",
+    "category": "almuerzos",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 20,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa limón sutil o de pica recién exprimido y sirve de inmediato tras agregar la palta para que no se oscurezca.",
+    "ingredients": [
+      {
+        "canonicalKey": "pescado",
+        "name": "Filete fresco de reineta en cubos de 1,5 cm",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo de 4 limones recién exprimidos",
+        "amount": 100,
+        "unit": "ml",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta en cubos",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "choclo",
+        "name": "Choclo cocido desgranado",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "cilantro",
+        "name": "Cilantro picado, cebolla morada fina y oliva",
+        "amount": 3,
+        "unit": "cdas",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Marinar pescado",
+        "instruction": "Mezcla la reineta con sal, cilantro y jugo de limón; refrigera 12 minutos.",
+        "timerSeconds": 720
+      },
+      {
+        "order": 2,
+        "title": "Integrar frescos",
+        "instruction": "Suma cebolla amortiguada, choclo, palta y un chorrito de aceite de oliva."
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-16",
+    "slug": "vianda-pollo-desmechado-freezer",
+    "title": "Vianda Base: Pollo Desmenuzado Antiinflamatorio para Congelar",
+    "category": "almuerzos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 30,
+    "difficulty": "Fácil",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Congela en bolsas planas con 2 cdas de su propio caldo de cocción para descongelar en 5 minutos sin resecar.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Pechuga de pollo entera",
+        "amount": 800,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma, ajo, laurel y pimentón",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomate triturado o pimentón asado",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocer suave y desmenuzar",
+        "instruction": "Cocina el pollo con laurel, ajo, cúrcuma y 300 ml de agua por 20 minutos; desmenuza con dos tenedores.",
+        "timerSeconds": 1200
+      },
+      {
+        "order": 2,
+        "title": "Hidratar y porcionar",
+        "instruction": "Mezcla con tomate y 1 taza de su caldo; guarda en 6 porciones para congelar hasta 2 meses."
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-17",
+    "slug": "carne-mechada-verduras-freezer",
+    "title": "Vianda Base: Carne Mechada Casera con Verduras (Freezer)",
+    "category": "almuerzos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 60,
+    "difficulty": "Media",
+    "baseServings": 6,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "El pollero ganso o choclillo quedan tiernos con cocción tapada y sirven tanto con ensalada como dentro de pan sin gluten.",
+    "ingredients": [
+      {
+        "canonicalKey": "carne_vacuno",
+        "name": "Pollero ganso o choclillo magro",
+        "amount": 900,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahorias y apio en trozos",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomate natural triturado",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, orégano, laurel y ajo",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Sellar carne completa",
+        "instruction": "Dora la carne por todos sus lados 6 minutos en olla con aceite de oliva.",
+        "timerSeconds": 360
+      },
+      {
+        "order": 2,
+        "title": "Cocción lenta y desmechado",
+        "instruction": "Agrega verduras, tomate, laurel y agua hasta mitad de la carne. Cocina tapado 50 min (25 en olla a presión) y desmecha en su salsa.",
+        "timerSeconds": 3000
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-18",
+    "slug": "pantrucas-caseras-sin-gluten",
+    "title": "Pantrucas Caseras Sin Gluten en Caldo de Verduras",
+    "category": "almuerzos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 30,
+    "difficulty": "Media",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa exactamente la mezcla harina de arroz + maicena + goma xantana para que la masa no se disuelva en el caldo hirviendo.",
+    "ingredients": [
+      {
+        "canonicalKey": "harina_arroz",
+        "name": "Harina de arroz",
+        "amount": 90,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "maicena",
+        "name": "Maicena",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "psyllium_xantana",
+        "name": "Goma xantana",
+        "amount": 4,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos (1 masa + 2 para el caldo)",
+        "amount": 3,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "papas",
+        "name": "Papa, zanahoria y zapallo en cubitos para el caldo",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "cilantro",
+        "name": "Cilantro y orégano",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Masa de pantrucas",
+        "instruction": "Une harinas, xantana, 1 huevo, sal y 50 ml de agua tibia; estira fina de 2 mm entre papel mantequilla y corta cuadros."
+      },
+      {
+        "order": 2,
+        "title": "Cocer en caldo hirviendo",
+        "instruction": "Hierve verduras en 1,2 L agua por 12 min; agrega cuadros de masa uno a uno, cuece 5 min hasta que floten y termina con huevo y cilantro.",
+        "timerSeconds": 300
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-19",
+    "slug": "albondigas-pavo-salsa-pimenton-freezer",
+    "title": "Albóndigas de Pavo en Salsa de Tomate y Pimentón (Freezer)",
+    "category": "almuerzos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 30,
+    "difficulty": "Fácil",
+    "baseServings": 4,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Usa harina de avena sin gluten en vez de pan rallado para dar suavidad a las albóndigas.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Carne molida de pavo o pollo",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "harina_avena_sg",
+        "name": "Avena molida sin gluten",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "panaderia-harinas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevo",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Salsa natural de tomate y pimentón asado",
+        "amount": 350,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y perejil",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Formar bolitas",
+        "instruction": "Mezcla pavo, avena sin gluten, huevo, perejil y sal; arma bolitas y sella en sartén 4 min.",
+        "timerSeconds": 240
+      },
+      {
+        "order": 2,
+        "title": "Terminar en salsa",
+        "instruction": "Vierte la salsa natural de tomate y pimentón; cocina tapado 12 minutos a fuego suave.",
+        "timerSeconds": 720
+      }
+    ]
+  },
+  {
+    "id": "rec-alm-20",
+    "slug": "arroz-verde-espinaca-huevo-palta",
+    "title": "Arroz Verde Antiinflamatorio con Espinaca, Huevo y Palta",
+    "category": "almuerzos",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "almuerzo",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "almuerzo",
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Licuar la espinaca con el caldo caliente tiñe el arroz de verde vibrante y suma clorofila sin cambiar el sabor.",
+    "ingredients": [
+      {
+        "canonicalKey": "arroz_quinoa",
+        "name": "Arroz basmati o grado 1 lavado",
+        "amount": 160,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca fresca + cilantro",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos duros o a la plancha",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta en cubos",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y ajo",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Licuado verde",
+        "instruction": "Licúa espinaca y cilantro con 320 ml de agua tibia."
+      },
+      {
+        "order": 2,
+        "title": "Cocer arroz",
+        "instruction": "Nacara el arroz 1 min en oliva con ajo, vierte el líquido verde y cocina tapado 15 min; sirve con huevo y palta.",
+        "timerSeconds": 900
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-01",
+    "slug": "crema-zapallo-jengibre-digestiva",
+    "title": "Crema Tibia de Zapallo Camote y Jengibre Digestiva",
+    "category": "cenas",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "image": "/images/niche/crema-zapallo-jengibre-digestiva.webp",
+    "iconVariant": "cena",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "La textura cremosa se logra sin crema de leche: usa zanahoria junto al zapallo y licúa en caliente con aceite de oliva crudo.",
+    "ingredients": [
+      {
+        "canonicalKey": "zapallo",
+        "name": "Zapallo camote pelado en cubos",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria en rodajas",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Jengibre fresco rallado + pizca de cúrcuma",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva extra virgen",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "chia_linaza",
+        "name": "Semillas de zapallo o sésamo para servir",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Saltear y hervir suave",
+        "instruction": "Saltea zapallo, zanahoria y jengibre 2 minutos en oliva; cubre justo con agua caliente y cuece 15 min.",
+        "timerSeconds": 900
+      },
+      {
+        "order": 2,
+        "title": "Licuar cremoso",
+        "instruction": "Procesa con parte del caldo hasta lograr crema suave; sirve con semillas encima."
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-02",
+    "slug": "sopa-liviana-pollo-zanahoria-apio",
+    "title": "Sopa Calmante de Pollo, Apio y Zanahoria",
+    "category": "cenas",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 25,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Ideal para noches de estómago inflamado: cocina sin aceites quemados y agrega cilantro solo al apagar el fuego.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Pechuga de pollo en tiras finas",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria en láminas finas",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "apio",
+        "name": "Ramas de apio en medialunas",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Jengibre en lámina y pizca de cúrcuma",
+        "amount": 1,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "cilantro",
+        "name": "Cilantro fresco",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Caldo aromático",
+        "instruction": "Hierve 900 ml de agua con zanahoria, apio, jengibre y sal por 10 minutos.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 2,
+        "title": "Cocer pollo suave",
+        "instruction": "Suma el pollo en tiras finas y cocina 7 minutos más; sirve con cilantro picado.",
+        "timerSeconds": 420
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-03",
+    "slug": "salteado-pollo-zapallo-italiano-12min",
+    "title": "Salteado Nocturno de Pollo y Zapallo Italiano en 12 Minutos",
+    "category": "cenas",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 12,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena",
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Corta el zapallo italiano en medias lunas firmes para que quede crujiente y no sobrecargado en la noche.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Pechuga de pollo en tiras",
+        "amount": 260,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "zapallo_italiano",
+        "name": "Zapallo italiano en medias lunas",
+        "amount": 1.5,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "pimenton",
+        "name": "Pimentón amarillo o rojo en tiras",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, orégano y limón",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Dorar pollo rápido",
+        "instruction": "Saltea el pollo con orégano y sal a fuego medio-alto 4 minutos.",
+        "timerSeconds": 240
+      },
+      {
+        "order": 2,
+        "title": "Sumar verduras",
+        "instruction": "Agrega zapallo italiano y pimentón por 4 minutos sin tapar; termina con jugo de limón.",
+        "timerSeconds": 240
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-04",
+    "slug": "ensalada-tibia-quinoa-espinaca-huevo",
+    "title": "Ensalada Tibia de Quínoa, Espinaca y Huevo Blando",
+    "category": "cenas",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 15,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Si dejas quínoa cocida refrigerada en la semana, esta cena queda lista en 6 minutos reales.",
+    "ingredients": [
+      {
+        "canonicalKey": "arroz_quinoa",
+        "name": "Quínoa cocida tibia",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca baby o tierna",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos cocidos 6 minutos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta en láminas",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y limón",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocer huevos 6 min",
+        "instruction": "Cuece los huevos en agua hirviendo exactamente 6 minutos para yema cremosa.",
+        "timerSeconds": 360
+      },
+      {
+        "order": 2,
+        "title": "Montar plato tibio",
+        "instruction": "Mezcla espinaca con quínoa tibia, aliña con oliva y limón y corona con huevo y palta."
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-05",
+    "slug": "crema-brocoli-espinaca-aceite-oliva",
+    "title": "Crema Verde Liviana de Brócoli y Espinaca",
+    "category": "cenas",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 18,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Agrega las hojas de espinaca justo al apagar el fuego antes de licuar: mantiene el color verde brillante y preserva vitaminas.",
+    "ingredients": [
+      {
+        "canonicalKey": "brocoli",
+        "name": "Brócoli troceado (tallo y flores)",
+        "amount": 350,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca fresca",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "cebollin",
+        "name": "Parte blanca de cebollín o puerro",
+        "amount": 1,
+        "unit": "tallo",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva extra virgen",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocinar brócoli suave",
+        "instruction": "Saltea cebollín 2 min, agrega brócoli y 450 ml agua caliente; cuece 10 minutos.",
+        "timerSeconds": 600
+      },
+      {
+        "order": 2,
+        "title": "Licuar con espinaca",
+        "instruction": "Apaga el fuego, agrega espinaca cruda, aceite de oliva y sal; licúa hasta textura aterciopelada."
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-06",
+    "slug": "merluza-papillote-zanahoria-limon",
+    "title": "Merluza al Papillote con Zanahoria y Limón (Sin Fritura)",
+    "category": "cenas",
+    "requiredTier": "esencial",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 18,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena",
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Usa papel mantequilla bien cerrado como sobre para cocinar al vapor dentro del horno sin ensuciar bandejas.",
+    "ingredients": [
+      {
+        "canonicalKey": "pescado",
+        "name": "Filetes de merluza o congrio",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahoria en tiras muy finas",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Rodajas finas de limón",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y eneldo o perejil",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Armar sobre",
+        "instruction": "Coloca cama de zanahoria en papel mantequilla, el filete encima, oliva, sal, perejil y limón; cierra los bordes."
+      },
+      {
+        "order": 2,
+        "title": "Hornear al vapor",
+        "instruction": "Hornea 14 minutos a 190 °C y sirve directo desde el papel.",
+        "timerSeconds": 840
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-07",
+    "slug": "tortilla-acelga-horno-sin-harina",
+    "title": "Tortilla de Acelga al Horno Sin Harinas",
+    "category": "cenas",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 24,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Escurre la acelga con las manos después de blanquearla 1 minuto para que quede firme.",
+    "ingredients": [
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Hojas de acelga picadas",
+        "amount": 220,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 4,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Quesillo picado fino",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y pizca de nuez moscada",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Blanquear y escurrir",
+        "instruction": "Saltea la acelga 2 minutos, escurre bien y mezcla con huevos batidos y quesillo."
+      },
+      {
+        "order": 2,
+        "title": "Cuajar en molde",
+        "instruction": "Hornea en molde aceitado 16 minutos a 180 °C.",
+        "timerSeconds": 960
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-08",
+    "slug": "tomates-rellenos-atun-palta-yogur",
+    "title": "Tomates Rellenos con Atún, Palta y Yogur al Limón",
+    "category": "cenas",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 10,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena",
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Reemplaza la mayonesa tradicional por 2 cucharadas de yogur natural + limón + oliva: igual de cremoso y sin aceites refinados.",
+    "ingredients": [
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomates medianos firmes ahuecados",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "atun",
+        "name": "Tarro de atún al agua escurrido",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "palta",
+        "name": "Palta en cubitos",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "yogur_natural",
+        "name": "Yogur natural sin azúcar",
+        "amount": 2,
+        "unit": "cdas",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Limón, ciboulette y oliva",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Ahuecar y escurrir",
+        "instruction": "Ahueca los tomates con cuchara y déjalos boca abajo 3 minutos sobre papel."
+      },
+      {
+        "order": 2,
+        "title": "Mezclar relleno y servir",
+        "instruction": "Integra atún, palta, yogur, limón y ciboulette; rellena y sirve fresco."
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-09",
+    "slug": "crema-zanahoria-naranja-curcuma",
+    "title": "Crema Suave de Zanahoria, Toque de Naranja y Cúrcuma",
+    "category": "cenas",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Un toque de ralladura de naranja fresca al final levanta el dulzor natural de la zanahoria.",
+    "ingredients": [
+      {
+        "canonicalKey": "zanahoria",
+        "name": "Zanahorias peladas en rodajas",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "limon_naranja",
+        "name": "Jugo y ralladura de media naranja",
+        "amount": 0.5,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "curcuma_jengibre",
+        "name": "Cúrcuma y pizca de pimienta",
+        "amount": 0.5,
+        "unit": "cdta",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Cocer zanahorias",
+        "instruction": "Cocina la zanahoria con cúrcuma y 500 ml de agua por 16 minutos hasta quedar bien blanda.",
+        "timerSeconds": 960
+      },
+      {
+        "order": 2,
+        "title": "Licuar con oliva y naranja",
+        "instruction": "Licúa con aceite de oliva, jugo y ralladura de naranja; sirve bien tibia."
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-10",
+    "slug": "zapallo-italiano-relleno-pollo-arroz",
+    "title": "Zapallos Italianos Rellenos de Pollo Picado y Verduras",
+    "category": "cenas",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 32,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena",
+      "almuerzo"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "Pre-hornea las mitades ahuecadas 6 minutos antes de rellenar para que queden tiernas pero firmes.",
+    "ingredients": [
+      {
+        "canonicalKey": "zapallo_italiano",
+        "name": "Zapallos italianos partidos a lo largo",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "pollo",
+        "name": "Pollo picado fino o molido",
+        "amount": 220,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomate picado en cubos",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Queso rallado sin lactosa",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y orégano",
+        "amount": 1,
+        "unit": "cda",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Ahuecar y saltear relleno",
+        "instruction": "Ahueca los zapallos y saltea la pulpa con pollo, tomate, oliva y orégano por 6 minutos.",
+        "timerSeconds": 360
+      },
+      {
+        "order": 2,
+        "title": "Rellenar y gratinar",
+        "instruction": "Rellena las barquitas, espolvorea queso y hornea 15 min a 190 °C.",
+        "timerSeconds": 900
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-11",
+    "slug": "ensalada-tibia-lentejas-berenjena",
+    "title": "Ensalada Tibia Nocturna de Lentejas, Zapallo Asado y Rúcula",
+    "category": "cenas",
+    "requiredTier": "completo",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Ideal para aprovechar lentejas cocidas guardadas en el refrigerador.",
+    "ingredients": [
+      {
+        "canonicalKey": "legumbres",
+        "name": "Lentejas cocidas escurridas",
+        "amount": 180,
+        "unit": "g",
+        "aisle": "despensa"
+      },
+      {
+        "canonicalKey": "zapallo",
+        "name": "Cubos de zapallo asado al horno",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Rúcula o espinaca fresca",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y jugo de limón",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Asar zapallo rápido",
+        "instruction": "Asa los cubos de zapallo con oliva y sal 15 minutos a 200 °C.",
+        "timerSeconds": 900
+      },
+      {
+        "order": 2,
+        "title": "Mezclar tibio",
+        "instruction": "Integra lentejas tibias, zapallo y rúcula; aliña con limón y oliva."
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-12",
+    "slug": "crema-coliflor-puerro-almendras",
+    "title": "Crema Aterciopelada de Coliflor y Puerro Sin Lácteos",
+    "category": "cenas",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 22,
+    "difficulty": "Fácil",
+    "baseServings": 3,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio",
+      "Apto Freezer"
+    ],
+    "mealSlots": [
+      "cena"
+    ],
+    "freezerFriendly": true,
+    "troubleshootingTip": "La coliflor bien cocida y licuada con 1 cucharada de almendras o aceite de oliva queda tan sedosa como una crema con lácteos.",
+    "ingredients": [
+      {
+        "canonicalKey": "coliflor",
+        "name": "Floretes de coliflor",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "cebollin",
+        "name": "Puerro o parte blanca de cebollín en rodajas",
+        "amount": 1,
+        "unit": "unidad",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "leche_vegetal",
+        "name": "Bebida de almendras sin azúcar (o caldo)",
+        "amount": 150,
+        "unit": "ml",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva y nuez moscada",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Sudar puerro y cocer",
+        "instruction": "Saltea el puerro 3 min en oliva, añade coliflor y 400 ml agua; cuece 14 min.",
+        "timerSeconds": 840
+      },
+      {
+        "order": 2,
+        "title": "Licuar con bebida vegetal",
+        "instruction": "Procesa agregando la bebida vegetal tibia y nuez moscada."
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-13",
+    "slug": "huevos-al-plato-espinaca-tomate",
+    "title": "Huevos Horneados en Pocillo con Espinaca y Quesillo",
+    "category": "cenas",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 16,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena",
+      "desayuno"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Cocina 10–12 minutos para dejar la clara cuajada y la yema suave.",
+    "ingredients": [
+      {
+        "canonicalKey": "espinaca_acelga",
+        "name": "Espinaca picada salteada",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "huevo",
+        "name": "Huevos",
+        "amount": 2,
+        "unit": "unidades",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "quesillo_queso",
+        "name": "Quesillo en cubitos",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "lacteos-huevos"
+      },
+      {
+        "canonicalKey": "tomate",
+        "name": "Tomate en cubos chicos",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Armar pocillos",
+        "instruction": "Distribuye espinaca, tomate y quesillo en 2 pocillos aptos para horno; casca 1 huevo en cada uno."
+      },
+      {
+        "order": 2,
+        "title": "Hornear o airfryer",
+        "instruction": "Cocina a 180 °C por 11 minutos y sirve tibio.",
+        "timerSeconds": 660
+      }
+    ]
+  },
+  {
+    "id": "rec-cen-14",
+    "slug": "pechuga-pavo-plancha-puré-zapallo",
+    "title": "Pechuga de Pavo a la Plancha con Puré Rústico de Zapallo",
+    "category": "cenas",
+    "requiredTier": "vip",
+    "isTrialOpen": false,
+    "isGiftRecipe": false,
+    "iconVariant": "cena",
+    "prepMinutes": 20,
+    "difficulty": "Fácil",
+    "baseServings": 2,
+    "badges": [
+      "Sin Gluten",
+      "Sin Azúcar",
+      "Antiinflamatorio"
+    ],
+    "mealSlots": [
+      "cena",
+      "almuerzo"
+    ],
+    "freezerFriendly": false,
+    "troubleshootingTip": "Un filete delgado de pavo necesita solo 2,5 minutos por lado a fuego medio para no quedar seco.",
+    "ingredients": [
+      {
+        "canonicalKey": "pollo",
+        "name": "Escalopas de pavo",
+        "amount": 280,
+        "unit": "g",
+        "aisle": "proteinas"
+      },
+      {
+        "canonicalKey": "zapallo",
+        "name": "Zapallo camote cocido al vapor",
+        "amount": 350,
+        "unit": "g",
+        "aisle": "verduras-frutas"
+      },
+      {
+        "canonicalKey": "aceite_oliva",
+        "name": "Aceite de oliva, romero y sal",
+        "amount": 1.5,
+        "unit": "cdas",
+        "aisle": "despensa"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "title": "Puré con oliva",
+        "instruction": "Muele el zapallo caliente con tenedor, aceite de oliva y sal hasta lograr puré suave."
+      },
+      {
+        "order": 2,
+        "title": "Sellar escalopas",
+        "instruction": "Sella el pavo con romero 2,5 minutos por lado y sirve junto al puré.",
+        "timerSeconds": 150
+      }
+    ]
+  }
+]
