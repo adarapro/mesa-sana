@@ -339,7 +339,7 @@ const recipePagesHtml = (await Promise.all(
             <span class="brand-main">mesa sana</span>
             <span class="brand-sub">SIN GLUTEN / SIN AZÚCAR</span>
           </div>
-          <div class="frame-right-kicker">RECETA DE REGALO ${recNum} DE 08</div>
+          <div class="frame-right-kicker">MUESTRA REAL · RECETA ${recNum} DE 08</div>
         </div>
 
         <div class="recipe-sheet ${isDenseRecipe ? 'dense' : ''}">
@@ -449,7 +449,7 @@ const html = `<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
-  <title>Mesa Sana — 8 Recetas Reales de Regalo</title>
+  <title>Mesa Sana — Selección de 8 Recetas Reales</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -1494,7 +1494,7 @@ const html = `<!doctype html>
   <!-- ==================== PAGE 1: COVER ==================== -->
   <section class="page cover-page">
     <div class="cover-top-strip">
-      REGALO DE BIENVENIDA · MESA SANA BY PACK DIGITAL PRO · 100% PARA TU CELULAR
+      SELECCIÓN DE MUESTRA · MESA SANA BY PACK DIGITAL PRO · 100% PARA TU CELULAR
     </div>
 
     <div class="cover-content">
@@ -1508,7 +1508,7 @@ const html = `<!doctype html>
         </div>
       </div>
 
-      <div class="kicker">8 RECETAS REALES DE REGALO · EDICIÓN CHILE</div>
+      <div class="kicker">8 RECETAS REALES DE MUESTRA · EDICIÓN CHILE</div>
 
       <h1 class="hero-headline cover-h1">
         8 recetas reales.<br/>
@@ -1526,7 +1526,7 @@ const html = `<!doctype html>
       </ul>
 
       <div class="cover-price-anchor">
-        <div class="cover-price-kicker">APP COMPLETA DESDE</div>
+        <div class="cover-price-kicker">COLECCIÓN COMPLETA DESDE</div>
         <div class="cover-price-num">$4.700<span>CLP</span></div>
         <div class="cover-price-sub">Pago único · Hasta 105 recetas + herramientas</div>
       </div>
@@ -1534,7 +1534,7 @@ const html = `<!doctype html>
 
     <div class="cover-floating-badge">
       <div class="badge-big-num">8</div>
-      <div class="badge-small-text">RECETAS<br/>DE REGALO</div>
+      <div class="badge-small-text">RECETAS<br/>DE MUESTRA</div>
     </div>
 
     <div class="cover-photo-ring">
@@ -1692,8 +1692,8 @@ const html = `<!doctype html>
         <div class="pay-price-sub">Inicial $4.700 · Completo $7.700 · Familiar VIP $11.700</div>
       </div>
       <div class="pay-badge-card">
-        <img src="${logoUri}" alt="App Mesa Sana" />
-        <span>MINI APP<br/>105 RECETAS</span>
+        <img src="${logoUri}" alt="Mesa Sana" />
+        <span>RECETARIO<br/>105 RECETAS</span>
       </div>
     </div>
 
@@ -1763,7 +1763,7 @@ const html = `<!doctype html>
 
 const htmlPath = path.join(ROOT, 'docs/regalo-whatsapp/mesa-sana-8-recetas.html');
 const pdfOutDir = path.join(ROOT, 'public/pdfs');
-const pdfPath = path.join(pdfOutDir, 'Mesa-Sana-8-Recetas-de-Regalo.pdf');
+const pdfPath = path.join(pdfOutDir, 'Mesa-Sana-Muestra-8-Recetas.pdf');
 fs.mkdirSync(path.dirname(htmlPath), { recursive: true });
 fs.mkdirSync(pdfOutDir, { recursive: true });
 fs.writeFileSync(htmlPath, html, 'utf8');
