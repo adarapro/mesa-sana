@@ -163,7 +163,7 @@ async function buildCoverCircleDataUri(relWebPath) {
   return `data:image/jpeg;base64,${finalJpg.toString('base64')}`;
 }
 
-const coverCircleUri = await buildCoverCircleDataUri('/images/niche/hero-mesa-sana.webp');
+const coverCircleUri = await buildCoverCircleDataUri('/images/niche/pastel-choclo-casero-sin-azucar.webp');
 const logoUri = await imgDataUri('/images/niche/logo-mesa-sana.webp', 256, 86);
 
 // Page 2: 9-card visual showcase grid (exact Reference Page 2 visual energy)
@@ -176,7 +176,7 @@ const categoryCards = await Promise.all([
     path: '/images/niche/huevos-revueltos-espinaca-curcuma.webp',
   },
   {
-    topLabel: 'MESA SANA',
+    topLabel: 'BONO INCLUIDO',
     title: 'PANADERÍA',
     bigWord: 'CHILENA',
     pill: 'MARRAQUETA · HALLULLA · AMASADO',
@@ -248,8 +248,8 @@ const appTools = await Promise.all([
     kicker: 'HERRAMIENTA 2',
     coverTop: 'MESA SANA',
     coverTitle: 'BUSCADOR\nDE COCINA',
-    coverPill: 'PLAN B CHILE',
-    title: '«¿Qué tengo en mi cocina?» + Plan B',
+    coverPill: 'SUSTITUTOS CHILE',
+    title: '«¿Qué tengo en mi cocina?» + Reemplazos',
     desc: 'Toca los ingredientes que tienes hoy en tu casa (pollo, avena, zapallo, maicena) y ve qué preparar al instante con reemplazos chilenos.',
     path: '/images/niche/noquis-papa-sin-gluten-maicena.webp',
   },
@@ -316,7 +316,7 @@ const recipePagesHtml = (await Promise.all(
                <p>${esc(r.troubleshootingTip)}</p>
              </div>
              <div class="note-card planb-card">
-               <div class="note-kicker red">Plan B en Chile (Sustitutos)</div>
+               <div class="note-kicker red">Reemplazos en Chile (Sustitutos)</div>
                ${substitutes
                  .map(
                    (s) =>
@@ -1516,7 +1516,7 @@ const html = `<!doctype html>
       </h1>
 
       <p class="cover-lead">
-        Panadería chilena crujiente, comidas caseras antiinflamatorias, queques húmedos y batidos con ingredientes de cualquier supermercado de Chile ${CL_FLAG_SVG}
+        Desayunos rápidos, almuerzos contundentes, cenas livianas, postres sin azúcar y batidos con ingredientes de cualquier supermercado de Chile ${CL_FLAG_SVG}
       </p>
 
       <ul class="cover-checks">
@@ -1565,7 +1565,7 @@ const html = `<!doctype html>
     </div>
 
     <div class="showcase-note">
-      En las próximas 8 páginas te regalamos <strong>8 recetas reales</strong> de estas categorías (Marraqueta, Pan Amasado, Pizza, Charquicán, Queque Sano, Alfajores, Panqueques y Batido Dorado).
+      En las próximas 8 páginas te compartimos <strong>8 recetas reales</strong> de estas categorías (Huevos con Espinaca y Cúrcuma, Cazuela Liviana, Pastel de Choclo, Charquicán, Crema de Zapallo y Jengibre, Queque de Vainilla y Limón, Leche Asada Sin Azúcar y Batido Verde).
     </div>
   </section>
 
@@ -1626,7 +1626,7 @@ const html = `<!doctype html>
           </div>
         </div>
         <ul class="plan-bullets">
-          <li><span class="mini-check">✓</span><span><strong>40 recetas</strong> en las 7 categorías (incl. Marraqueta, Hallulla, Pan Amasado, Pizza, Ñoquis, Pie de Limón y Queque Sano).</span></li>
+          <li><span class="mini-check">✓</span><span><strong>40 recetas</strong> en las 7 categorías (Desayunos, Almuerzos, Cenas, Postres sin azúcar, Snacks y Batidos + <strong>Bono de Panadería Sin Gluten</strong>).</span></li>
           <li><span class="mini-check">✓</span><span>Buscador «¿Qué tengo en mi cocina?» + Lista del Súper + Temporizador integrado + Descarga/Impresión PDF individual.</span></li>
         </ul>
       </div>
