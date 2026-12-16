@@ -127,8 +127,8 @@ const CATEGORY_LABELS = {
 async function buildCoverCircleDataUri(relWebPath) {
   const clean = relWebPath.replace(/^\//, '');
   const full = path.join(ROOT, 'public', clean);
-  const outer = 900;
-  const inner = 816;
+  const outer = 480;
+  const inner = 435;
   const offset = Math.round((outer - inner) / 2);
 
   const circleMask = Buffer.from(
@@ -156,15 +156,15 @@ async function buildCoverCircleDataUri(relWebPath) {
     .toBuffer();
 
   const finalJpg = await sharp(composedPng)
-    .extract({ left: 0, top: 0, width: 783, height: 796 })
-    .jpeg({ quality: 84, mozjpeg: true })
+    .extract({ left: 0, top: 0, width: 417, height: 424 })
+    .jpeg({ quality: 58, mozjpeg: true })
     .toBuffer();
 
   return `data:image/jpeg;base64,${finalJpg.toString('base64')}`;
 }
 
 const coverCircleUri = await buildCoverCircleDataUri('/images/niche/pastel-choclo-casero-sin-azucar.webp');
-const logoUri = await imgDataUri('/images/niche/logo-mesa-sana.webp', 256, 86);
+const logoUri = await imgDataUri('/images/niche/logo-mesa-sana.webp', 160, 65);
 
 // Page 2: 9-card visual showcase grid (exact Reference Page 2 visual energy)
 const categoryCards = await Promise.all([
@@ -231,7 +231,7 @@ const categoryCards = await Promise.all([
     pill: '12 RECETAS · CERO AZÚCAR',
     path: '/images/niche/batido-verde-digestivo-espinaca-pepino.webp',
   },
-].map(async (c) => ({ ...c, uri: await imgDataUri(c.path, 480, 76) })));
+].map(async (c) => ({ ...c, uri: await imgDataUri(c.path, 190, 50) })));
 
 // Page 11: 4 App Modules / Tools (Reference Page 3 layout)
 const appTools = await Promise.all([
@@ -271,13 +271,13 @@ const appTools = await Promise.all([
     desc: 'Imprime tus recetas favoritas cuando quieras y desbloquea la Colección Especial de Queques Sanos, Viandas para Congelar y 12 Batidos.',
     path: '/images/niche/flan-leche-asada-sin-azucar.webp',
   },
-].map(async (t) => ({ ...t, uri: await imgDataUri(t.path, 420, 76) })));
+].map(async (t) => ({ ...t, uri: await imgDataUri(t.path, 220, 54) })));
 
 // Pages 3..10: 8 Real Gift Recipes (Exact Reference Pages 4–7 energy!)
 const recipePagesHtml = (await Promise.all(
   giftRecipes.map(async (r, idx) => {
     const recNum = String(idx + 1).padStart(2, '0');
-    const photoUri = await imgDataUri(r.image, 860, 80);
+    const photoUri = await imgDataUri(r.image, 390, 50);
     const substitutes = r.ingredients.filter((ing) => ing.substitute);
 
     // Scale title font smoothly so long titles fit crisp on 1-2 lines without crowding
@@ -450,9 +450,6 @@ const html = `<!doctype html>
 <head>
   <meta charset="utf-8" />
   <title>Mesa Sana — Selección de 8 Recetas Reales</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     @page {
       size: A4 portrait;
@@ -464,7 +461,7 @@ const html = `<!doctype html>
       padding: 0;
     }
     body {
-      font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+      font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
       color: #113726;
       background: #F8FAF5;
       -webkit-print-color-adjust: exact;
@@ -507,7 +504,7 @@ const html = `<!doctype html>
       line-height: 1;
     }
     .brand-dark .brand-main {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Segoe UI', Arial, sans-serif;
       font-size: 18pt;
       font-weight: 800;
       letter-spacing: -0.03em;
@@ -538,14 +535,14 @@ const html = `<!doctype html>
       margin-bottom: 3mm;
     }
     .hero-headline {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Segoe UI', Arial, sans-serif;
       font-weight: 800;
       color: #113726;
       letter-spacing: -0.03em;
       line-height: 1.08;
     }
     .hero-headline .italic-accent {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: Georgia, 'Times New Roman', serif;
       font-style: italic;
       font-weight: 600;
       letter-spacing: -0.01em;
@@ -672,7 +669,6 @@ const html = `<!doctype html>
       border-radius: 50%;
       background: #B7E567;
       border: 4.5px solid #FFFFFF;
-      box-shadow: 0 10px 26px rgba(17, 55, 38, 0.22);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -718,7 +714,7 @@ const html = `<!doctype html>
       position: relative;
       border-radius: 11px;
       overflow: hidden;
-      box-shadow: 0 6px 16px rgba(17, 55, 38, 0.16);
+      border: 1px solid #C8D6BE;
       background: #142219;
     }
     .cat-card img {
@@ -755,22 +751,20 @@ const html = `<!doctype html>
       padding: 1.5px 6px;
     }
     .cat-title {
-      font-family: 'Montserrat', sans-serif;
+      font-family: Arial, 'Segoe UI', sans-serif;
       font-size: 13pt;
       font-weight: 900;
       color: #FFFFFF;
       line-height: 1.05;
       letter-spacing: 0.02em;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
     }
     .cat-big {
-      font-family: 'Montserrat', sans-serif;
+      font-family: Arial, 'Segoe UI', sans-serif;
       font-size: 17.5pt;
       font-weight: 900;
       color: #FFFFFF;
       line-height: 1.02;
       margin-bottom: 2.5mm;
-      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.75);
     }
     .cat-pill {
       font-size: 6.7pt;
@@ -842,7 +836,7 @@ const html = `<!doctype html>
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+      border: 1.5px solid #2A1618;
     }
     .recipe-hero-photo {
       width: 100%;
@@ -898,7 +892,7 @@ const html = `<!doctype html>
     .blank-space-watermark {
       margin: auto 0;
       text-align: center;
-      font-family: 'Montserrat', sans-serif;
+      font-family: Arial, 'Segoe UI', sans-serif;
       font-size: 13pt;
       font-weight: 800;
       letter-spacing: 0.28em;
@@ -913,7 +907,7 @@ const html = `<!doctype html>
       z-index: 2;
     }
     .recipe-big-title {
-      font-family: 'Montserrat', sans-serif;
+      font-family: Arial, 'Segoe UI', sans-serif;
       font-weight: 900;
       text-transform: uppercase;
       text-align: center;
@@ -1144,7 +1138,7 @@ const html = `<!doctype html>
       border-radius: 12px;
       overflow: hidden;
       position: relative;
-      box-shadow: 0 8px 20px rgba(17, 55, 38, 0.2);
+      border: 1px solid #C8D6BE;
       background: #113726;
     }
     .tool-thumb img {
@@ -1172,13 +1166,12 @@ const html = `<!doctype html>
       margin-bottom: 1.5mm;
     }
     .tool-thumb-title {
-      font-family: 'Montserrat', sans-serif;
+      font-family: Arial, 'Segoe UI', sans-serif;
       font-size: 13.5pt;
       font-weight: 900;
       color: #FFFFFF;
       line-height: 1.05;
       margin-bottom: 2.5mm;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
     }
     .tool-thumb-pill {
       font-size: 6.5pt;
@@ -1233,7 +1226,6 @@ const html = `<!doctype html>
       border: 2px solid #D9E5CE;
       border-radius: 16px;
       padding: 6.5mm 7mm;
-      box-shadow: 0 6px 18px rgba(17, 55, 38, 0.06);
       display: flex;
       flex-direction: column;
       gap: 3.5mm;
@@ -1241,7 +1233,6 @@ const html = `<!doctype html>
     .plan-box.featured {
       border: 3px solid #113726;
       background: #F1F8E9;
-      box-shadow: 0 10px 26px rgba(17, 55, 38, 0.13);
     }
     .plan-head {
       display: flex;
@@ -1376,7 +1367,6 @@ const html = `<!doctype html>
       align-items: center;
       justify-content: center;
       text-align: center;
-      box-shadow: 0 8px 20px rgba(17, 55, 38, 0.18);
       flex-shrink: 0;
     }
     .pay-badge-card img {
@@ -1397,7 +1387,6 @@ const html = `<!doctype html>
       border: 1.5px solid #D9E5CE;
       border-radius: 16px;
       padding: 5.2mm 7mm;
-      box-shadow: 0 8px 22px rgba(17, 55, 38, 0.06);
       margin-bottom: 4.5mm;
     }
     .option-pill {
