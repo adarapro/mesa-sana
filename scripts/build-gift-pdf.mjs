@@ -259,7 +259,7 @@ const appTools = await Promise.all([
     coverTitle: 'MI\nLIBRETA',
     coverPill: 'CONTROL DIARIO',
     title: 'Mi Libreta de Control Diario (Personal)',
-    desc: 'Registra tus mediciones por fecha y hora (Baja / Normal / Alta) con tus notas en el celular, y exporta el resumen por WhatsApp en Familiar VIP.',
+    desc: 'Registra tus mediciones por fecha y hora (Baja / Normal / Alta) con tus notas en el celular, y exporta el resumen por WhatsApp en Pack2 Full VIP.',
     path: '/images/niche/queque-naranja-entera-vip.webp',
   },
   {
@@ -1386,38 +1386,38 @@ const html = `<!doctype html>
       background: #FFFFFF;
       border: 1.5px solid #D9E5CE;
       border-radius: 16px;
-      padding: 5.2mm 7mm;
-      margin-bottom: 4.5mm;
+      padding: 4mm 6mm;
+      margin-bottom: 3.5mm;
     }
     .option-pill {
       display: inline-block;
       background: #B7E567;
       color: #113726;
-      font-size: 8.8pt;
+      font-size: 8.5pt;
       font-weight: 900;
       letter-spacing: 0.08em;
-      padding: 3.5px 12px;
+      padding: 3px 11px;
       border-radius: 999px;
-      margin-bottom: 2.5mm;
+      margin-bottom: 1.8mm;
     }
     .pay-card-title {
-      font-size: 17.5pt;
+      font-size: 15.5pt;
       font-weight: 800;
       color: #113726;
       letter-spacing: -0.02em;
-      margin-bottom: 3.2mm;
+      margin-bottom: 2.2mm;
     }
     .bank-table {
       width: 100%;
       border-collapse: collapse;
-      margin-bottom: 4mm;
+      margin-bottom: 2.5mm;
     }
     .bank-table tr {
       border-bottom: 1px solid #E5ECE0;
     }
     .bank-table td {
-      padding: 2.1mm 0;
-      font-size: 12pt;
+      padding: 1.4mm 0;
+      font-size: 10.6pt;
       vertical-align: middle;
     }
     .bank-table td.bank-key {
@@ -1584,7 +1584,7 @@ const html = `<!doctype html>
     </div>
   </section>
 
-  <!-- ==================== PAGE 12: 3 CLEAR PLANS ==================== -->
+  <!-- ==================== PAGE 12: 2 UNIFIED PACKS ==================== -->
   <section class="page plans-page">
     <div class="top-nav" style="margin-bottom: 5.5mm;">
       <div class="brand-dark">
@@ -1594,76 +1594,64 @@ const html = `<!doctype html>
           <span class="brand-sub">SIN GLUTEN / SIN AZÚCAR</span>
         </div>
       </div>
-      <div class="nav-right">ELIGE TU RECETARIO</div>
+      <div class="nav-right">ELIGE TU PACK</div>
     </div>
 
     <div class="kicker">PAGO ÚNICO DE POR VIDA · SIN MENSUALIDADES</div>
     <h1 class="hero-headline page12-h1">
-      Elige tu recetario <span class="italic-accent">y empieza hoy.</span>
+      Elige tu colección <span class="italic-accent">y empieza hoy.</span>
     </h1>
 
-    <div class="plans-list">
-      <div class="plan-box">
+    <div class="plans-list" style="gap: 7mm;">
+      <div class="plan-box featured" style="padding: 8mm 8mm; gap: 4.5mm;">
         <div class="plan-head">
           <div>
-            <span class="plan-pill">VERSIÓN 1 · INICIAL</span>
-            <h2 class="plan-title">Recetario Inicial</h2>
+            <span class="plan-pill dark">OPCIÓN 1 · MÁS ELEGIDA</span>
+            <h2 class="plan-title" style="font-size: 21pt;">PACK1 PREMIUM</h2>
           </div>
           <div class="plan-price-wrap">
-            <div class="plan-price">$4.700 <span>CLP</span></div>
+            <div class="plan-price" style="font-size: 29pt;">$4.700 <span>CLP</span></div>
             <div class="plan-once">Pago único</div>
           </div>
         </div>
-        <ul class="plan-bullets">
-          <li><span class="mini-check">✓</span><span><strong>40 recetas</strong> en las 7 categorías (Desayunos, Almuerzos, Cenas, Postres sin azúcar, Snacks y Batidos + <strong>Bono de Panadería Sin Gluten</strong>).</span></li>
-          <li><span class="mini-check">✓</span><span>Buscador «¿Qué tengo en mi cocina?» + Lista del Súper + Temporizador integrado + Descarga/Impresión PDF individual.</span></li>
+        <ul class="plan-bullets" style="gap: 2.8mm;">
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>75 recetas distribuidas en 7 categorías</strong> (Desayunos, Almuerzos, Once, Cenas, Postres, Snacks y Batidos).</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>12 recetas de panadería chilena sin gluten</strong> (Marraqueta, Hallulla, Pan Amasado y más).</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>Menú semanal organizado</strong> con 5 comidas al día + Lista del súper automática.</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>Libreta de control diario</strong> + Guía de harinas y reemplazos en supermercados de Chile.</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>App Interactiva Mesa Sana</strong> + Fichas imprimibles paso a paso.</span></li>
         </ul>
       </div>
 
-      <div class="plan-box featured">
+      <div class="plan-box" style="padding: 8mm 8mm; gap: 4.5mm;">
         <div class="plan-head">
           <div>
-            <span class="plan-pill dark">VERSIÓN 2 · MÁS ELEGIDA</span>
-            <h2 class="plan-title">Recetario Completo</h2>
+            <span class="plan-pill">OPCIÓN 2 · COLECCIÓN COMPLETA</span>
+            <h2 class="plan-title" style="font-size: 21pt;">PACK2 FULL VIP</h2>
           </div>
           <div class="plan-price-wrap">
-            <div class="plan-price">$7.700 <span>CLP</span></div>
+            <div class="plan-price" style="font-size: 29pt;">$7.700 <span>CLP</span></div>
             <div class="plan-once">Pago único</div>
           </div>
         </div>
-        <ul class="plan-bullets">
-          <li><span class="mini-check">✓</span><span><strong>75 recetas reales</strong> (amplía Panadería Chilena, Almuerzos, Cenas Livianas, Empanadas de Pino y Brazo de Reina).</span></li>
-          <li><span class="mini-check">✓</span><span><strong>Menú Semanal Completo</strong> (5 comidas al día: Desayuno, Almuerzo, Once, Cena y Postre) + Lista del Súper automática.</span></li>
-          <li><span class="mini-check">✓</span><span><strong>Mi Libreta de Control Diario</strong> (anota fecha, hora y Baja/Normal/Alta) + Guía completa de harinas y sustitutos Chile.</span></li>
-        </ul>
-      </div>
-
-      <div class="plan-box">
-        <div class="plan-head">
-          <div>
-            <span class="plan-pill">VERSIÓN 3 · TODO INCLUIDO</span>
-            <h2 class="plan-title">Recetario Familiar VIP</h2>
-          </div>
-          <div class="plan-price-wrap">
-            <div class="plan-price">$11.700 <span>CLP</span></div>
-            <div class="plan-once">Pago único</div>
-          </div>
-        </div>
-        <ul class="plan-bullets">
-          <li><span class="mini-check">✓</span><span><strong>Las 105 recetas totales</strong>, incluyendo la <strong>Colección Especial de Queques Sanos</strong>, <strong>Viandas para Congelar</strong> y 12 Batidos.</span></li>
-          <li><span class="mini-check">✓</span><span><strong>Pack completo de PDFs imprimibles</strong> + Exportar resumen semanal de Mi Libreta por WhatsApp · Ideal para compartir en familia.</span></li>
+        <ul class="plan-bullets" style="gap: 2.8mm;">
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>Incluye TODO el Pack1 Premium</strong>, más biblioteca ampliada de <strong>105 recetas</strong>.</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>16 recetas de panadería y once chilena</strong> sin gluten.</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>Colección especial de queques sin azúcar</strong> y <strong>39 viandas para congelar</strong>.</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>5 PDFs completos imprimibles</strong> listos para descargar o imprimir.</span></li>
+          <li style="font-size: 11.2pt;"><span class="mini-check">✓</span><span><strong>Resumen exportable de tu libreta</strong> por WhatsApp · Ideal para compartir en familia.</span></li>
         </ul>
       </div>
     </div>
 
     <div class="next-page-banner">
-      👉 En la siguiente página tienes los <strong>datos oficiales de pago</strong> (Transferencia o Mercado Pago) para activar tu acceso hoy mismo.
+      👉 En la siguiente página tienes los <strong>datos oficiales de pago</strong> (BancoEstado CuentaRUT o Scotiabank) para activar tu acceso hoy mismo.
     </div>
   </section>
 
-  <!-- ==================== PAGE 13: PAYMENT (Exact Reference Page 9!) ==================== -->
+  <!-- ==================== PAGE 13: PAYMENT (CuentaRUT + Scotiabank) ==================== -->
   <section class="page pay-page">
-    <div class="top-nav" style="margin-bottom: 5mm;">
+    <div class="top-nav" style="margin-bottom: 4mm;">
       <div class="brand-dark">
         <img src="${logoUri}" alt="Mesa Sana" />
         <div class="brand-text-col">
@@ -1674,11 +1662,11 @@ const html = `<!doctype html>
       <div class="nav-right">CÓMO PAGAR</div>
     </div>
 
-    <div class="pay-hero">
+    <div class="pay-hero" style="margin-bottom: 4mm; padding: 4mm 6mm;">
       <div>
-        <div class="kicker" style="margin-bottom: 1.5mm;">PAGO ÚNICO · ACCESO DE POR VIDA</div>
-        <div class="pay-price-big">Desde $4.700<span>CLP</span></div>
-        <div class="pay-price-sub">Inicial $4.700 · Completo $7.700 · Familiar VIP $11.700</div>
+        <div class="kicker" style="margin-bottom: 1.2mm;">PAGO ÚNICO · ACCESO DE POR VIDA</div>
+        <div class="pay-price-big" style="font-size: 27pt;">Desde $4.700<span>CLP</span></div>
+        <div class="pay-price-sub">Pack1 Premium $4.700 · Pack2 Full VIP $7.700</div>
       </div>
       <div class="pay-badge-card">
         <img src="${logoUri}" alt="Mesa Sana" />
@@ -1688,14 +1676,45 @@ const html = `<!doctype html>
 
     <div class="pay-card">
       <div class="option-pill">OPCIÓN 1</div>
-      <h2 class="pay-card-title">Transferencia a Cuenta Empresa</h2>
-      <p style="font-size:9.2pt;font-weight:700;color:#2F5D40;margin:-2mm 0 2.5mm 0;">
-        Presentado por <strong>Pack Digital PRO</strong> · Recaudación oficial <strong>Adara Digital SpA</strong>
+      <h2 class="pay-card-title">BancoEstado — CuentaRUT</h2>
+      <p style="font-size:9pt;font-weight:700;color:#2F5D40;margin:-1.4mm 0 2mm 0;">
+        Transferencia o depósito en CajaVecina / sucursal
       </p>
 
-      <table class="bank-table">
+      <table class="bank-table" style="margin-bottom: 0;">
         <tr>
           <td class="bank-key">Nombre</td>
+          <td class="bank-val">Sara Elisabet Rodríguez Veloso</td>
+        </tr>
+        <tr>
+          <td class="bank-key">RUT / N° cuenta</td>
+          <td class="bank-val">18116961-3</td>
+        </tr>
+        <tr>
+          <td class="bank-key">Banco</td>
+          <td class="bank-val">BancoEstado ${CL_FLAG_SVG}</td>
+        </tr>
+        <tr>
+          <td class="bank-key">Tipo</td>
+          <td class="bank-val">CuentaRUT</td>
+        </tr>
+        <tr style="border-bottom: none;">
+          <td class="bank-key">Correo</td>
+          <td class="bank-val">contacto@adaradigital.cl</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="pay-card">
+      <div class="option-pill">OPCIÓN 2</div>
+      <h2 class="pay-card-title">Scotiabank — Cuenta Empresa</h2>
+      <p style="font-size:9pt;font-weight:700;color:#2F5D40;margin:-1.4mm 0 2mm 0;">
+        Recaudación oficial <strong>Adara Digital SpA</strong>
+      </p>
+
+      <table class="bank-table" style="margin-bottom: 0;">
+        <tr>
+          <td class="bank-key">Titular</td>
           <td class="bank-val">Adara Digital SpA</td>
         </tr>
         <tr>
@@ -1714,36 +1733,23 @@ const html = `<!doctype html>
           <td class="bank-key">N° de cuenta</td>
           <td class="bank-val">995010143</td>
         </tr>
-        <tr>
+        <tr style="border-bottom: none;">
           <td class="bank-key">Correo</td>
           <td class="bank-val">contacto@adaradigital.cl</td>
         </tr>
       </table>
-
-      <div class="sage-note-box">
-        Al finalizar, envía tu <strong>comprobante</strong> a nuestro WhatsApp indicando la versión elegida (<strong>$4.700, $7.700 o $11.700</strong>). Activamos tu acceso de forma inmediata.
-      </div>
-
-      <a class="btn-wa" href="https://wa.me/56961354898?text=%C2%A1Hola!%20Ya%20vi%20las%208%20recetas%20de%20Mesa%20Sana%20y%20quiero%20activar%20mi%20recetario.">
-        WhatsApp · +56 9 6135 4898
-      </a>
     </div>
 
-    <div class="pay-card" style="margin-bottom: 4mm;">
-      <div class="option-pill">OPCIÓN 2</div>
-      <h2 class="pay-card-title">Pago directo en Mercado Pago</h2>
-
-      <div class="sage-note-box">
-        Al pagar, ingresa el monto exacto de tu recetario (<strong>$4.700, $7.700 o $11.700</strong>). Luego envía tu comprobante a nuestro WhatsApp para activar tu acceso.
-      </div>
-
-      <a class="btn-mp" href="https://link.mercadopago.cl/adaradigital">
-        PAGAR CON MERCADO PAGO · DESDE $4.700
-      </a>
+    <div class="sage-note-box" style="margin-bottom: 3mm;">
+      Al finalizar tu transferencia o depósito, envía la <strong>foto o PDF del comprobante</strong> a nuestro WhatsApp indicando si elegiste <strong>Pack1 Premium ($4.700)</strong> o <strong>Pack2 Full VIP ($7.700)</strong>. Activamos tu acceso tras verificar el pago.
     </div>
+
+    <a class="btn-wa" style="margin-bottom: 3.5mm;" href="https://wa.me/56961354898?text=%C2%A1Hola!%20Ya%20vi%20las%208%20recetas%20de%20Mesa%20Sana%20y%20quiero%20activar%20mi%20acceso.">
+      Enviar comprobante por WhatsApp · +56 9 6135 4898
+    </a>
 
     <div class="legal-footer">
-      Material digital y Mini App Web para celular, no se envían libros físicos. Recetario informativo: no es un plan nutricional personalizado ni reemplaza indicaciones médicas.
+      Material digital y Mini App Web para celular, no se envían libros físicos. Recetario informativo: no es una pauta nutricional personalizada ni reemplaza indicaciones médicas.
     </div>
   </section>
 
