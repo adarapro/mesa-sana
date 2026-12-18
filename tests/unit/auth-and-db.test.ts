@@ -10,11 +10,13 @@ import {
 } from "@/lib/db";
 import {
   activateCodeForDevice,
+  hasTierAccess,
   provisionAccessForCrm,
   releaseDeviceActivation,
   startOrGetTrialForDevice,
 } from "@/lib/auth";
 import { checkRateLimit, clearRateLimit, recordRateLimitFailure } from "@/lib/rate-limit";
+import { normalizeIncomingTier } from "@/lib/schemas";
 
 describe("Mesa Sana SQLite auth, CRM provisioning & wellness isolation", () => {
   it("provisions idempotently, upgrades tier keeping same code, and enforces device limits", () => {
@@ -134,29 +136,33 @@ describe("Mesa Sana SQLite auth, CRM provisioning & wellness isolation", () => {
     expect(buyerA.record.code).not.toBe(buyerB.record.code);
     expect(buyerA.record.phone).toBeNull();
 
-    // Normalized phone matching across 569... vs 9...
+    // Normalized phone matching across 569... vs 9... (Pack1 Premium -> Pack2 Full VIP upgrade)
+    expect(normalizeIncomingTier("esencial")).toBe("completo");
+    expect(hasTierAccess("esencial", "completo")).toBe(true);
     const initial = provisionAccessForCrm(db, {
       phone: "+56 9 8765 4321",
       label: "Lucia",
-      tier: "esencial",
+      tier: normalizeIncomingTier("plus"),
     });
+    expect(initial.record.access_tier).toBe("completo");
     const upgradeVariant = provisionAccessForCrm(db, {
       phone: "987654321",
-      tier: "completo",
+      tier: "vip",
     });
     expect(upgradeVariant.upgraded).toBe(true);
     expect(upgradeVariant.record.code).toBe(initial.record.code);
-    expect(upgradeVariant.record.access_tier).toBe("completo");
+    expect(upgradeVariant.record.access_tier).toBe("vip");
+    expect(upgradeVariant.record.max_devices).toBe(5);
 
-    // Releasing device on logout frees its slot
+    // Releasing device on logout frees its slot (up to 5 slots now since VIP)
     expect(activateCodeForDevice(db, initial.record.code, "d1", "4321").ok).toBe(true);
     expect(activateCodeForDevice(db, initial.record.code, "d2", "4321").ok).toBe(true);
-    expect(activateCodeForDevice(db, initial.record.code, "d3", "4321").ok).toBe(false);
-    expect(releaseDeviceActivation(db, initial.record.id, "d1")).toBe(true);
     expect(activateCodeForDevice(db, initial.record.code, "d3", "4321").ok).toBe(true);
+    expect(releaseDeviceActivation(db, initial.record.id, "d1")).toBe(true);
+    expect(activateCodeForDevice(db, initial.record.code, "d4", "4321").ok).toBe(true);
 
     // Search + stats + pagination
-    const found = searchAccessCodes(db, { query: "Lucia", tier: "completo", limit: 10, offset: 0 });
+    const found = searchAccessCodes(db, { query: "Lucia", tier: "vip", limit: 10, offset: 0 });
     expect(found.total).toBe(1);
     expect(found.codes[0]?.code).toBe(initial.record.code);
     expect(found.stats.total).toBe(3);

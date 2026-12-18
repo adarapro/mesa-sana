@@ -116,7 +116,7 @@ export function MesaSanaApp({
   const [selectedRecipe, setSelectedRecipe] = useState<Recipe | null>(null);
   const [lockedPromptRecipe, setLockedPromptRecipe] = useState<Recipe | null>(null);
 
-  const hasWeeklyAccess = viewerKind === "paid" && (tier === "completo" || tier === "vip");
+  const hasWeeklyAccess = viewerKind === "paid";
   const [menuSubTab, setMenuSubTab] = useState<"menu" | "super">(hasWeeklyAccess ? "menu" : "super");
   const [showInstallModal, setShowInstallModal] = useState(false);
   const { canPrompt, isStandalone, platform, triggerInstall } = usePwaInstall();
@@ -463,10 +463,8 @@ export function MesaSanaApp({
                 {viewerKind === "trial"
                   ? "Vista Previa 24h"
                   : tier === "vip"
-                    ? "Recetario Familiar VIP · 105 recetas"
-                    : tier === "completo"
-                      ? "Recetario Completo · 75 recetas"
-                      : "Recetario Inicial · 40 recetas"}
+                    ? "Pack2 Full VIP · 105 recetas"
+                    : "Pack1 Premium · 75 recetas"}
               </span>
             </div>
           </div>
@@ -1009,7 +1007,7 @@ export function MesaSanaApp({
             <div className="flex items-start justify-between">
               <span className="inline-flex items-center gap-1 rounded-full bg-[#fef3c7] px-3 py-1 text-[11px] font-extrabold text-[#9a3412] uppercase">
                 <Lock className="h-3 w-3" />
-                {lockedPromptRecipe.requiredTier === "vip" ? "Recetario Familiar VIP" : "Recetario Completo"}
+                {lockedPromptRecipe.requiredTier === "vip" ? "Pack2 Full VIP" : "Pack1 Premium"}
               </span>
               <button
                 type="button"
@@ -1027,8 +1025,8 @@ export function MesaSanaApp({
               Incluida en el{" "}
               <strong>
                 {lockedPromptRecipe.requiredTier === "vip"
-                  ? "Recetario Familiar VIP ($11.700 CLP)"
-                  : "Recetario Completo ($7.700 CLP)"}
+                  ? "Pack2 Full VIP ($7.700 CLP)"
+                  : "Pack1 Premium ($4.700 CLP)"}
               </strong>
               . Pago único de por vida, conservando tus favoritos y registros.
             </p>

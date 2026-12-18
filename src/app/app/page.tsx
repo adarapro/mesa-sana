@@ -49,18 +49,14 @@ export default async function AppPage() {
       };
 
   const initialMealPlan =
-    isPaid && (viewer.session.tier === "completo" || viewer.session.tier === "vip")
-      ? getUserMealPlan(db, viewer.session.codeId)
-      : null;
+    isPaid ? getUserMealPlan(db, viewer.session.codeId) : null;
 
   const initialShoppingItems = isPaid
     ? getUserShoppingList(db, viewer.session.codeId)
     : [];
 
   const initialWellnessLogs =
-    isPaid && (viewer.session.tier === "completo" || viewer.session.tier === "vip")
-      ? listWellnessLogs(db, viewer.session.codeId)
-      : [];
+    isPaid ? listWellnessLogs(db, viewer.session.codeId) : [];
 
   const viewerKind = isPaid ? "paid" : "trial";
   const viewerTier = isPaid ? viewer.session.tier : undefined;

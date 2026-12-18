@@ -234,14 +234,16 @@ export const loginBodySchema = z.object({
 export const crmProvisionSchema = z.object({
   phone: z.string().trim().min(6).max(32),
   label: z.string().trim().max(120).optional(),
-  tier: z.string().trim().optional().default("esencial"),
+  tier: z.string().trim().optional().default("completo"),
   transactionId: z.string().trim().max(120).optional(),
   maxDevices: z.number().int().min(1).max(20).optional(),
 });
 
 export function normalizeIncomingTier(raw: string | null | undefined): PlanTier {
   const v = (raw ?? "").trim().toLowerCase();
-  if (v === "vip" || v === "familiar" || v === "plan3") return "vip";
-  if (v === "completo" || v === "plus" || v === "plan2") return "completo";
-  return "esencial";
+  if (v === "vip" || v === "familiar" || v === "plan3" || v === "pack2" || v.includes("full")) {
+    return "vip";
+  }
+  // Pack1 Premium unifica los antiguos Inicial/Esencial y Completo en un solo acceso base de 75 recetas
+  return "completo";
 }

@@ -13,7 +13,7 @@ import type {
 } from "./schemas";
 
 const TIER_RANK: Record<PlanTier, number> = {
-  esencial: 1,
+  esencial: 2,
   completo: 2,
   vip: 3,
 };

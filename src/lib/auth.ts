@@ -39,7 +39,7 @@ export type ActivationOutcome =
     };
 
 const TIER_RANK: Record<PlanTier, number> = {
-  esencial: 1,
+  esencial: 2,
   completo: 2,
   vip: 3,
 };
@@ -179,7 +179,7 @@ export function createAccessCodeRecord(
     if (existing) return existing;
   }
 
-  const tier: PlanTier = params.tier ?? "esencial";
+  const tier: PlanTier = normalizeIncomingTier(params.tier ?? "completo");
   const normalizedPhone = normalizePhoneDigits(params.phone);
   let code = generateReadableCode(params.prefix ?? "MSA", 4);
   for (let attempt = 0; attempt < 20; attempt += 1) {

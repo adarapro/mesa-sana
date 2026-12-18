@@ -70,7 +70,7 @@ export function MenuSuperView({
   onBrowseRecipes,
   upgradeWhatsappUrl,
 }: MenuSuperViewProps) {
-  const hasWeeklyAccess = viewerKind === "paid" && (tier === "completo" || tier === "vip");
+  const hasWeeklyAccess = viewerKind === "paid";
   const [selectedDay, setSelectedDay] = useState<DayKey>("lunes");
   const [editingSlot, setEditingSlot] = useState<MealSlotId | null>(null);
   const [slotSearch, setSlotSearch] = useState("");
@@ -233,7 +233,7 @@ export function MenuSuperView({
             <p className="mt-1.5 text-sm leading-relaxed text-[#52525b]">
               Organiza Desayuno, Almuerzo, Once, Cena y Postre para Diabéticos o Hígado Graso y pasa
               todo a la Lista del Súper en 1 toque. Disponible desde el{" "}
-              <strong>Recetario Completo ($7.700 CLP)</strong>.
+              <strong>Pack1 Premium ($4.700 CLP)</strong>.
             </p>
             <a
               href={upgradeWhatsappUrl}
@@ -242,7 +242,7 @@ export function MenuSuperView({
               className="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-[#ea580c] px-6 py-3 text-xs font-extrabold text-white shadow-md shadow-[#ea580c]/25 transition hover:bg-[#c2410c]"
             >
               <MessageCircle className="h-4 w-4" />
-              Activar Recetario Completo ($7.700)
+              Activar Pack1 Premium ($4.700)
             </a>
           </div>
         ) : (

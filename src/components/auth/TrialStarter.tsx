@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Loader2, MessageCircle, Sparkles } from "lucide-react";
 
 const WHATSAPP_ACTIVATE_URL =
-  "https://wa.me/56961354898?text=%C2%A1Hola!%20Ya%20prob%C3%A9%20Mesa%20Sana%20y%20quiero%20activar%20mi%20plan%20completo.";
+  "https://wa.me/56961354898?text=%C2%A1Hola!%20Ya%20prob%C3%A9%20Mesa%20Sana%20y%20quiero%20activar%20el%20Pack1%20Premium.";
 
 export function TrialStarter({ initialExpired = false }: { initialExpired?: boolean }) {
   const [loading, setLoading] = useState(false);
@@ -50,7 +50,7 @@ export function TrialStarter({ initialExpired = false }: { initialExpired?: bool
           className="flex w-full items-center justify-center gap-2 rounded-2xl bg-[#15803d] px-4 py-3 text-xs font-extrabold text-white shadow-sm"
         >
           <MessageCircle className="h-4 w-4" />
-          Activar mi plan por WhatsApp
+          Activar mi acceso por WhatsApp
         </a>
       </div>
     );

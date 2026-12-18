@@ -46,11 +46,10 @@ export async function POST(request: Request) {
 
     if (eventType === "PURCHASE_APPROVED" || eventType === "PURCHASE_COMPLETE") {
       const offerCode = (body.data?.purchase?.offer?.code ?? "").toLowerCase();
-      const tier = offerCode.includes("vip")
-        ? "vip"
-        : offerCode.includes("completo") || offerCode.includes("plus")
-          ? "completo"
-          : normalizeIncomingTier("esencial");
+      const tier =
+        offerCode.includes("vip") || offerCode.includes("full") || offerCode.includes("pack2")
+          ? "vip"
+          : normalizeIncomingTier("completo");
 
       const phone = body.data?.buyer?.checkout_phone ?? null;
       const label = body.data?.buyer?.name ?? body.data?.buyer?.email ?? "Hotmart Buyer";

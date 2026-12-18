@@ -118,12 +118,7 @@ export function AdminDashboard() {
 
   function copyWhatsappDelivery(c: AccessCodeSummary) {
     const last4 = c.phone ? c.phone.replace(/\D/g, "").slice(-4) : "";
-    const tierName =
-      c.access_tier === "vip"
-        ? "Recetario Familiar VIP"
-        : c.access_tier === "completo"
-          ? "Recetario Completo"
-          : "Recetario Inicial";
+    const tierName = c.access_tier === "vip" ? "Pack2 Full VIP" : "Pack1 Premium";
     const origin = typeof window !== "undefined" ? window.location.origin : "https://mesasana.adaradigital.cl";
     const msg = [
       `¡Hola${c.label ? ` ${c.label}` : ""}! Tu acceso a *Mesa Sana (${tierName})* ya está activo 🌿`,
@@ -183,7 +178,7 @@ export function AdminDashboard() {
         <div>
           <h1 className="text-2xl font-extrabold text-[#113726]">Códigos de Acceso — Mesa Sana</h1>
           <p className="text-xs text-[#506056]">
-            Límites internos por defecto: Esencial/Completo = 2 dispositivos · VIP = 5 dispositivos.
+            Límites internos por defecto: Pack1 Premium = 2 dispositivos · Pack2 Full VIP = 5 dispositivos.
           </p>
         </div>
         <button
@@ -220,9 +215,8 @@ export function AdminDashboard() {
           onChange={(e) => setTier(e.target.value as "esencial" | "completo" | "vip")}
           className="rounded-xl border border-[#d4e2d0] bg-white px-3 py-2 text-sm font-semibold"
         >
-          <option value="esencial">Recetario Inicial ($4.700)</option>
-          <option value="completo">Recetario Completo ($7.700)</option>
-          <option value="vip">Recetario Familiar VIP ($11.700)</option>
+          <option value="completo">Pack1 Premium ($4.700)</option>
+          <option value="vip">Pack2 Full VIP ($7.700)</option>
         </select>
         <button
           type="submit"
@@ -235,7 +229,7 @@ export function AdminDashboard() {
       </form>
 
       {/* Stats + Search & Filter */}
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         <div className="rounded-xl border border-[#dce8d7] bg-white px-3 py-2">
           <div className="text-[10px] font-bold text-[#55665b] uppercase">Total</div>
           <div className="text-lg font-extrabold text-[#113726]">{stats.total}</div>
@@ -245,15 +239,13 @@ export function AdminDashboard() {
           <div className="text-lg font-extrabold text-[#15803d]">{stats.active}</div>
         </div>
         <div className="rounded-xl border border-[#dce8d7] bg-white px-3 py-2">
-          <div className="text-[10px] font-bold text-[#55665b] uppercase">Esencial</div>
-          <div className="text-lg font-extrabold text-[#113726]">{stats.esencial}</div>
+          <div className="text-[10px] font-bold text-[#55665b] uppercase">Pack1 Premium</div>
+          <div className="text-lg font-extrabold text-[#113726]">
+            {stats.esencial + stats.completo}
+          </div>
         </div>
         <div className="rounded-xl border border-[#dce8d7] bg-white px-3 py-2">
-          <div className="text-[10px] font-bold text-[#55665b] uppercase">Completo</div>
-          <div className="text-lg font-extrabold text-[#113726]">{stats.completo}</div>
-        </div>
-        <div className="col-span-2 rounded-xl border border-[#dce8d7] bg-white px-3 py-2 sm:col-span-1">
-          <div className="text-[10px] font-bold text-[#9a3412] uppercase">VIP</div>
+          <div className="text-[10px] font-bold text-[#9a3412] uppercase">Pack2 Full VIP</div>
           <div className="text-lg font-extrabold text-[#ea580c]">{stats.vip}</div>
         </div>
       </div>
@@ -285,9 +277,8 @@ export function AdminDashboard() {
           className="rounded-xl border border-[#d4e2d0] bg-white px-3 py-2 text-xs font-bold"
         >
           <option value="">Todas las versiones</option>
-          <option value="esencial">Solo Inicial</option>
-          <option value="completo">Solo Completo</option>
-          <option value="vip">Solo VIP</option>
+          <option value="completo">Solo Pack1 Premium</option>
+          <option value="vip">Solo Pack2 Full VIP</option>
         </select>
         <button
           type="submit"
@@ -331,16 +322,15 @@ export function AdminDashboard() {
                 </div>
                 <div className="text-xs text-[#55665b]">{c.phone || "Sin teléfono"}</div>
               </div>
-              <select
-                value={c.access_tier}
-                onChange={(e) => patchCode(c.id, { tier: e.target.value })}
-                aria-label={`Plan de ${c.code}`}
-                className="rounded-lg border border-[#d4e2d0] bg-[#f9fbf7] px-2 py-1 text-xs font-bold uppercase"
-              >
-                <option value="esencial">esencial</option>
-                <option value="completo">completo</option>
-                <option value="vip">vip</option>
-              </select>
+                <select
+                  value={c.access_tier === "vip" ? "vip" : "completo"}
+                  onChange={(e) => patchCode(c.id, { tier: e.target.value })}
+                  aria-label={`Versión de ${c.code}`}
+                  className="rounded-lg border border-[#d4e2d0] bg-[#f9fbf7] px-2 py-1 text-xs font-bold uppercase"
+                >
+                  <option value="completo">Pack1 Premium</option>
+                  <option value="vip">Pack2 Full VIP</option>
+                </select>
             </div>
 
             <div className="mt-3 flex flex-wrap gap-1.5">
@@ -410,13 +400,12 @@ export function AdminDashboard() {
                 </td>
                 <td className="px-4 py-3">
                   <select
-                    value={c.access_tier}
+                    value={c.access_tier === "vip" ? "vip" : "completo"}
                     onChange={(e) => patchCode(c.id, { tier: e.target.value })}
                     className="rounded-lg border border-[#d4e2d0] bg-[#f9fbf7] px-2 py-1 text-xs font-bold uppercase"
                   >
-                    <option value="esencial">esencial</option>
-                    <option value="completo">completo</option>
-                    <option value="vip">vip</option>
+                    <option value="completo">Pack1 Premium</option>
+                    <option value="vip">Pack2 Full VIP</option>
                   </select>
                 </td>
                 <td className="px-4 py-3 text-xs font-bold">

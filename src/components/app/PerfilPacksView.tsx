@@ -54,10 +54,8 @@ export function PerfilPacksView({
     viewerKind === "trial"
       ? "Vista Previa 24 horas"
       : tier === "vip"
-        ? "Recetario Familiar VIP"
-        : tier === "completo"
-          ? "Recetario Completo"
-          : "Recetario Inicial";
+        ? "Pack2 Full VIP"
+        : "Pack1 Premium";
 
   async function handleLogout() {
     await fetch("/api/auth/logout", { method: "POST" });
@@ -130,7 +128,7 @@ export function PerfilPacksView({
         <div className="flex items-center justify-between gap-2">
           <div>
             <span className="text-[10px] font-extrabold tracking-wider text-[#ea580c] uppercase">
-              Pack Familiar VIP
+              Pack2 Full VIP
             </span>
             <h3 className="text-base font-extrabold text-[#18181b]">
               Biblioteca de 5 PDFs Imprimibles
@@ -186,7 +184,7 @@ export function PerfilPacksView({
             className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-[#ea580c] py-3 text-xs font-extrabold text-white shadow-md shadow-[#ea580c]/25 transition hover:bg-[#c2410c]"
           >
             <MessageCircle className="h-4 w-4" />
-            Desbloquear los 5 PDFs + 105 recetas ($11.700)
+            Desbloquear los 5 PDFs + 105 recetas ($7.700)
           </a>
         )}
       </div>

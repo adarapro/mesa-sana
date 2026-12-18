@@ -163,7 +163,7 @@ export default function LandingPage() {
             <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 text-xs font-semibold text-[#36493e]">
               <span className="inline-flex items-center gap-1.5">
                 <Check className="h-4 w-4 rounded-full bg-[#b7e567] p-0.5 text-[#113726]" />
-                Pago único desde {formatClp(niche.plans.esencial.price)} CLP
+                Pago único desde {formatClp(niche.plans.completo.price)} CLP
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Check className="h-4 w-4 rounded-full bg-[#b7e567] p-0.5 text-[#113726]" />
@@ -329,12 +329,12 @@ export default function LandingPage() {
               {
                 icon: ClipboardList,
                 title: "Mi Libreta de Control Diario",
-                desc: "Anota fecha, hora, medición (Baja / Normal / Alta) y digestión en tu celular. En Recetario Familiar VIP exportas tu resumen semanal por WhatsApp.",
+                desc: "Anota fecha, hora, medición (Baja / Normal / Alta) y digestión en tu celular. En Pack2 Full VIP exportas tu resumen semanal por WhatsApp.",
               },
               {
                 icon: Download,
-                title: "Descarga / Impresión PDF y Pack VIP",
-                desc: "Imprime cualquier receta individual cuando quieras, o descarga los 5 recetarios completos en PDF con el Recetario Familiar VIP.",
+                title: "Descarga / Impresión PDF y Pack2 Full VIP",
+                desc: "Imprime cualquier receta individual cuando quieras, o descarga los 5 recetarios completos en PDF con el Pack2 Full VIP.",
               },
             ].map((feat) => (
               <div
@@ -354,56 +354,22 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Versions ($4.700 / $7.700 / $11.700 — NO device limits mentioned, NO "Plan" word!) */}
+      {/* Versions ($4.700 / $7.700 — 2 Packs unificados, NO device limits mentioned, NO "Plan" word!) */}
       <section id="planes" className="mx-auto max-w-5xl px-4 py-10">
         <div className="text-center">
           <span className="text-xs font-extrabold tracking-[0.14em] text-[#2f5d40] uppercase">
             Pago único de por vida · Sin mensualidades
           </span>
           <h2 className="mt-1.5 text-2xl font-extrabold text-[#113726] sm:text-3xl">
-            Elige el recetario que mejor calce con tu casa
+            Elige el pack que mejor calce con tu casa
           </h2>
         </div>
 
-        <div className="mt-6 grid gap-5 lg:grid-cols-3">
-          {/* Version 1 */}
-          <div className="flex flex-col rounded-3xl border border-[#dce8d7] bg-white p-6 shadow-sm">
-            <span className="inline-block w-fit rounded-full bg-[#ebf4e4] px-3 py-1 text-[11px] font-extrabold text-[#1f5c35] uppercase">
-              Versión 1 · Inicial
-            </span>
-            <h3 className="mt-3 text-xl font-extrabold text-[#113726]">
-              {niche.plans.esencial.name}
-            </h3>
-            <div className="mt-2 flex items-baseline gap-1.5">
-              <span className="text-3xl font-extrabold text-[#113726]">
-                {formatClp(niche.plans.esencial.price)}
-              </span>
-              <span className="text-xs font-bold text-[#506056]">CLP · Pago único</span>
-            </div>
-            <ul className="mt-4 flex-1 space-y-2.5 text-sm text-[#35463b]">
-              {niche.plans.esencial.highlights.map((h) => (
-                <li key={h} className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 rounded-full bg-[#b7e567] p-0.5 text-[#113726]" />
-                  <span>{h}</span>
-                </li>
-              ))}
-            </ul>
-            <a
-              href={buildWhatsappUrl(
-                "¡Hola! Quiero activar el Recetario Inicial ($4.700 CLP) de Mesa Sana."
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center justify-center rounded-2xl border-2 border-[#113726] px-4 py-3 text-sm font-extrabold text-[#113726] transition hover:bg-[#113726] hover:text-white"
-            >
-              Elegir Recetario Inicial
-            </a>
-          </div>
-
-          {/* Version 2 Featured */}
+        <div className="mx-auto mt-6 grid max-w-4xl gap-5 md:grid-cols-2">
+          {/* Pack1 Premium ($4.700) */}
           <div className="flex flex-col rounded-3xl border-2 border-[#113726] bg-[#f1f8ea] p-6 shadow-lg shadow-[#113726]/10">
             <span className="inline-block w-fit rounded-full bg-[#113726] px-3 py-1 text-[11px] font-extrabold text-[#b7e567] uppercase">
-              Versión 2 · Más Elegida
+              Versión 1 · Más Elegida
             </span>
             <h3 className="mt-3 text-xl font-extrabold text-[#113726]">
               {niche.plans.completo.name}
@@ -424,20 +390,20 @@ export default function LandingPage() {
             </ul>
             <a
               href={buildWhatsappUrl(
-                "¡Hola! Quiero activar el Recetario Completo ($7.700 CLP) de Mesa Sana con Menú Semanal y Mi Libreta."
+                "¡Hola! Quiero activar el Pack1 Premium ($4.700 CLP) de Mesa Sana con 75 recetas, Menú Semanal y Mi Libreta."
               )}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center justify-center rounded-2xl bg-[#113726] px-4 py-3.5 text-sm font-extrabold text-white transition hover:bg-[#1a4c35]"
             >
-              Elegir Recetario Completo
+              Elegir Pack1 Premium
             </a>
           </div>
 
-          {/* Version 3 VIP */}
+          {/* Pack2 Full VIP ($7.700) */}
           <div className="flex flex-col rounded-3xl border border-[#dce8d7] bg-white p-6 shadow-sm">
             <span className="inline-block w-fit rounded-full bg-[#b7e567] px-3 py-1 text-[11px] font-extrabold text-[#113726] uppercase">
-              Versión 3 · Todo Incluido
+              Versión 2 · Colección Completa
             </span>
             <h3 className="mt-3 text-xl font-extrabold text-[#113726]">
               {niche.plans.vip.name}
@@ -458,13 +424,13 @@ export default function LandingPage() {
             </ul>
             <a
               href={buildWhatsappUrl(
-                "¡Hola! Quiero activar el Recetario Familiar VIP ($11.700 CLP) de Mesa Sana con las 105 recetas y el Pack de PDFs."
+                "¡Hola! Quiero activar el Pack2 Full VIP ($7.700 CLP) de Mesa Sana con las 105 recetas, 39 viandas y los 5 PDFs."
               )}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center justify-center rounded-2xl border-2 border-[#113726] px-4 py-3 text-sm font-extrabold text-[#113726] transition hover:bg-[#113726] hover:text-white"
             >
-              Elegir Recetario Familiar VIP
+              Elegir Pack2 Full VIP
             </a>
           </div>
         </div>

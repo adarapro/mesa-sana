@@ -59,7 +59,7 @@ export function MiLibretaView({
   upgradeCompletoUrl,
   upgradeVipUrl,
 }: MiLibretaViewProps) {
-  const hasLibreta = viewerKind === "paid" && (tier === "completo" || tier === "vip");
+  const hasLibreta = viewerKind === "paid";
   const isVip = viewerKind === "paid" && tier === "vip";
 
   const [showAddSheet, setShowAddSheet] = useState(false);
@@ -201,7 +201,7 @@ export function MiLibretaView({
         <p className="mt-1.5 text-sm leading-relaxed text-[#52525b]">
           Tablero visual de tus mediciones diarias por fecha y hora, gráfico de tendencia y estado
           digestivo para tu control médico. Disponible desde el{" "}
-          <strong>Recetario Completo ($7.700 CLP)</strong>.
+          <strong>Pack1 Premium ($4.700 CLP)</strong>.
         </p>
         <a
           href={upgradeCompletoUrl}
@@ -210,7 +210,7 @@ export function MiLibretaView({
           className="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-[#ea580c] px-6 py-3 text-xs font-extrabold text-white shadow-md"
         >
           <MessageCircle className="h-4 w-4" />
-          Activar Recetario Completo ($7.700)
+          Activar Pack1 Premium ($4.700)
         </a>
       </div>
     );
